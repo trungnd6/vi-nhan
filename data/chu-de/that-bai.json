@@ -1,0 +1,152 @@
+{
+  "slug": "that-bai",
+  "ten": "Thất bại và vượt khó",
+  "mo_ta": "Về thất bại, nỗi sợ và cách đứng dậy.",
+  "cau_noi": [
+    {
+      "id": "that-bai-001",
+      "tac_gia": "Thomas Edison",
+      "cau": "Kết quả ư? Tôi có cả đống kết quả! Tôi biết vài nghìn thứ không hiệu quả.",
+      "nguyen_van": "Results! Why, man, I have gotten a lot of results! I know several thousand things that won't work.",
+      "nguon": "Walter S. Mallory kể lại trong sách \"Edison: His Life and Inventions\" của Frank L. Dyer và Thomas C. Martin",
+      "nam": "1910",
+      "ghi_chu": "Câu phổ biến \"Tôi không thất bại, tôi chỉ tìm ra 10.000 cách không hiệu quả\" là cách nói lại về sau của chuyện này."
+    },
+    {
+      "id": "that-bai-002",
+      "tac_gia": "Michael Jordan",
+      "cau": "Tôi đã thất bại hết lần này đến lần khác trong đời. Và đó là lý do tôi thành công.",
+      "nguyen_van": "I've failed over and over and over again in my life. And that is why I succeed.",
+      "nguon": "Quảng cáo \"Failure\" của Nike",
+      "nam": "1997"
+    },
+    {
+      "id": "that-bai-003",
+      "tac_gia": "Wayne Gretzky",
+      "cau": "Bạn trượt 100% những cú sút mà bạn không thực hiện.",
+      "nguyen_van": "You miss 100% of the shots you don't take.",
+      "nguon": "Lần đầu được ghi lại trên báo The Philadelphia Inquirer, 9/2/1983, dưới dạng \"100 percent of the shots you don't take don't go in the net\"",
+      "nam": "1983"
+    },
+    {
+      "id": "that-bai-004",
+      "tac_gia": "Theodore Roosevelt",
+      "cau": "Vinh quang thuộc về người thật sự đứng trong đấu trường, người mà nếu có thất bại thì ít ra cũng thất bại khi đang dám làm điều lớn lao.",
+      "nguyen_van": "The credit belongs to the man who is actually in the arena... who at the worst, if he fails, at least fails while daring greatly.",
+      "nguon": "Bài phát biểu \"Citizenship in a Republic\" tại Đại học Sorbonne, Paris, 23/4/1910",
+      "nam": "1910"
+    },
+    {
+      "id": "that-bai-005",
+      "tac_gia": "Eleanor Roosevelt",
+      "cau": "Bạn có thêm sức mạnh, lòng can đảm và sự tự tin qua mỗi lần bạn thật sự dừng lại để nhìn thẳng vào nỗi sợ.",
+      "nguyen_van": "You gain strength, courage and confidence by every experience in which you really stop to look fear in the face.",
+      "nguon": "Sách You Learn by Living",
+      "nam": "1960"
+    },
+    {
+      "id": "that-bai-006",
+      "tac_gia": "Nelson Mandela",
+      "cau": "Tôi học được rằng can đảm không phải là không sợ hãi, mà là chiến thắng nỗi sợ.",
+      "nguyen_van": "I learned that courage was not the absence of fear, but the triumph over it.",
+      "nguon": "Tự truyện Con đường dài đến tự do (Long Walk to Freedom)",
+      "nam": "1994"
+    },
+    {
+      "id": "that-bai-007",
+      "tac_gia": "Epictetus",
+      "cau": "Điều làm con người bất an không phải là sự việc, mà là cách họ nhìn nhận sự việc.",
+      "nguyen_van": "Ταράσσει τοὺς ἀνθρώπους οὐ τὰ πράγματα, ἀλλὰ τὰ περὶ τῶν πραγμάτων δόγματα.",
+      "nguon": "Cẩm nang (Enchiridion), mục 5, do học trò Arrian ghi lại",
+      "nam": "khoảng năm 125"
+    },
+    {
+      "id": "that-bai-008",
+      "tac_gia": "Seneca",
+      "cau": "Không phải vì mọi việc khó nên ta không dám làm; mà vì ta không dám làm nên mọi việc mới khó.",
+      "nguyen_van": "Non quia difficilia sunt non audemus, sed quia non audemus, difficilia sunt.",
+      "nguon": "Thư gửi Lucilius, thư 104, đoạn 26",
+      "nam": "khoảng năm 65"
+    },
+    {
+      "id": "that-bai-009",
+      "tac_gia": "Friedrich Nietzsche",
+      "cau": "Điều gì không giết được tôi sẽ làm tôi mạnh mẽ hơn.",
+      "nguyen_van": "Was mich nicht umbringt, macht mich stärker.",
+      "nguon": "Hoàng hôn của những thần tượng (Götzen-Dämmerung), phần \"Châm ngôn và mũi tên\", mục 8",
+      "nam": "1888"
+    },
+    {
+      "id": "that-bai-010",
+      "tac_gia": "Albert Camus",
+      "cau": "Giữa mùa đông, cuối cùng tôi đã hiểu rằng trong tôi có một mùa hè bất khả chiến bại.",
+      "nguyen_van": "Au milieu de l'hiver, j'apprenais enfin qu'il y avait en moi un été invincible.",
+      "nguon": "Tiểu luận \"Trở lại Tipasa\" (Retour à Tipasa), in trong tập L'Été (1954)",
+      "nam": "1952"
+    },
+    {
+      "id": "that-bai-011",
+      "tac_gia": "Viktor Frankl",
+      "cau": "Người ta có thể lấy đi của con người mọi thứ, trừ một điều: quyền tự do cuối cùng là chọn thái độ của mình trước bất kỳ hoàn cảnh nào.",
+      "nguyen_van": "Everything can be taken from a man but one thing: the last of the human freedoms, to choose one's attitude in any given set of circumstances, to choose one's own way.",
+      "nguon": "Sách Đi tìm lẽ sống (Man's Search for Meaning)",
+      "nam": "1946"
+    },
+    {
+      "id": "that-bai-012",
+      "tac_gia": "Maya Angelou",
+      "cau": "Bạn có thể không kiểm soát được mọi chuyện xảy đến với mình, nhưng bạn có thể quyết định không để chúng làm mình nhỏ bé đi.",
+      "nguyen_van": "You may not control all the events that happen to you, but you can decide not to be reduced by them.",
+      "nguon": "Sách Letter to My Daughter",
+      "nam": "2008"
+    },
+    {
+      "id": "that-bai-013",
+      "tac_gia": "Helen Keller",
+      "cau": "Dù thế giới đầy khổ đau, nó cũng đầy những sự vượt qua khổ đau.",
+      "nguyen_van": "Although the world is full of suffering, it is full also of the overcoming of it.",
+      "nguon": "Tiểu luận Optimism (Lạc quan)",
+      "nam": "1903"
+    },
+    {
+      "id": "that-bai-014",
+      "tac_gia": "Bill Gates",
+      "cau": "Thành công là một người thầy tồi. Nó khiến người thông minh nghĩ rằng mình không thể thua.",
+      "nguyen_van": "Success is a lousy teacher. It seduces smart people into thinking they can't lose.",
+      "nguon": "Sách The Road Ahead",
+      "nam": "1995"
+    },
+    {
+      "id": "that-bai-015",
+      "tac_gia": "Bill Gates",
+      "cau": "Những khách hàng không hài lòng nhất là nguồn học hỏi lớn nhất của bạn.",
+      "nguyen_van": "Your most unhappy customers are your greatest source of learning.",
+      "nguon": "Sách Business @ the Speed of Thought",
+      "nam": "1999"
+    },
+    {
+      "id": "that-bai-016",
+      "tac_gia": "Khổng Tử",
+      "cau": "Có lỗi mà không sửa, ấy mới thật là lỗi.",
+      "nguyen_van": "過而不改，是謂過矣。",
+      "nguon": "Luận Ngữ, thiên Vệ Linh Công (15.30)",
+      "nam": "thế kỷ 5 TCN"
+    },
+    {
+      "id": "that-bai-017",
+      "tac_gia": "Vincent van Gogh",
+      "cau": "Nếu bạn nghe thấy một tiếng nói trong mình bảo \"mày không biết vẽ\", thì nhất định hãy vẽ, và tiếng nói ấy sẽ im bặt.",
+      "nguyen_van": "If you hear a voice within you say \"you cannot paint,\" then by all means paint, and that voice will be silenced.",
+      "nguon": "Thư gửi em trai Theo, 28/10/1883",
+      "nam": "1883"
+    },
+    {
+      "id": "that-bai-018",
+      "tac_gia": "Steve Jobs",
+      "cau": "Bạn không thể nối các dấu chấm khi nhìn về phía trước; bạn chỉ có thể nối chúng khi nhìn lại.",
+      "nguyen_van": "You can't connect the dots looking forward; you can only connect them looking backwards.",
+      "nguon": "Diễn văn tốt nghiệp Đại học Stanford, 12/6/2005",
+      "nam": "2005"
+    }
+  ]
+}

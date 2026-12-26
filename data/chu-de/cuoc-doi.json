@@ -1,0 +1,128 @@
+{
+  "slug": "cuoc-doi",
+  "ten": "Thời gian và cuộc đời",
+  "mo_ta": "Về thời gian, ý nghĩa cuộc sống và cách sống mỗi ngày.",
+  "cau_noi": [
+    {
+      "id": "cuoc-doi-001",
+      "tac_gia": "Socrates",
+      "cau": "Một cuộc đời không được tự vấn thì không đáng sống.",
+      "nguyen_van": "ὁ δὲ ἀνεξέταστος βίος οὐ βιωτὸς ἀνθρώπῳ",
+      "nguon": "Platon, Biện hộ của Socrates (Apology), 38a",
+      "nam": "khoảng 399 TCN"
+    },
+    {
+      "id": "cuoc-doi-002",
+      "tac_gia": "Seneca",
+      "cau": "Không phải ta có ít thời gian, mà là ta đã phung phí quá nhiều.",
+      "nguyen_van": "Non exiguum temporis habemus, sed multum perdidimus.",
+      "nguon": "Về sự ngắn ngủi của đời người (De Brevitate Vitae), 1.3",
+      "nam": "khoảng năm 49"
+    },
+    {
+      "id": "cuoc-doi-003",
+      "tac_gia": "Seneca",
+      "cau": "Mọi thứ, Lucilius ạ, đều không phải của ta; chỉ có thời gian là của ta.",
+      "nguyen_van": "Omnia, Lucili, aliena sunt, tempus tantum nostrum est.",
+      "nguon": "Thư gửi Lucilius, thư 1, đoạn 3",
+      "nam": "khoảng năm 65"
+    },
+    {
+      "id": "cuoc-doi-004",
+      "tac_gia": "Marcus Aurelius",
+      "cau": "Đừng sống như thể bạn còn mười nghìn năm nữa.",
+      "nguyen_van": "Μὴ ὡς μύρια μέλλων ἔτη ζῆν.",
+      "nguon": "Suy tưởng (Meditations), quyển 4, mục 17",
+      "nam": "khoảng 170–180"
+    },
+    {
+      "id": "cuoc-doi-005",
+      "tac_gia": "Horace",
+      "cau": "Hãy nắm lấy ngày hôm nay, và đừng trông cậy nhiều vào ngày mai.",
+      "nguyen_van": "Carpe diem, quam minimum credula postero.",
+      "nguon": "Tập thơ Odes, quyển I, bài 11",
+      "nam": "23 TCN"
+    },
+    {
+      "id": "cuoc-doi-006",
+      "tac_gia": "Benjamin Franklin",
+      "cau": "Bạn có yêu cuộc sống không? Vậy thì đừng phung phí thời gian, vì đó là chất liệu làm nên cuộc sống.",
+      "nguyen_van": "Dost thou love life? Then do not squander time, for that's the stuff life is made of.",
+      "nguon": "Niên lịch Poor Richard's Almanack (1746), in lại trong The Way to Wealth (1758)",
+      "nam": "1746"
+    },
+    {
+      "id": "cuoc-doi-007",
+      "tac_gia": "Benjamin Franklin",
+      "cau": "Thời gian đã mất thì không bao giờ tìm lại được.",
+      "nguyen_van": "Lost time is never found again.",
+      "nguon": "Bài The Way to Wealth (Con đường đến giàu có)",
+      "nam": "1758"
+    },
+    {
+      "id": "cuoc-doi-008",
+      "tac_gia": "Charles Darwin",
+      "cau": "Người dám phí một giờ đồng hồ là người chưa hiểu được giá trị của cuộc sống.",
+      "nguyen_van": "A man who dares to waste one hour of time, has not discovered the value of life.",
+      "nguon": "Thư gửi chị gái Susan Darwin từ Bahia, Brazil, 4/8/1836",
+      "nam": "1836"
+    },
+    {
+      "id": "cuoc-doi-009",
+      "tac_gia": "Albert Einstein",
+      "cau": "Cuộc sống giống như đi xe đạp. Muốn giữ thăng bằng, bạn phải tiếp tục di chuyển.",
+      "nguyen_van": "Life is like riding a bicycle. To keep your balance, you must keep moving.",
+      "nguon": "Thư gửi con trai Eduard, 5/2/1930",
+      "nam": "1930"
+    },
+    {
+      "id": "cuoc-doi-010",
+      "tac_gia": "Steve Jobs",
+      "cau": "Thời gian của bạn có hạn, vì vậy đừng lãng phí nó để sống cuộc đời của người khác.",
+      "nguyen_van": "Your time is limited, so don't waste it living someone else's life.",
+      "nguon": "Diễn văn tốt nghiệp Đại học Stanford, 12/6/2005",
+      "nam": "2005"
+    },
+    {
+      "id": "cuoc-doi-011",
+      "tac_gia": "Bruce Lee",
+      "cau": "Hãy để tâm trí trống rỗng, không hình dạng, như nước... Hãy như nước, bạn tôi ạ.",
+      "nguyen_van": "Empty your mind, be formless, shapeless, like water... Be water, my friend.",
+      "nguon": "Chương trình truyền hình The Pierre Berton Show, 9/12/1971",
+      "nam": "1971"
+    },
+    {
+      "id": "cuoc-doi-012",
+      "tac_gia": "Helen Keller",
+      "cau": "Cuộc đời hoặc là một cuộc phiêu lưu táo bạo, hoặc chẳng là gì cả.",
+      "nguyen_van": "Life is either a daring adventure or nothing.",
+      "nguon": "Sách The Open Door",
+      "nam": "1957"
+    },
+    {
+      "id": "cuoc-doi-013",
+      "tac_gia": "Stephen Hawking",
+      "cau": "Hãy nhớ ngước nhìn lên các vì sao, đừng cúi nhìn xuống chân mình.",
+      "nguyen_van": "Remember to look up at the stars and not down at your feet.",
+      "nguon": "Phỏng vấn với Diane Sawyer, ABC News, 6/2010",
+      "nam": "2010",
+      "ghi_chu": "Đây là lời khuyên đầu tiên trong ba lời khuyên ông dành cho các con."
+    },
+    {
+      "id": "cuoc-doi-014",
+      "tac_gia": "Friedrich Nietzsche",
+      "cau": "Ai có một lý do để sống thì có thể chịu đựng gần như mọi cách sống.",
+      "nguyen_van": "Wer ein Warum zum Leben hat, erträgt fast jedes Wie.",
+      "nguon": "Hoàng hôn của những thần tượng (Götzen-Dämmerung), phần \"Châm ngôn và mũi tên\", mục 12",
+      "nam": "1888"
+    },
+    {
+      "id": "cuoc-doi-015",
+      "tac_gia": "Anne Frank",
+      "cau": "Thật tuyệt vời khi không ai phải chờ đợi dù chỉ một khoảnh khắc trước khi bắt đầu làm thế giới tốt đẹp hơn.",
+      "nguyen_van": "How wonderful it is that nobody need wait a single moment before starting to improve the world.",
+      "nguon": "Bài viết \"Give!\" (Hãy cho đi), 26/3/1944, in trong Tales from the Secret Annex",
+      "nam": "1944"
+    }
+  ]
+}

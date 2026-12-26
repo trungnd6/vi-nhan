@@ -1,0 +1,554 @@
+[
+  {
+    "ten": "Khổng Tử",
+    "slug": "khong-tu",
+    "linh_vuc": "Triết học, tư tưởng",
+    "quoc_gia": "Trung Quốc",
+    "nam": "551–479 TCN",
+    "mo_ta": "Nhà tư tưởng, người sáng lập Nho giáo"
+  },
+  {
+    "ten": "Lão Tử",
+    "slug": "lao-tu",
+    "linh_vuc": "Triết học, tư tưởng",
+    "quoc_gia": "Trung Quốc",
+    "nam": "khoảng thế kỷ 6–4 TCN",
+    "mo_ta": "Nhà tư tưởng, người được coi là tác giả Đạo Đức Kinh"
+  },
+  {
+    "ten": "Mạnh Tử",
+    "slug": "manh-tu",
+    "linh_vuc": "Triết học, tư tưởng",
+    "quoc_gia": "Trung Quốc",
+    "nam": "372–289 TCN",
+    "mo_ta": "Nhà Nho, học trò đời sau của Khổng Tử"
+  },
+  {
+    "ten": "Tôn Tử",
+    "slug": "ton-tu",
+    "linh_vuc": "Lãnh đạo, chính trị, quân sự",
+    "quoc_gia": "Trung Quốc",
+    "nam": "khoảng 544–496 TCN",
+    "mo_ta": "Nhà quân sự, tác giả Binh pháp Tôn Tử"
+  },
+  {
+    "ten": "Socrates",
+    "slug": "socrates",
+    "linh_vuc": "Triết học, tư tưởng",
+    "quoc_gia": "Hy Lạp",
+    "nam": "470–399 TCN",
+    "mo_ta": "Triết gia Athens, thầy của Platon"
+  },
+  {
+    "ten": "Heraclitus",
+    "slug": "heraclitus",
+    "linh_vuc": "Triết học, tư tưởng",
+    "quoc_gia": "Hy Lạp",
+    "nam": "khoảng 535–475 TCN",
+    "mo_ta": "Triết gia thành Ephesus"
+  },
+  {
+    "ten": "Aristotle",
+    "slug": "aristotle",
+    "linh_vuc": "Triết học, tư tưởng",
+    "quoc_gia": "Hy Lạp",
+    "nam": "384–322 TCN",
+    "mo_ta": "Triết gia, học trò của Platon"
+  },
+  {
+    "ten": "Epicurus",
+    "slug": "epicurus",
+    "linh_vuc": "Triết học, tư tưởng",
+    "quoc_gia": "Hy Lạp",
+    "nam": "341–270 TCN",
+    "mo_ta": "Triết gia, người sáng lập trường phái Epicurus"
+  },
+  {
+    "ten": "Epictetus",
+    "slug": "epictetus",
+    "linh_vuc": "Triết học, tư tưởng",
+    "quoc_gia": "La Mã",
+    "nam": "khoảng 50–135",
+    "mo_ta": "Triết gia Khắc kỷ, từng là nô lệ"
+  },
+  {
+    "ten": "Seneca",
+    "slug": "seneca",
+    "linh_vuc": "Triết học, tư tưởng",
+    "quoc_gia": "La Mã",
+    "nam": "khoảng 4 TCN–65",
+    "mo_ta": "Triết gia Khắc kỷ, nhà văn, chính khách"
+  },
+  {
+    "ten": "Marcus Aurelius",
+    "slug": "marcus-aurelius",
+    "linh_vuc": "Triết học, tư tưởng",
+    "quoc_gia": "La Mã",
+    "nam": "121–180",
+    "mo_ta": "Hoàng đế La Mã, triết gia Khắc kỷ"
+  },
+  {
+    "ten": "Horace",
+    "slug": "horace",
+    "linh_vuc": "Văn chương, nghệ thuật",
+    "quoc_gia": "La Mã",
+    "nam": "65–8 TCN",
+    "mo_ta": "Nhà thơ La Mã"
+  },
+  {
+    "ten": "Đức Phật",
+    "slug": "duc-phat",
+    "linh_vuc": "Tôn giáo, tâm lý, xã hội",
+    "quoc_gia": "Ấn Độ",
+    "nam": "khoảng thế kỷ 6–5 TCN",
+    "mo_ta": "Người sáng lập đạo Phật"
+  },
+  {
+    "ten": "Blaise Pascal",
+    "slug": "blaise-pascal",
+    "linh_vuc": "Triết học, tư tưởng",
+    "quoc_gia": "Pháp",
+    "nam": "1623–1662",
+    "mo_ta": "Nhà toán học, vật lý học, triết gia"
+  },
+  {
+    "ten": "Voltaire",
+    "slug": "voltaire",
+    "linh_vuc": "Triết học, tư tưởng",
+    "quoc_gia": "Pháp",
+    "nam": "1694–1778",
+    "mo_ta": "Nhà văn, triết gia thời Khai sáng"
+  },
+  {
+    "ten": "Immanuel Kant",
+    "slug": "immanuel-kant",
+    "linh_vuc": "Triết học, tư tưởng",
+    "quoc_gia": "Đức",
+    "nam": "1724–1804",
+    "mo_ta": "Triết gia thời Khai sáng"
+  },
+  {
+    "ten": "Ralph Waldo Emerson",
+    "slug": "ralph-waldo-emerson",
+    "linh_vuc": "Triết học, tư tưởng",
+    "quoc_gia": "Mỹ",
+    "nam": "1803–1882",
+    "mo_ta": "Nhà tiểu luận, nhà thơ"
+  },
+  {
+    "ten": "Henry David Thoreau",
+    "slug": "henry-david-thoreau",
+    "linh_vuc": "Triết học, tư tưởng",
+    "quoc_gia": "Mỹ",
+    "nam": "1817–1862",
+    "mo_ta": "Nhà văn, triết gia, tác giả Walden"
+  },
+  {
+    "ten": "Friedrich Nietzsche",
+    "slug": "friedrich-nietzsche",
+    "linh_vuc": "Triết học, tư tưởng",
+    "quoc_gia": "Đức",
+    "nam": "1844–1900",
+    "mo_ta": "Triết gia"
+  },
+  {
+    "ten": "Albert Camus",
+    "slug": "albert-camus",
+    "linh_vuc": "Triết học, tư tưởng",
+    "quoc_gia": "Pháp",
+    "nam": "1913–1960",
+    "mo_ta": "Nhà văn, triết gia, giải Nobel Văn học 1957"
+  },
+  {
+    "ten": "Isaac Newton",
+    "slug": "isaac-newton",
+    "linh_vuc": "Khoa học",
+    "quoc_gia": "Anh",
+    "nam": "1643–1727",
+    "mo_ta": "Nhà vật lý, toán học"
+  },
+  {
+    "ten": "Charles Darwin",
+    "slug": "charles-darwin",
+    "linh_vuc": "Khoa học",
+    "quoc_gia": "Anh",
+    "nam": "1809–1882",
+    "mo_ta": "Nhà tự nhiên học, cha đẻ thuyết tiến hóa"
+  },
+  {
+    "ten": "Louis Pasteur",
+    "slug": "louis-pasteur",
+    "linh_vuc": "Khoa học",
+    "quoc_gia": "Pháp",
+    "nam": "1822–1895",
+    "mo_ta": "Nhà hóa học, vi sinh vật học"
+  },
+  {
+    "ten": "Marie Curie",
+    "slug": "marie-curie",
+    "linh_vuc": "Khoa học",
+    "quoc_gia": "Ba Lan, Pháp",
+    "nam": "1867–1934",
+    "mo_ta": "Nhà vật lý, hóa học, hai lần đoạt giải Nobel"
+  },
+  {
+    "ten": "Albert Einstein",
+    "slug": "albert-einstein",
+    "linh_vuc": "Khoa học",
+    "quoc_gia": "Đức, Mỹ",
+    "nam": "1879–1955",
+    "mo_ta": "Nhà vật lý, cha đẻ thuyết tương đối"
+  },
+  {
+    "ten": "Richard Feynman",
+    "slug": "richard-feynman",
+    "linh_vuc": "Khoa học",
+    "quoc_gia": "Mỹ",
+    "nam": "1918–1988",
+    "mo_ta": "Nhà vật lý, giải Nobel 1965"
+  },
+  {
+    "ten": "Carl Sagan",
+    "slug": "carl-sagan",
+    "linh_vuc": "Khoa học",
+    "quoc_gia": "Mỹ",
+    "nam": "1934–1996",
+    "mo_ta": "Nhà thiên văn học, người phổ biến khoa học"
+  },
+  {
+    "ten": "Stephen Hawking",
+    "slug": "stephen-hawking",
+    "linh_vuc": "Khoa học",
+    "quoc_gia": "Anh",
+    "nam": "1942–2018",
+    "mo_ta": "Nhà vật lý lý thuyết, vũ trụ học"
+  },
+  {
+    "ten": "Abraham Lincoln",
+    "slug": "abraham-lincoln",
+    "linh_vuc": "Lãnh đạo, chính trị, quân sự",
+    "quoc_gia": "Mỹ",
+    "nam": "1809–1865",
+    "mo_ta": "Tổng thống thứ 16 của Mỹ"
+  },
+  {
+    "ten": "Theodore Roosevelt",
+    "slug": "theodore-roosevelt",
+    "linh_vuc": "Lãnh đạo, chính trị, quân sự",
+    "quoc_gia": "Mỹ",
+    "nam": "1858–1919",
+    "mo_ta": "Tổng thống thứ 26 của Mỹ"
+  },
+  {
+    "ten": "Eleanor Roosevelt",
+    "slug": "eleanor-roosevelt",
+    "linh_vuc": "Lãnh đạo, chính trị, quân sự",
+    "quoc_gia": "Mỹ",
+    "nam": "1884–1962",
+    "mo_ta": "Nhà ngoại giao, nhà hoạt động nhân quyền"
+  },
+  {
+    "ten": "Winston Churchill",
+    "slug": "winston-churchill",
+    "linh_vuc": "Lãnh đạo, chính trị, quân sự",
+    "quoc_gia": "Anh",
+    "nam": "1874–1965",
+    "mo_ta": "Thủ tướng Anh thời Thế chiến II"
+  },
+  {
+    "ten": "Mahatma Gandhi",
+    "slug": "mahatma-gandhi",
+    "linh_vuc": "Lãnh đạo, chính trị, quân sự",
+    "quoc_gia": "Ấn Độ",
+    "nam": "1869–1948",
+    "mo_ta": "Lãnh tụ phong trào độc lập Ấn Độ"
+  },
+  {
+    "ten": "Dwight D. Eisenhower",
+    "slug": "dwight-d-eisenhower",
+    "linh_vuc": "Lãnh đạo, chính trị, quân sự",
+    "quoc_gia": "Mỹ",
+    "nam": "1890–1969",
+    "mo_ta": "Tướng lĩnh, Tổng thống thứ 34 của Mỹ"
+  },
+  {
+    "ten": "Harry S. Truman",
+    "slug": "harry-s-truman",
+    "linh_vuc": "Lãnh đạo, chính trị, quân sự",
+    "quoc_gia": "Mỹ",
+    "nam": "1884–1972",
+    "mo_ta": "Tổng thống thứ 33 của Mỹ"
+  },
+  {
+    "ten": "John F. Kennedy",
+    "slug": "john-f-kennedy",
+    "linh_vuc": "Lãnh đạo, chính trị, quân sự",
+    "quoc_gia": "Mỹ",
+    "nam": "1917–1963",
+    "mo_ta": "Tổng thống thứ 35 của Mỹ"
+  },
+  {
+    "ten": "Martin Luther King Jr.",
+    "slug": "martin-luther-king-jr",
+    "linh_vuc": "Lãnh đạo, chính trị, quân sự",
+    "quoc_gia": "Mỹ",
+    "nam": "1929–1968",
+    "mo_ta": "Mục sư, lãnh tụ phong trào dân quyền"
+  },
+  {
+    "ten": "Nelson Mandela",
+    "slug": "nelson-mandela",
+    "linh_vuc": "Lãnh đạo, chính trị, quân sự",
+    "quoc_gia": "Nam Phi",
+    "nam": "1918–2013",
+    "mo_ta": "Tổng thống Nam Phi, biểu tượng chống phân biệt chủng tộc"
+  },
+  {
+    "ten": "Trần Hưng Đạo",
+    "slug": "tran-hung-dao",
+    "linh_vuc": "Lãnh đạo, chính trị, quân sự",
+    "quoc_gia": "Việt Nam",
+    "nam": "1228–1300",
+    "mo_ta": "Quốc công Tiết chế, ba lần lãnh đạo kháng chiến chống Nguyên Mông"
+  },
+  {
+    "ten": "Nguyễn Trãi",
+    "slug": "nguyen-trai",
+    "linh_vuc": "Lãnh đạo, chính trị, quân sự",
+    "quoc_gia": "Việt Nam",
+    "nam": "1380–1442",
+    "mo_ta": "Nhà chính trị, quân sự, nhà thơ thời Lê sơ"
+  },
+  {
+    "ten": "Nguyễn Du",
+    "slug": "nguyen-du",
+    "linh_vuc": "Văn chương, nghệ thuật",
+    "quoc_gia": "Việt Nam",
+    "nam": "1766–1820",
+    "mo_ta": "Đại thi hào, tác giả Truyện Kiều"
+  },
+  {
+    "ten": "Phan Châu Trinh",
+    "slug": "phan-chau-trinh",
+    "linh_vuc": "Lãnh đạo, chính trị, quân sự",
+    "quoc_gia": "Việt Nam",
+    "nam": "1872–1926",
+    "mo_ta": "Nhà yêu nước, người khởi xướng phong trào Duy Tân"
+  },
+  {
+    "ten": "Hồ Chí Minh",
+    "slug": "ho-chi-minh",
+    "linh_vuc": "Lãnh đạo, chính trị, quân sự",
+    "quoc_gia": "Việt Nam",
+    "nam": "1890–1969",
+    "mo_ta": "Chủ tịch nước Việt Nam Dân chủ Cộng hòa"
+  },
+  {
+    "ten": "William Shakespeare",
+    "slug": "william-shakespeare",
+    "linh_vuc": "Văn chương, nghệ thuật",
+    "quoc_gia": "Anh",
+    "nam": "1564–1616",
+    "mo_ta": "Nhà soạn kịch, nhà thơ"
+  },
+  {
+    "ten": "Johann Wolfgang von Goethe",
+    "slug": "johann-wolfgang-von-goethe",
+    "linh_vuc": "Văn chương, nghệ thuật",
+    "quoc_gia": "Đức",
+    "nam": "1749–1832",
+    "mo_ta": "Nhà thơ, nhà văn"
+  },
+  {
+    "ten": "Charles Dickens",
+    "slug": "charles-dickens",
+    "linh_vuc": "Văn chương, nghệ thuật",
+    "quoc_gia": "Anh",
+    "nam": "1812–1870",
+    "mo_ta": "Nhà văn"
+  },
+  {
+    "ten": "Mark Twain",
+    "slug": "mark-twain",
+    "linh_vuc": "Văn chương, nghệ thuật",
+    "quoc_gia": "Mỹ",
+    "nam": "1835–1910",
+    "mo_ta": "Nhà văn, nhà hài hước"
+  },
+  {
+    "ten": "Vincent van Gogh",
+    "slug": "vincent-van-gogh",
+    "linh_vuc": "Văn chương, nghệ thuật",
+    "quoc_gia": "Hà Lan",
+    "nam": "1853–1890",
+    "mo_ta": "Họa sĩ"
+  },
+  {
+    "ten": "Antoine de Saint-Exupéry",
+    "slug": "antoine-de-saint-exupery",
+    "linh_vuc": "Văn chương, nghệ thuật",
+    "quoc_gia": "Pháp",
+    "nam": "1900–1944",
+    "mo_ta": "Nhà văn, phi công, tác giả Hoàng tử bé"
+  },
+  {
+    "ten": "C. S. Lewis",
+    "slug": "c-s-lewis",
+    "linh_vuc": "Văn chương, nghệ thuật",
+    "quoc_gia": "Anh",
+    "nam": "1898–1963",
+    "mo_ta": "Nhà văn, học giả"
+  },
+  {
+    "ten": "Maya Angelou",
+    "slug": "maya-angelou",
+    "linh_vuc": "Văn chương, nghệ thuật",
+    "quoc_gia": "Mỹ",
+    "nam": "1928–2014",
+    "mo_ta": "Nhà thơ, nhà văn"
+  },
+  {
+    "ten": "Anne Frank",
+    "slug": "anne-frank",
+    "linh_vuc": "Văn chương, nghệ thuật",
+    "quoc_gia": "Đức, Hà Lan",
+    "nam": "1929–1945",
+    "mo_ta": "Tác giả cuốn nhật ký nổi tiếng thời Thế chiến II"
+  },
+  {
+    "ten": "Helen Keller",
+    "slug": "helen-keller",
+    "linh_vuc": "Tôn giáo, tâm lý, xã hội",
+    "quoc_gia": "Mỹ",
+    "nam": "1880–1968",
+    "mo_ta": "Nhà văn, nhà hoạt động xã hội, người mù và điếc"
+  },
+  {
+    "ten": "Viktor Frankl",
+    "slug": "viktor-frankl",
+    "linh_vuc": "Tôn giáo, tâm lý, xã hội",
+    "quoc_gia": "Áo",
+    "nam": "1905–1997",
+    "mo_ta": "Bác sĩ tâm thần, người sống sót sau trại tập trung"
+  },
+  {
+    "ten": "Dale Carnegie",
+    "slug": "dale-carnegie",
+    "linh_vuc": "Tôn giáo, tâm lý, xã hội",
+    "quoc_gia": "Mỹ",
+    "nam": "1888–1955",
+    "mo_ta": "Nhà văn, giảng viên kỹ năng giao tiếp"
+  },
+  {
+    "ten": "Malala Yousafzai",
+    "slug": "malala-yousafzai",
+    "linh_vuc": "Tôn giáo, tâm lý, xã hội",
+    "quoc_gia": "Pakistan",
+    "nam": "sinh 1997",
+    "mo_ta": "Nhà hoạt động vì quyền đi học của trẻ em gái, giải Nobel Hòa bình 2014"
+  },
+  {
+    "ten": "Benjamin Franklin",
+    "slug": "benjamin-franklin",
+    "linh_vuc": "Kinh doanh, phát minh",
+    "quoc_gia": "Mỹ",
+    "nam": "1706–1790",
+    "mo_ta": "Nhà in, nhà phát minh, chính khách"
+  },
+  {
+    "ten": "Andrew Carnegie",
+    "slug": "andrew-carnegie",
+    "linh_vuc": "Kinh doanh, phát minh",
+    "quoc_gia": "Mỹ",
+    "nam": "1835–1919",
+    "mo_ta": "Nhà công nghiệp thép, nhà từ thiện"
+  },
+  {
+    "ten": "Thomas Edison",
+    "slug": "thomas-edison",
+    "linh_vuc": "Kinh doanh, phát minh",
+    "quoc_gia": "Mỹ",
+    "nam": "1847–1931",
+    "mo_ta": "Nhà phát minh, doanh nhân"
+  },
+  {
+    "ten": "Peter Drucker",
+    "slug": "peter-drucker",
+    "linh_vuc": "Kinh doanh, phát minh",
+    "quoc_gia": "Áo, Mỹ",
+    "nam": "1909–2005",
+    "mo_ta": "Nhà tư tưởng quản trị"
+  },
+  {
+    "ten": "Taiichi Ohno",
+    "slug": "taiichi-ohno",
+    "linh_vuc": "Kinh doanh, phát minh",
+    "quoc_gia": "Nhật Bản",
+    "nam": "1912–1990",
+    "mo_ta": "Kỹ sư, người xây dựng Hệ thống sản xuất Toyota"
+  },
+  {
+    "ten": "Warren Buffett",
+    "slug": "warren-buffett",
+    "linh_vuc": "Kinh doanh, phát minh",
+    "quoc_gia": "Mỹ",
+    "nam": "sinh 1930",
+    "mo_ta": "Nhà đầu tư, chủ tịch Berkshire Hathaway"
+  },
+  {
+    "ten": "Charlie Munger",
+    "slug": "charlie-munger",
+    "linh_vuc": "Kinh doanh, phát minh",
+    "quoc_gia": "Mỹ",
+    "nam": "1924–2023",
+    "mo_ta": "Nhà đầu tư, phó chủ tịch Berkshire Hathaway"
+  },
+  {
+    "ten": "Bill Gates",
+    "slug": "bill-gates",
+    "linh_vuc": "Kinh doanh, phát minh",
+    "quoc_gia": "Mỹ",
+    "nam": "sinh 1955",
+    "mo_ta": "Nhà sáng lập Microsoft"
+  },
+  {
+    "ten": "Steve Jobs",
+    "slug": "steve-jobs",
+    "linh_vuc": "Kinh doanh, phát minh",
+    "quoc_gia": "Mỹ",
+    "nam": "1955–2011",
+    "mo_ta": "Nhà đồng sáng lập Apple"
+  },
+  {
+    "ten": "Jeff Bezos",
+    "slug": "jeff-bezos",
+    "linh_vuc": "Kinh doanh, phát minh",
+    "quoc_gia": "Mỹ",
+    "nam": "sinh 1964",
+    "mo_ta": "Nhà sáng lập Amazon"
+  },
+  {
+    "ten": "Michael Jordan",
+    "slug": "michael-jordan",
+    "linh_vuc": "Thể thao, võ thuật",
+    "quoc_gia": "Mỹ",
+    "nam": "sinh 1963",
+    "mo_ta": "Vận động viên bóng rổ"
+  },
+  {
+    "ten": "Wayne Gretzky",
+    "slug": "wayne-gretzky",
+    "linh_vuc": "Thể thao, võ thuật",
+    "quoc_gia": "Canada",
+    "nam": "sinh 1961",
+    "mo_ta": "Vận động viên khúc côn cầu trên băng"
+  },
+  {
+    "ten": "Bruce Lee",
+    "slug": "bruce-lee",
+    "linh_vuc": "Thể thao, võ thuật",
+    "quoc_gia": "Mỹ, Hồng Kông",
+    "nam": "1940–1973",
+    "mo_ta": "Võ sư, diễn viên"
+  }
+]

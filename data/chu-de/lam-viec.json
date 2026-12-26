@@ -1,0 +1,145 @@
+{
+  "slug": "lam-viec",
+  "ten": "Làm việc và bền bỉ",
+  "mo_ta": "Về sự chăm chỉ, kiên trì và làm đến nơi đến chốn.",
+  "cau_noi": [
+    {
+      "id": "lam-viec-001",
+      "tac_gia": "Lão Tử",
+      "cau": "Cây lớn một người ôm mọc lên từ mầm nhỏ; đài cao chín tầng khởi từ một sọt đất; hành trình nghìn dặm bắt đầu từ dưới chân.",
+      "nguyen_van": "合抱之木，生於毫末；九層之臺，起於累土；千里之行，始於足下。",
+      "nguon": "Đạo Đức Kinh, chương 64",
+      "nam": "khoảng thế kỷ 4 TCN"
+    },
+    {
+      "id": "lam-viec-002",
+      "tac_gia": "Khổng Tử",
+      "cau": "Ví như đắp núi, chỉ còn thiếu một sọt đất mà dừng, ấy là ta tự dừng.",
+      "nguyen_van": "譬如為山，未成一簣，止，吾止也。",
+      "nguon": "Luận Ngữ, thiên Tử Hãn (9.19)",
+      "nam": "thế kỷ 5 TCN"
+    },
+    {
+      "id": "lam-viec-003",
+      "tac_gia": "Khổng Tử",
+      "cau": "Người quân tử muốn chậm trong lời nói mà nhanh nhẹn trong việc làm.",
+      "nguyen_van": "君子欲訥於言而敏於行。",
+      "nguon": "Luận Ngữ, thiên Lý Nhân (4.24)",
+      "nam": "thế kỷ 5 TCN"
+    },
+    {
+      "id": "lam-viec-004",
+      "tac_gia": "Seneca",
+      "cau": "Không có con đường dễ dàng nào từ mặt đất lên các vì sao.",
+      "nguyen_van": "Non est ad astra mollis e terris via.",
+      "nguon": "Bi kịch Hercules Furens (Hercules điên loạn), câu 437",
+      "nam": "thế kỷ 1"
+    },
+    {
+      "id": "lam-viec-005",
+      "tac_gia": "Thomas Edison",
+      "cau": "Thiên tài là một phần trăm cảm hứng và chín mươi chín phần trăm mồ hôi.",
+      "nguyen_van": "Genius is one per cent inspiration, ninety-nine per cent perspiration.",
+      "nguon": "Được báo chí dẫn từ khoảng năm 1903; in lại trong bài của M. A. Rosanoff trên Harper's Monthly, 9/1932",
+      "nam": "khoảng 1903",
+      "ghi_chu": "Edison nói câu này nhiều lần với cách diễn đạt hơi khác nhau."
+    },
+    {
+      "id": "lam-viec-006",
+      "tac_gia": "Vincent van Gogh",
+      "cau": "Việc lớn không làm nên nhờ bốc đồng, mà nhờ một chuỗi việc nhỏ gộp lại với nhau.",
+      "nguyen_van": "Great things are not done by impulse, but by a series of small things brought together.",
+      "nguon": "Thư gửi em trai Theo, 22/10/1882",
+      "nam": "1882"
+    },
+    {
+      "id": "lam-viec-007",
+      "tac_gia": "Marie Curie",
+      "cau": "Người ta không bao giờ để ý đến những gì đã làm được; người ta chỉ thấy những gì còn phải làm.",
+      "nguyen_van": "One never notices what has been done; one can only see what remains to be done.",
+      "nguon": "Thư gửi anh trai Józef, 18/3/1894, in trong sách \"Madame Curie\" của Ève Curie (1937)",
+      "nam": "1894"
+    },
+    {
+      "id": "lam-viec-008",
+      "tac_gia": "Winston Churchill",
+      "cau": "Đừng bao giờ bỏ cuộc, đừng bao giờ, không bao giờ, trong bất cứ việc gì, lớn hay nhỏ, trừ khi vì danh dự và lẽ phải.",
+      "nguyen_van": "Never give in, never give in, never, never, never, never, in nothing, great or small, large or petty, never give in except to convictions of honour and good sense.",
+      "nguon": "Bài nói tại trường Harrow, 29/10/1941",
+      "nam": "1941"
+    },
+    {
+      "id": "lam-viec-009",
+      "tac_gia": "Benjamin Franklin",
+      "cau": "Làm tốt hơn là nói hay.",
+      "nguyen_van": "Well done is better than well said.",
+      "nguon": "Niên lịch Poor Richard's Almanack",
+      "nam": "1737"
+    },
+    {
+      "id": "lam-viec-010",
+      "tac_gia": "Hồ Chí Minh",
+      "cau": "Không có việc gì khó, chỉ sợ lòng không bền; đào núi và lấp biển, quyết chí ắt làm nên.",
+      "nguon": "Bài thơ tặng đơn vị thanh niên xung phong 312 làm đường ở Bắc Kạn",
+      "nam": "1951"
+    },
+    {
+      "id": "lam-viec-011",
+      "tac_gia": "Nelson Mandela",
+      "cau": "Sau khi leo lên một ngọn đồi lớn, người ta mới thấy còn rất nhiều ngọn đồi khác phải leo.",
+      "nguyen_van": "After climbing a great hill, one only finds that there are many more hills to climb.",
+      "nguon": "Tự truyện Con đường dài đến tự do (Long Walk to Freedom)",
+      "nam": "1994"
+    },
+    {
+      "id": "lam-viec-012",
+      "tac_gia": "Abraham Lincoln",
+      "cau": "Tôi làm hết sức mình biết, hết sức mình có thể, và tôi định cứ tiếp tục như vậy đến cùng.",
+      "nguyen_van": "I do the very best I know how, the very best I can; and I mean to keep on doing so until the end.",
+      "nguon": "Lời kể của họa sĩ Francis B. Carpenter trong sách Six Months at the White House",
+      "nam": "1866",
+      "ghi_chu": "Lincoln nói khoảng năm 1864."
+    },
+    {
+      "id": "lam-viec-013",
+      "tac_gia": "Ralph Waldo Emerson",
+      "cau": "Chưa có điều vĩ đại nào được thực hiện mà không có nhiệt huyết.",
+      "nguyen_van": "Nothing great was ever achieved without enthusiasm.",
+      "nguon": "Tiểu luận \"Circles\" (Những vòng tròn)",
+      "nam": "1841"
+    },
+    {
+      "id": "lam-viec-014",
+      "tac_gia": "Steve Jobs",
+      "cau": "Cách duy nhất để làm nên việc lớn là yêu việc mình làm. Nếu chưa tìm thấy, hãy tiếp tục tìm. Đừng dừng lại.",
+      "nguyen_van": "The only way to do great work is to love what you do. If you haven't found it yet, keep looking. Don't settle.",
+      "nguon": "Diễn văn tốt nghiệp Đại học Stanford, 12/6/2005",
+      "nam": "2005"
+    },
+    {
+      "id": "lam-viec-015",
+      "tac_gia": "Voltaire",
+      "cau": "Cái tốt nhất là kẻ thù của cái tốt.",
+      "nguyen_van": "Le mieux est l'ennemi du bien.",
+      "nguon": "Bài thơ La Bégueule",
+      "nam": "1772",
+      "ghi_chu": "Voltaire dẫn lại một câu ngạn ngữ Ý: đòi hoàn hảo có thể làm hỏng việc đã đủ tốt."
+    },
+    {
+      "id": "lam-viec-016",
+      "tac_gia": "Blaise Pascal",
+      "cau": "Tôi viết thư này dài hơn thường lệ chỉ vì không có thời gian để viết ngắn hơn.",
+      "nguyen_van": "Je n'ai fait celle-ci plus longue que parce que je n'ai pas eu le loisir de la faire plus courte.",
+      "nguon": "Những lá thư gửi người tỉnh lẻ (Lettres provinciales), thư thứ 16",
+      "nam": "1657"
+    },
+    {
+      "id": "lam-viec-017",
+      "tac_gia": "Johann Wolfgang von Goethe",
+      "cau": "Biết thôi chưa đủ, phải áp dụng; muốn thôi chưa đủ, phải làm.",
+      "nguyen_van": "Es ist nicht genug, zu wissen, man muß auch anwenden; es ist nicht genug, zu wollen, man muß auch tun.",
+      "nguon": "Tiểu thuyết Những năm du hành của Wilhelm Meister (Wilhelm Meisters Wanderjahre), phần châm ngôn",
+      "nam": "1829"
+    }
+  ]
+}

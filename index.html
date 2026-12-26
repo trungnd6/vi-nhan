@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lời vĩ nhân · Câu nói, bài học và lời khuyên của các vĩ nhân</title>
+<meta name="description" content="Tuyển tập câu nói, bài học và lời khuyên của các vĩ nhân ở mọi lĩnh vực, chia theo chủ đề, có nguồn gốc rõ ràng.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>Lời vĩ nhân</h1>
+    <p class="sub">Câu nói, bài học và lời khuyên của các vĩ nhân ở mọi lĩnh vực, chia theo chủ đề, kèm nguồn gốc.</p>
+    <div class="search">
+      <input id="q" type="search" placeholder="Tìm câu nói, tên người, nguồn… (gõ không dấu cũng được)" autocomplete="off">
+    </div>
+    <div class="controls">
+      <select id="field" aria-label="Lọc theo lĩnh vực"><option value="">Mọi lĩnh vực</option></select>
+      <select id="person" aria-label="Lọc theo nhân vật"><option value="">Mọi nhân vật</option></select>
+      <button id="random" type="button">Câu ngẫu nhiên</button>
+    </div>
+    <nav id="themes" class="chips" aria-label="Chủ đề"></nav>
+  </div>
+</header>
+<main class="wrap">
+  <p id="count" class="count"></p>
+  <section id="list" class="list"></section>
+  <section id="misattr" class="misattr" hidden>
+    <h2>Câu hay bị gán nhầm</h2>
+    <p class="note">Những câu nổi tiếng nhưng không phải của người thường được gán, kèm nguồn gốc thật.</p>
+    <div id="misattr-list" class="list"></div>
+  </section>
+  <section class="people">
+    <h2>Danh sách nhân vật</h2>
+    <div id="people"></div>
+  </section>
+</main>
+<footer class="wrap foot">
+  <p>Chỉ đưa vào những câu có nguồn rõ ràng (tác phẩm, bài phát biểu, thư từ, phỏng vấn). Bản dịch tiếng Việt là bản dịch của trang, nguyên văn được giữ ngắn. Thấy sai sót hay muốn góp thêm câu, hãy mở issue trên <a href="https://github.com/trungnd6/vi-nhan">GitHub</a>.</p>
+  <p><a href="CREDITS.md">Nguồn ảnh và ghi công</a></p>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
