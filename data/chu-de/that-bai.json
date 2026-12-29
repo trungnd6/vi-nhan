@@ -293,6 +293,76 @@
       "nguon": "Sách Helen Keller's Journal",
       "nam": "1938",
       "giai_thich": "Những thử thách khó khăn là thứ làm nên con người mạnh mẽ."
+    },
+    {
+      "id": "that-bai-033",
+      "tac_gia": "Khổng Tử",
+      "cau": "Có lỗi thì đừng ngại sửa.",
+      "nguyen_van": "過則勿憚改。",
+      "nguon": "Luận Ngữ, thiên Học Nhi (1.8)",
+      "nam": "thế kỷ 5 TCN",
+      "giai_thich": "Sửa sai sớm bao giờ cũng tốt hơn che giấu."
+    },
+    {
+      "id": "that-bai-034",
+      "tac_gia": "Lão Tử",
+      "cau": "Họa là chỗ dựa của phúc, phúc là chỗ ẩn của họa.",
+      "nguyen_van": "禍兮福之所倚，福兮禍之所伏。",
+      "nguon": "Đạo Đức Kinh, chương 58",
+      "nam": "khoảng thế kỷ 4 TCN",
+      "giai_thich": "Trong cái rủi có cái may và ngược lại; đừng vội tuyệt vọng hay vội mừng."
+    },
+    {
+      "id": "that-bai-035",
+      "tac_gia": "Mạnh Tử",
+      "cau": "Sống nhờ lo âu hoạn nạn, chết vì yên vui hưởng lạc.",
+      "nguyen_van": "生於憂患，死於安樂。",
+      "nguon": "Sách Mạnh Tử, thiên Cáo Tử hạ",
+      "nam": "thế kỷ 4 TCN",
+      "giai_thich": "Khó khăn giữ ta tỉnh táo và mạnh lên; an nhàn quá dễ làm ta suy yếu."
+    },
+    {
+      "id": "that-bai-036",
+      "tac_gia": "Seneca",
+      "cau": "Lửa thử vàng, gian nan thử người mạnh mẽ.",
+      "nguyen_van": "Ignis aurum probat, miseria fortes viros.",
+      "nguon": "Tiểu luận Về sự quan phòng (De Providentia), 5.10",
+      "nam": "khoảng năm 64",
+      "giai_thich": "Khó khăn cho thấy ai thật sự vững vàng."
+    },
+    {
+      "id": "that-bai-037",
+      "tac_gia": "Seneca",
+      "cau": "Tai họa là cơ hội để đức tính được thể hiện.",
+      "nguyen_van": "Calamitas virtutis occasio est.",
+      "nguon": "Tiểu luận Về sự quan phòng (De Providentia), 4.6",
+      "nam": "khoảng năm 64",
+      "giai_thich": "Lúc gặp chuyện xấu là lúc phẩm chất tốt có dịp tỏa sáng."
+    },
+    {
+      "id": "that-bai-038",
+      "tac_gia": "Marcus Aurelius",
+      "cau": "Hãy như mỏm đá trước sóng biển, sóng cứ vỗ mà đá vẫn đứng vững. Gặp chuyện chẳng lành không phải là bất hạnh; chịu đựng nó một cách cao thượng mới là may mắn.",
+      "nguon": "Suy tưởng (Meditations), quyển 4, mục 49",
+      "nam": "khoảng 170–180",
+      "giai_thich": "Điều quyết định không phải là chuyện gì xảy ra, mà là ta đứng vững trước nó ra sao."
+    },
+    {
+      "id": "that-bai-039",
+      "tac_gia": "Epictetus",
+      "cau": "Chính khó khăn cho thấy con người là ai.",
+      "nguon": "Những bài giảng (Discourses), quyển I, chương 24, do Arrian ghi lại",
+      "nam": "khoảng năm 108",
+      "giai_thich": "Hoàn cảnh khó là tấm gương phản chiếu bản lĩnh thật."
+    },
+    {
+      "id": "that-bai-040",
+      "tac_gia": "Helen Keller",
+      "cau": "Khi một cánh cửa hạnh phúc khép lại, một cánh cửa khác mở ra; nhưng ta thường nhìn mãi vào cánh cửa đã đóng mà không thấy cánh cửa đã mở cho mình.",
+      "nguyen_van": "When one door of happiness closes, another opens; but often we look so long at the closed door that we do not see the one which has been opened for us.",
+      "nguon": "Sách We Bereaved",
+      "nam": "1929",
+      "giai_thich": "Đừng mãi tiếc điều đã mất mà bỏ lỡ cơ hội mới."
     }
   ]
 }
