@@ -745,5 +745,68 @@
     "nam": "1813–1855",
     "mo_ta": "Triết gia, nhà thần học",
     "wiki": "Søren_Kierkegaard"
+  },
+  {
+    "ten": "Nguyễn Đình Chiểu",
+    "slug": "nguyen-dinh-chieu",
+    "linh_vuc": "Văn chương, nghệ thuật",
+    "quoc_gia": "Việt Nam",
+    "nam": "1822–1888",
+    "mo_ta": "Nhà thơ yêu nước, tác giả Lục Vân Tiên",
+    "wiki": "Nguyễn_Đình_Chiểu"
+  },
+  {
+    "ten": "Phan Bội Châu",
+    "slug": "phan-boi-chau",
+    "linh_vuc": "Lãnh đạo, chính trị, quân sự",
+    "quoc_gia": "Việt Nam",
+    "nam": "1867–1940",
+    "mo_ta": "Nhà yêu nước, người khởi xướng phong trào Đông Du",
+    "wiki": "Phan_Bội_Châu"
+  },
+  {
+    "ten": "Nguyễn Bỉnh Khiêm",
+    "slug": "nguyen-binh-khiem",
+    "linh_vuc": "Văn chương, nghệ thuật",
+    "quoc_gia": "Việt Nam",
+    "nam": "1491–1585",
+    "mo_ta": "Nhà thơ, nhà giáo, Trạng Trình",
+    "wiki": "Nguyễn_Bỉnh_Khiêm"
+  },
+  {
+    "ten": "Nguyễn Công Trứ",
+    "slug": "nguyen-cong-tru",
+    "linh_vuc": "Văn chương, nghệ thuật",
+    "quoc_gia": "Việt Nam",
+    "nam": "1778–1858",
+    "mo_ta": "Nhà thơ, nhà chính trị triều Nguyễn",
+    "wiki": "Nguyễn_Công_Trứ"
+  },
+  {
+    "ten": "Ovid",
+    "slug": "ovid",
+    "linh_vuc": "Văn chương, nghệ thuật",
+    "quoc_gia": "La Mã",
+    "nam": "43 TCN–khoảng 17",
+    "mo_ta": "Nhà thơ La Mã",
+    "wiki": "Ovid"
+  },
+  {
+    "ten": "Virgil",
+    "slug": "virgil",
+    "linh_vuc": "Văn chương, nghệ thuật",
+    "quoc_gia": "La Mã",
+    "nam": "70–19 TCN",
+    "mo_ta": "Nhà thơ La Mã, tác giả Aeneid",
+    "wiki": "Virgil"
+  },
+  {
+    "ten": "Juvenal",
+    "slug": "juvenal",
+    "linh_vuc": "Văn chương, nghệ thuật",
+    "quoc_gia": "La Mã",
+    "nam": "khoảng thế kỷ 1–2",
+    "mo_ta": "Nhà thơ trào phúng La Mã",
+    "wiki": "Juvenal"
   }
 ]

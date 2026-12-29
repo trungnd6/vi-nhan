@@ -215,6 +215,39 @@
       "nguon": "Thư gửi Lucilius, thư 66, đoạn 32",
       "nam": "khoảng năm 65",
       "giai_thich": "Sống tốt là suy nghĩ đúng rồi làm theo điều đúng."
+    },
+    {
+      "id": "nhan-cach-025",
+      "tac_gia": "Nguyễn Du",
+      "cau": "Có tài mà cậy chi tài, chữ tài liền với chữ tai một vần.",
+      "nguon": "Truyện Kiều (Đoạn trường tân thanh), những câu kết",
+      "nam": "đầu thế kỷ 19",
+      "giai_thich": "Có tài thì đừng kiêu ngạo, vì cậy tài dễ chuốc họa."
+    },
+    {
+      "id": "nhan-cach-026",
+      "tac_gia": "Nguyễn Đình Chiểu",
+      "cau": "Chở bao nhiêu đạo thuyền không khẳm, đâm mấy thằng gian bút chẳng tà.",
+      "nguon": "Truyện thơ Ngư Tiều y thuật vấn đáp",
+      "nam": "khoảng 1867–1888",
+      "giai_thich": "Ngòi bút của người chính trực phải dùng để bảo vệ lẽ phải."
+    },
+    {
+      "id": "nhan-cach-027",
+      "tac_gia": "Nguyễn Đình Chiểu",
+      "cau": "Nhớ câu kiến nghĩa bất vi, làm người thế ấy cũng phi anh hùng.",
+      "nguon": "Truyện thơ Lục Vân Tiên",
+      "nam": "khoảng 1850",
+      "ghi_chu": "\"Kiến nghĩa bất vi\" là thấy việc nghĩa mà không làm, lấy từ Luận Ngữ.",
+      "giai_thich": "Thấy việc đúng mà không dám làm thì không xứng là người có khí phách."
+    },
+    {
+      "id": "nhan-cach-028",
+      "tac_gia": "Hồ Chí Minh",
+      "cau": "Mỗi đảng viên và cán bộ phải thật sự thấm nhuần đạo đức cách mạng, thật sự cần kiệm liêm chính, chí công vô tư.",
+      "nguon": "Di chúc",
+      "nam": "1969",
+      "giai_thich": "Người làm việc chung phải siêng năng, tiết kiệm, trong sạch, ngay thẳng và đặt lợi ích chung lên trên."
     }
   ]
 }

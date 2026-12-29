@@ -141,6 +141,24 @@
     },
     {
       "id": "cuoc-doi-016",
+      "tac_gia": "Juvenal",
+      "cau": "Một tâm hồn lành mạnh trong một thân thể khỏe mạnh.",
+      "nguyen_van": "Mens sana in corpore sano.",
+      "nguon": "Thơ trào phúng (Satire), bài X, câu 356",
+      "nam": "đầu thế kỷ 2",
+      "giai_thich": "Hãy chăm sóc cả sức khỏe lẫn tinh thần."
+    },
+    {
+      "id": "cuoc-doi-017",
+      "tac_gia": "Khổng Tử",
+      "cau": "Người quân tử lòng thản nhiên rộng rãi, kẻ tiểu nhân thì thường lo âu.",
+      "nguyen_van": "君子坦蕩蕩，小人長戚戚。",
+      "nguon": "Luận Ngữ, thiên Thuật Nhi (7.37)",
+      "nam": "thế kỷ 5 TCN",
+      "giai_thich": "Sống ngay thẳng thì lòng nhẹ nhõm, không phải lo lắng toan tính."
+    },
+    {
+      "id": "cuoc-doi-018",
       "tac_gia": "Khổng Tử",
       "cau": "Ta mười lăm tuổi để chí vào việc học, ba mươi tuổi đứng vững, bốn mươi tuổi không còn nghi hoặc, năm mươi tuổi biết mệnh trời.",
       "nguyen_van": "吾十有五而志于學，三十而立，四十而不惑，五十而知天命。",
@@ -150,7 +168,7 @@
       "giai_thich": "Mỗi chặng đời có một việc cần đạt; trưởng thành là một quá trình dài."
     },
     {
-      "id": "cuoc-doi-017",
+      "id": "cuoc-doi-019",
       "tac_gia": "Khổng Tử",
       "cau": "Trôi đi mãi như dòng nước này, ngày đêm không ngừng.",
       "nguyen_van": "逝者如斯夫，不舍晝夜。",
@@ -159,7 +177,7 @@
       "giai_thich": "Thời gian trôi như nước chảy, không bao giờ quay lại."
     },
     {
-      "id": "cuoc-doi-018",
+      "id": "cuoc-doi-020",
       "tac_gia": "Lão Tử",
       "cau": "Bậc thiện cao nhất giống như nước. Nước làm lợi cho muôn vật mà không tranh giành.",
       "nguyen_van": "上善若水。水善利萬物而不爭。",
@@ -168,7 +186,7 @@
       "giai_thich": "Sống mềm mại, có ích và không tranh giành là cách sống tốt nhất."
     },
     {
-      "id": "cuoc-doi-019",
+      "id": "cuoc-doi-021",
       "tac_gia": "Heraclitus",
       "cau": "Không ai tắm hai lần trên cùng một dòng sông.",
       "nguon": "Platon dẫn lại trong đối thoại Cratylus, 402a",
@@ -177,7 +195,7 @@
       "giai_thich": "Mọi thứ luôn thay đổi, cả dòng sông lẫn chính ta."
     },
     {
-      "id": "cuoc-doi-020",
+      "id": "cuoc-doi-022",
       "tac_gia": "Seneca",
       "cau": "Trong khi ta còn trì hoãn, cuộc đời đã vụt qua.",
       "nguyen_van": "Dum differtur, vita transcurrit.",
@@ -186,7 +204,7 @@
       "giai_thich": "Đừng chờ \"khi nào rảnh\" mới sống điều mình muốn."
     },
     {
-      "id": "cuoc-doi-021",
+      "id": "cuoc-doi-023",
       "tac_gia": "Seneca",
       "cau": "Trở ngại lớn nhất của cuộc sống là sự chờ đợi: nó trông vào ngày mai và đánh mất ngày hôm nay.",
       "nguyen_van": "Maximum vivendi impedimentum est exspectatio, quae pendet ex crastino, perdit hodiernum.",
@@ -195,7 +213,7 @@
       "giai_thich": "Mải mê kế hoạch cho tương lai có thể làm ta bỏ lỡ hiện tại."
     },
     {
-      "id": "cuoc-doi-022",
+      "id": "cuoc-doi-024",
       "tac_gia": "Marcus Aurelius",
       "cau": "Mỗi người chỉ sống trong hiện tại, khoảnh khắc ngắn ngủi này; phần còn lại hoặc đã qua, hoặc chưa chắc sẽ đến.",
       "nguon": "Suy tưởng (Meditations), quyển 3, mục 10",
@@ -203,7 +221,7 @@
       "giai_thich": "Hiện tại là thứ duy nhất ta thật sự có."
     },
     {
-      "id": "cuoc-doi-023",
+      "id": "cuoc-doi-025",
       "tac_gia": "William Shakespeare",
       "cau": "Cả thế giới là một sân khấu, và mọi người chỉ là diễn viên.",
       "nguyen_van": "All the world's a stage, And all the men and women merely players.",
@@ -212,7 +230,7 @@
       "giai_thich": "Mỗi người đóng nhiều vai trong đời, rồi lần lượt rời sân khấu."
     },
     {
-      "id": "cuoc-doi-024",
+      "id": "cuoc-doi-026",
       "tac_gia": "Henry David Thoreau",
       "cau": "Tôi vào rừng vì muốn sống một cách có chủ ý, chỉ đối diện với những điều cốt lõi của cuộc sống.",
       "nguyen_van": "I went to the woods because I wished to live deliberately, to front only the essential facts of life.",
@@ -221,7 +239,7 @@
       "giai_thich": "Hãy sống tỉnh táo, tự chọn điều quan trọng thay vì sống theo quán tính."
     },
     {
-      "id": "cuoc-doi-025",
+      "id": "cuoc-doi-027",
       "tac_gia": "Søren Kierkegaard",
       "cau": "Cuộc đời chỉ có thể hiểu được khi nhìn lại, nhưng phải được sống khi nhìn về phía trước.",
       "nguyen_van": "Livet forstaaes baglænds, men maa leves forlænds.",
@@ -230,7 +248,7 @@
       "giai_thich": "Ta chỉ hiểu ý nghĩa của các lựa chọn sau này, nhưng vẫn phải dám chọn ngay bây giờ."
     },
     {
-      "id": "cuoc-doi-026",
+      "id": "cuoc-doi-028",
       "tac_gia": "Blaise Pascal",
       "cau": "Mọi bất hạnh của con người đều đến từ một điều: không biết ngồi yên một mình trong phòng.",
       "nguyen_van": "Tout le malheur des hommes vient d'une seule chose, qui est de ne savoir pas demeurer en repos, dans une chambre.",
@@ -239,7 +257,7 @@
       "giai_thich": "Biết ở yên với chính mình giúp tránh nhiều rắc rối do bồn chồn gây ra."
     },
     {
-      "id": "cuoc-doi-027",
+      "id": "cuoc-doi-029",
       "tac_gia": "Nguyễn Du",
       "cau": "Trăm năm trong cõi người ta, chữ tài chữ mệnh khéo là ghét nhau.",
       "nguon": "Truyện Kiều (Đoạn trường tân thanh), hai câu mở đầu",
@@ -247,7 +265,7 @@
       "giai_thich": "Người có tài thường gặp nhiều trắc trở trong đời."
     },
     {
-      "id": "cuoc-doi-028",
+      "id": "cuoc-doi-030",
       "tac_gia": "Khổng Tử",
       "cau": "Chưa biết được việc sống, sao biết được việc chết?",
       "nguyen_van": "未知生，焉知死？",
@@ -256,7 +274,7 @@
       "giai_thich": "Hãy lo sống tốt ở đời này trước đã."
     },
     {
-      "id": "cuoc-doi-029",
+      "id": "cuoc-doi-031",
       "tac_gia": "Seneca",
       "cau": "Không có cơn gió nào thuận cho người không biết mình đi về bến nào.",
       "nguyen_van": "Ignoranti quem portum petat nullus suus ventus est.",
@@ -265,7 +283,7 @@
       "giai_thich": "Phải có mục tiêu rõ thì mới biết cơ hội nào có ích cho mình."
     },
     {
-      "id": "cuoc-doi-030",
+      "id": "cuoc-doi-032",
       "tac_gia": "Socrates",
       "cau": "Cuộc đời không phải để sống bằng mọi giá, mà là sống cho tốt.",
       "nguon": "Platon, đối thoại Crito, 48b",
@@ -273,13 +291,40 @@
       "giai_thich": "Chất lượng của cuộc sống quan trọng hơn độ dài."
     },
     {
-      "id": "cuoc-doi-031",
+      "id": "cuoc-doi-033",
       "tac_gia": "Helen Keller",
       "cau": "Điều tốt đẹp và đẹp đẽ nhất trên đời không thể nhìn thấy hay chạm vào, mà phải cảm nhận bằng trái tim.",
       "nguyen_van": "The best and most beautiful things in the world cannot be seen or even touched. They must be felt with the heart.",
       "nguon": "Thư gửi Mục sư Phillips Brooks, 8/6/1891, in trong The Story of My Life (1903)",
       "nam": "1891",
       "giai_thich": "Hạnh phúc thật nằm ở cảm xúc và tình cảm, không phải ở vật chất."
+    },
+    {
+      "id": "cuoc-doi-034",
+      "tac_gia": "Nguyễn Du",
+      "cau": "Bắt phong trần phải phong trần, cho thanh cao mới được phần thanh cao.",
+      "nguon": "Truyện Kiều (Đoạn trường tân thanh)",
+      "nam": "đầu thế kỷ 19",
+      "giai_thich": "Có những điều trong đời không do ta chọn; hãy bình tĩnh đón nhận."
+    },
+    {
+      "id": "cuoc-doi-035",
+      "tac_gia": "Nguyễn Bỉnh Khiêm",
+      "cau": "Ta dại, ta tìm nơi vắng vẻ; người khôn, người đến chốn lao xao.",
+      "nguon": "Bài thơ Nôm \"Nhàn\"",
+      "nam": "thế kỷ 16",
+      "ghi_chu": "Chữ \"dại\" và \"khôn\" ở đây mang ý mỉa mai: ông tự nhận dại để tránh xa chốn tranh giành danh lợi.",
+      "giai_thich": "Sống thanh thản, tránh xa tranh giành danh lợi là một lựa chọn khôn ngoan."
+    },
+    {
+      "id": "cuoc-doi-036",
+      "tac_gia": "Phan Bội Châu",
+      "cau": "Làm trai phải lạ ở trên đời, há để càn khôn tự chuyển dời.",
+      "nguyen_van": "生為男子要希奇，肯許乾坤自轉移。",
+      "nguon": "Bài thơ \"Lưu biệt khi xuất dương\"",
+      "nam": "1905",
+      "ghi_chu": "Bản dịch thơ của Tôn Quang Phiệt.",
+      "giai_thich": "Hãy sống có hoài bão, chủ động góp sức thay đổi thời cuộc."
     }
   ]
 }

@@ -133,6 +133,24 @@
     },
     {
       "id": "quan-he-015",
+      "tac_gia": "Aristotle",
+      "cau": "Con người tự bản chất là một sinh vật sống trong cộng đồng.",
+      "nguyen_van": "ὁ ἄνθρωπος φύσει πολιτικὸν ζῷον",
+      "nguon": "Chính trị học (Politics), quyển I, 1253a",
+      "nam": "khoảng 350 TCN",
+      "giai_thich": "Ta cần người khác để sống và phát triển; không ai sống tách biệt hoàn toàn."
+    },
+    {
+      "id": "quan-he-016",
+      "tac_gia": "Seneca",
+      "cau": "Liều thuốc tốt nhất cho cơn giận là sự trì hoãn.",
+      "nguyen_van": "Maximum remedium irae mora est.",
+      "nguon": "Tiểu luận Về cơn giận (De Ira), quyển II",
+      "nam": "khoảng năm 45",
+      "giai_thich": "Khi giận, hãy đợi một chút rồi mới nói hay làm."
+    },
+    {
+      "id": "quan-he-017",
       "tac_gia": "Khổng Tử",
       "cau": "Có bạn từ phương xa đến, chẳng phải là điều vui sao?",
       "nguyen_van": "有朋自遠方來，不亦樂乎？",
@@ -141,7 +159,7 @@
       "giai_thich": "Gặp lại bạn bè là một trong những niềm vui giản dị nhất."
     },
     {
-      "id": "quan-he-016",
+      "id": "quan-he-018",
       "tac_gia": "Khổng Tử",
       "cau": "Người quân tử hòa hợp mà không a dua; kẻ tiểu nhân a dua mà không hòa hợp.",
       "nguyen_van": "君子和而不同，小人同而不和。",
@@ -150,7 +168,7 @@
       "giai_thich": "Sống hòa thuận không có nghĩa là lúc nào cũng phải đồng ý với người khác."
     },
     {
-      "id": "quan-he-017",
+      "id": "quan-he-019",
       "tac_gia": "Mạnh Tử",
       "cau": "Yêu người thì người luôn yêu lại; kính người thì người luôn kính lại.",
       "nguyen_van": "愛人者，人恆愛之；敬人者，人恆敬之。",
@@ -159,7 +177,7 @@
       "giai_thich": "Cách ta đối xử với người khác thường quay về với chính ta."
     },
     {
-      "id": "quan-he-018",
+      "id": "quan-he-020",
       "tac_gia": "Lão Tử",
       "cau": "Lấy đức mà báo oán.",
       "nguyen_van": "報怨以德。",
@@ -168,7 +186,7 @@
       "giai_thich": "Đáp lại điều xấu bằng điều tốt để chấm dứt vòng oán thù."
     },
     {
-      "id": "quan-he-019",
+      "id": "quan-he-021",
       "tac_gia": "Aristotle",
       "cau": "Không ai muốn sống mà không có bạn bè, dù có mọi thứ tốt đẹp khác.",
       "nguon": "Đạo đức học Nicomachus, quyển VIII, 1155a",
@@ -176,7 +194,7 @@
       "giai_thich": "Của cải hay địa vị không thay được tình bạn."
     },
     {
-      "id": "quan-he-020",
+      "id": "quan-he-022",
       "tac_gia": "Cicero",
       "cau": "Tình bạn làm niềm vui rực rỡ hơn, và làm nỗi buồn nhẹ đi vì được chia sẻ.",
       "nguyen_van": "Secundas res splendidiores facit amicitia et adversas partiens communicansque leviores.",
@@ -185,7 +203,7 @@
       "giai_thich": "Có bạn thì vui được nhân đôi, buồn được chia nửa."
     },
     {
-      "id": "quan-he-021",
+      "id": "quan-he-023",
       "tac_gia": "Epicurus",
       "cau": "Trong mọi điều trí tuệ mang lại cho một đời hạnh phúc, lớn nhất là có được tình bạn.",
       "nguon": "Những học thuyết chính (Kyriai Doxai), mục 27",
@@ -193,7 +211,7 @@
       "giai_thich": "Bạn bè là nền tảng quan trọng nhất của hạnh phúc."
     },
     {
-      "id": "quan-he-022",
+      "id": "quan-he-024",
       "tac_gia": "Seneca",
       "cau": "Hãy cân nhắc thật lâu trước khi nhận ai làm bạn; nhưng khi đã nhận, hãy đón họ bằng cả tấm lòng.",
       "nguon": "Thư gửi Lucilius, thư 3, đoạn 2",
@@ -201,7 +219,7 @@
       "giai_thich": "Chọn bạn thì kỹ, nhưng đã là bạn thì tin trọn vẹn."
     },
     {
-      "id": "quan-he-023",
+      "id": "quan-he-025",
       "tac_gia": "Đức Phật",
       "cau": "Nếu gặp người trí chỉ ra lỗi lầm của mình, hãy theo người ấy như theo người chỉ chỗ có kho báu.",
       "nguon": "Kinh Pháp Cú (Dhammapada), câu 76",
@@ -209,7 +227,7 @@
       "giai_thich": "Người dám góp ý thẳng thắn với ta là người quý."
     },
     {
-      "id": "quan-he-024",
+      "id": "quan-he-026",
       "tac_gia": "Benjamin Franklin",
       "cau": "Cá và khách để ba ngày đều bốc mùi.",
       "nguyen_van": "Fish and visitors stink in three days.",
@@ -218,7 +236,7 @@
       "giai_thich": "Làm khách cũng cần biết chừng mực, đừng ở lâu làm phiền chủ nhà."
     },
     {
-      "id": "quan-he-025",
+      "id": "quan-he-027",
       "tac_gia": "William Shakespeare",
       "cau": "Đừng đi vay, cũng đừng cho vay; vì cho vay thường mất cả tiền lẫn bạn.",
       "nguyen_van": "Neither a borrower nor a lender be; For loan oft loses both itself and friend.",
@@ -227,7 +245,7 @@
       "giai_thich": "Chuyện tiền nong dễ làm sứt mẻ tình bạn."
     },
     {
-      "id": "quan-he-026",
+      "id": "quan-he-028",
       "tac_gia": "Khổng Tử",
       "cau": "Người có lòng nhân, mình muốn đứng vững thì giúp người khác đứng vững, mình muốn thành đạt thì giúp người khác thành đạt.",
       "nguyen_van": "己欲立而立人，己欲達而達人。",
@@ -236,7 +254,7 @@
       "giai_thich": "Giúp người khác cùng tiến bộ cũng là cách mình tiến bộ."
     },
     {
-      "id": "quan-he-027",
+      "id": "quan-he-029",
       "tac_gia": "Khổng Tử",
       "cau": "Không lo người không biết mình, chỉ lo mình không biết người.",
       "nguyen_van": "不患人之不己知，患不知人也。",
@@ -245,7 +263,7 @@
       "giai_thich": "Thay vì mong được người khác hiểu, hãy cố hiểu người khác trước."
     },
     {
-      "id": "quan-he-028",
+      "id": "quan-he-030",
       "tac_gia": "Khổng Tử",
       "cau": "Lấy sự ngay thẳng đáp lại oán thù, lấy ân đức đáp lại ân đức.",
       "nguyen_van": "以直報怨，以德報德。",
@@ -254,7 +272,7 @@
       "giai_thich": "Đối xử công bằng với người làm hại mình, và biết ơn người tốt với mình."
     },
     {
-      "id": "quan-he-029",
+      "id": "quan-he-031",
       "tac_gia": "Seneca",
       "cau": "Ở đâu có con người, ở đó có cơ hội làm điều tốt.",
       "nguyen_van": "Ubicumque homo est, ibi benefici locus est.",
@@ -263,7 +281,7 @@
       "giai_thich": "Lúc nào và ở đâu ta cũng có thể giúp ai đó."
     },
     {
-      "id": "quan-he-030",
+      "id": "quan-he-032",
       "tac_gia": "Marcus Aurelius",
       "cau": "Con người sinh ra là vì nhau. Vậy hãy dạy họ, hoặc hãy chịu đựng họ.",
       "nguon": "Suy tưởng (Meditations), quyển 8, mục 59",
@@ -271,7 +289,7 @@
       "giai_thich": "Khi ai đó làm sai, hoặc giúp họ hiểu ra, hoặc kiên nhẫn với họ."
     },
     {
-      "id": "quan-he-031",
+      "id": "quan-he-033",
       "tac_gia": "Benjamin Franklin",
       "cau": "Hãy yêu cả kẻ thù của bạn, vì họ chỉ ra lỗi lầm của bạn.",
       "nguyen_van": "Love your Enemies, for they tell you your Faults.",
@@ -280,7 +298,7 @@
       "giai_thich": "Lời chỉ trích, kể cả từ người không ưa mình, vẫn có thể giúp mình tiến bộ."
     },
     {
-      "id": "quan-he-032",
+      "id": "quan-he-034",
       "tac_gia": "William Shakespeare",
       "cau": "Tình yêu không nhìn bằng đôi mắt mà bằng tâm hồn.",
       "nguyen_van": "Love looks not with the eyes, but with the mind.",

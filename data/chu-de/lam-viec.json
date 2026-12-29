@@ -161,6 +161,35 @@
     },
     {
       "id": "lam-viec-018",
+      "tac_gia": "Horace",
+      "cau": "Bắt đầu là đã xong một nửa.",
+      "nguyen_van": "Dimidium facti qui coepit habet.",
+      "nguon": "Thư (Epistulae), quyển I, bài 2, câu 40",
+      "nam": "khoảng 20 TCN",
+      "ghi_chu": "Ý này thường bị gán cho Aristotle.",
+      "giai_thich": "Khó nhất là bắt đầu; đã bắt tay vào thì phần còn lại dễ hơn nhiều."
+    },
+    {
+      "id": "lam-viec-019",
+      "tac_gia": "Ovid",
+      "cau": "Giọt nước nhỏ mãi cũng làm mòn đá.",
+      "nguyen_van": "Gutta cavat lapidem.",
+      "nguon": "Thư từ Pontus (Epistulae ex Ponto), quyển IV, bài 10, câu 5",
+      "nam": "khoảng năm 13",
+      "giai_thich": "Sức nhỏ mà bền bỉ thì việc khó mấy cũng xong."
+    },
+    {
+      "id": "lam-viec-020",
+      "tac_gia": "Aristotle",
+      "cau": "Một con én không làm nên mùa hè, một ngày cũng vậy.",
+      "nguyen_van": "μία γὰρ χελιδὼν ἔαρ οὐ ποιεῖ, οὐδὲ μία ἡμέρα",
+      "nguon": "Đạo đức học Nicomachus, quyển I, 1098a",
+      "nam": "khoảng 340 TCN",
+      "ghi_chu": "Tiếng Việt quen nói \"một con én không làm nên mùa xuân\".",
+      "giai_thich": "Một lần làm tốt chưa đủ; giá trị đến từ sự bền bỉ lâu dài."
+    },
+    {
+      "id": "lam-viec-021",
       "tac_gia": "Khổng Tử",
       "cau": "Người thợ muốn làm tốt công việc, trước hết phải mài sắc dụng cụ.",
       "nguyen_van": "工欲善其事，必先利其器。",
@@ -169,7 +198,7 @@
       "giai_thich": "Chuẩn bị kỹ công cụ và năng lực trước thì việc mới làm tốt."
     },
     {
-      "id": "lam-viec-019",
+      "id": "lam-viec-022",
       "tac_gia": "Khổng Tử",
       "cau": "Muốn nhanh thì không tới được, ham lợi nhỏ thì việc lớn không thành.",
       "nguyen_van": "欲速則不達，見小利則大事不成。",
@@ -178,7 +207,7 @@
       "giai_thich": "Vội vàng và tham cái lợi trước mắt thường làm hỏng mục tiêu lớn."
     },
     {
-      "id": "lam-viec-020",
+      "id": "lam-viec-023",
       "tac_gia": "Lão Tử",
       "cau": "Việc khó trong thiên hạ ắt bắt đầu từ chỗ dễ; việc lớn trong thiên hạ ắt bắt đầu từ chỗ nhỏ.",
       "nguyen_van": "天下難事，必作於易；天下大事，必作於細。",
@@ -187,7 +216,7 @@
       "giai_thich": "Muốn làm việc lớn, hãy bắt tay từ phần nhỏ và dễ nhất."
     },
     {
-      "id": "lam-viec-021",
+      "id": "lam-viec-024",
       "tac_gia": "Tuân Tử",
       "cau": "Không gom từng bước nhỏ thì không đi được nghìn dặm; không gom những dòng suối nhỏ thì không thành sông biển.",
       "nguyen_van": "不積跬步，無以至千里；不積小流，無以成江海。",
@@ -197,7 +226,7 @@
       "hinh": "assets/hinh/buoc-nho.svg"
     },
     {
-      "id": "lam-viec-022",
+      "id": "lam-viec-025",
       "tac_gia": "Tuân Tử",
       "cau": "Khắc mà bỏ dở thì gỗ mục cũng không gãy; khắc mãi không thôi thì vàng đá cũng chạm được.",
       "nguyen_van": "鍥而舍之，朽木不折；鍥而不舍，金石可鏤。",
@@ -206,7 +235,7 @@
       "giai_thich": "Bền bỉ quan trọng hơn sức mạnh: việc khó mấy cũng xong nếu không bỏ cuộc."
     },
     {
-      "id": "lam-viec-023",
+      "id": "lam-viec-026",
       "tac_gia": "Benjamin Franklin",
       "cau": "Siêng năng là mẹ của may mắn.",
       "nguyen_van": "Diligence is the mother of good luck.",
@@ -215,7 +244,7 @@
       "giai_thich": "Người chăm chỉ thường được gọi là \"may mắn\", nhưng may mắn ấy do họ tự tạo ra."
     },
     {
-      "id": "lam-viec-024",
+      "id": "lam-viec-027",
       "tac_gia": "Benjamin Franklin",
       "cau": "Đừng để đến mai việc mà hôm nay bạn có thể làm.",
       "nguyen_van": "Never leave that till tomorrow which you can do today.",
@@ -224,7 +253,7 @@
       "giai_thich": "Trì hoãn làm việc dồn lại và cơ hội trôi qua."
     },
     {
-      "id": "lam-viec-025",
+      "id": "lam-viec-028",
       "tac_gia": "Marie Curie",
       "cau": "Cuộc sống không dễ dàng với bất kỳ ai. Nhưng thì sao chứ? Ta phải kiên trì và trên hết là tin vào chính mình.",
       "nguyen_van": "Life is not easy for any of us. But what of that? We must have perseverance and above all confidence in ourselves.",
@@ -233,7 +262,7 @@
       "giai_thich": "Khó khăn là chuyện chung của mọi người; khác biệt nằm ở sự bền bỉ và niềm tin vào bản thân."
     },
     {
-      "id": "lam-viec-026",
+      "id": "lam-viec-029",
       "tac_gia": "Vincent van Gogh",
       "cau": "Tôi luôn làm những việc mình chưa làm được, để học cách làm được nó.",
       "nguyen_van": "I am always doing what I cannot do yet, in order to learn how to do it.",
@@ -242,7 +271,7 @@
       "giai_thich": "Muốn tiến bộ thì phải liên tục thử những việc vượt quá khả năng hiện tại."
     },
     {
-      "id": "lam-viec-027",
+      "id": "lam-viec-030",
       "tac_gia": "Steve Jobs",
       "cau": "Người ta nghĩ tập trung là nói \"có\" với việc cần tập trung. Không phải vậy. Tập trung là nói \"không\" với hàng trăm ý tưởng hay khác.",
       "nguyen_van": "People think focus means saying yes to the thing you've got to focus on. But that's not what it means at all. It means saying no to the hundred other good ideas.",
@@ -251,7 +280,7 @@
       "giai_thich": "Tập trung thật sự đòi hỏi dám bỏ qua nhiều thứ cũng hấp dẫn."
     },
     {
-      "id": "lam-viec-028",
+      "id": "lam-viec-031",
       "tac_gia": "Jeff Bezos",
       "cau": "Ngày thứ Hai là trì trệ, rồi lạc hậu, rồi suy tàn đau đớn, rồi cái chết. Vì vậy, lúc nào cũng phải là Ngày thứ Nhất.",
       "nguyen_van": "Day 2 is stasis. Followed by irrelevance. Followed by excruciating, painful decline. Followed by death. And that is why it is always Day 1.",
@@ -260,7 +289,7 @@
       "giai_thich": "Hãy làm việc với tinh thần của ngày đầu khởi nghiệp: nhanh, tò mò và không tự mãn."
     },
     {
-      "id": "lam-viec-029",
+      "id": "lam-viec-032",
       "tac_gia": "Michael Jordan",
       "cau": "Tài năng giúp thắng trận, nhưng tinh thần đồng đội và trí tuệ mới giúp giành chức vô địch.",
       "nguyen_van": "Talent wins games, but teamwork and intelligence win championships.",
@@ -269,7 +298,7 @@
       "giai_thich": "Một người giỏi có thể thắng một trận; một đội biết phối hợp mới thắng cả mùa."
     },
     {
-      "id": "lam-viec-030",
+      "id": "lam-viec-033",
       "tac_gia": "Khổng Tử",
       "cau": "Không lo không có địa vị, chỉ lo mình chưa có tài để đứng vào địa vị ấy.",
       "nguyen_van": "不患無位，患所以立。",
@@ -278,7 +307,7 @@
       "giai_thich": "Hãy lo trau dồi năng lực, cơ hội sẽ đến sau."
     },
     {
-      "id": "lam-viec-031",
+      "id": "lam-viec-034",
       "tac_gia": "Lão Tử",
       "cau": "Người ta làm việc thường hỏng khi sắp xong. Thận trọng lúc cuối như lúc đầu thì không hỏng việc.",
       "nguyen_van": "民之從事，常於幾成而敗之。慎終如始，則無敗事。",
@@ -287,7 +316,7 @@
       "giai_thich": "Giai đoạn gần xong dễ chủ quan nhất; hãy giữ sự cẩn thận đến cùng."
     },
     {
-      "id": "lam-viec-032",
+      "id": "lam-viec-035",
       "tac_gia": "Aristotle",
       "cau": "Những việc phải học rồi mới làm được, ta học chúng bằng cách làm.",
       "nguon": "Đạo đức học Nicomachus, quyển II, 1103a",
@@ -295,7 +324,7 @@
       "giai_thich": "Kỹ năng đến từ thực hành, không chỉ từ sách vở."
     },
     {
-      "id": "lam-viec-033",
+      "id": "lam-viec-036",
       "tac_gia": "Marcus Aurelius",
       "cau": "Lúc bình minh, khi thấy khó rời giường, hãy tự nhủ: ta thức dậy để làm công việc của một con người.",
       "nguon": "Suy tưởng (Meditations), quyển 5, mục 1",
@@ -303,7 +332,7 @@
       "giai_thich": "Ngày mới bắt đầu bằng việc nhớ ra mình sống để làm điều có ích."
     },
     {
-      "id": "lam-viec-034",
+      "id": "lam-viec-037",
       "tac_gia": "Benjamin Franklin",
       "cau": "Đi ngủ sớm, dậy sớm làm con người khỏe mạnh, giàu có và khôn ngoan.",
       "nguyen_van": "Early to bed and early to rise, makes a man healthy, wealthy and wise.",
@@ -312,7 +341,7 @@
       "giai_thich": "Nếp sinh hoạt điều độ là nền tảng cho sức khỏe và công việc."
     },
     {
-      "id": "lam-viec-035",
+      "id": "lam-viec-038",
       "tac_gia": "Benjamin Franklin",
       "cau": "Những nhát rìu nhỏ đốn ngã cây sồi lớn.",
       "nguyen_van": "Little strokes fell great oaks.",
@@ -321,7 +350,7 @@
       "giai_thich": "Kiên trì làm từng chút một thì việc lớn đến đâu cũng xong."
     },
     {
-      "id": "lam-viec-036",
+      "id": "lam-viec-039",
       "tac_gia": "Isaac Newton",
       "cau": "Nếu tôi có giúp ích được gì cho mọi người, đó chỉ nhờ siêng năng và suy nghĩ kiên nhẫn.",
       "nguyen_van": "If I have done the public any service this way, it is due to nothing but industry and a patient thought.",
@@ -330,13 +359,21 @@
       "giai_thich": "Ngay cả thiên tài cũng dựa vào chăm chỉ và kiên nhẫn nhiều hơn là năng khiếu."
     },
     {
-      "id": "lam-viec-037",
+      "id": "lam-viec-040",
       "tac_gia": "Henry Ford",
       "cau": "Không việc gì là quá khó nếu bạn chia nó thành những việc nhỏ.",
       "nguyen_van": "Nothing is particularly hard if you divide it into small jobs.",
       "nguon": "Tự truyện My Life and Work (Cuộc đời và sự nghiệp của tôi)",
       "nam": "1922",
       "giai_thich": "Chia nhỏ công việc lớn thành từng phần để dễ bắt tay làm."
+    },
+    {
+      "id": "lam-viec-041",
+      "tac_gia": "Nguyễn Công Trứ",
+      "cau": "Đã mang tiếng ở trong trời đất, phải có danh gì với núi sông.",
+      "nguon": "Bài thơ \"Đi thi tự vịnh\"",
+      "nam": "đầu thế kỷ 19",
+      "giai_thich": "Đã sống thì hãy làm được điều gì có ích cho đời."
     }
   ]
 }
