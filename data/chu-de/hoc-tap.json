@@ -324,6 +324,96 @@
       "nam": "2005",
       "ghi_chu": "Jobs mượn câu này từ trang bìa cuối của tạp chí The Whole Earth Catalog (1974).",
       "giai_thich": "Đừng bao giờ thấy đủ, và đừng sợ thử những điều người khác cho là ngốc nghếch."
+    },
+    {
+      "id": "hoc-tap-036",
+      "tac_gia": "Khổng Tử",
+      "cau": "Biết không bằng thích, thích không bằng lấy đó làm vui.",
+      "nguyen_van": "知之者不如好之者，好之者不如樂之者。",
+      "nguon": "Luận Ngữ, thiên Ung Dã (6.20)",
+      "nam": "thế kỷ 5 TCN",
+      "giai_thich": "Học vì thích và thấy vui thì đi xa hơn học vì bắt buộc."
+    },
+    {
+      "id": "hoc-tap-037",
+      "tac_gia": "Khổng Tử",
+      "cau": "Học không biết chán, dạy người không biết mỏi.",
+      "nguyen_van": "學而不厭，誨人不倦。",
+      "nguon": "Luận Ngữ, thiên Thuật Nhi (7.2)",
+      "nam": "thế kỷ 5 TCN",
+      "giai_thich": "Người thầy tốt cũng là người không ngừng học."
+    },
+    {
+      "id": "hoc-tap-038",
+      "tac_gia": "Khổng Tử",
+      "cau": "Sáng dạ mà ham học, không xấu hổ khi hỏi người dưới mình.",
+      "nguyen_van": "敏而好學，不恥下問。",
+      "nguon": "Luận Ngữ, thiên Công Dã Tràng (5.15)",
+      "nam": "thế kỷ 5 TCN",
+      "giai_thich": "Muốn học thì đừng ngại hỏi bất kỳ ai, kể cả người ít tuổi hay ít chức hơn."
+    },
+    {
+      "id": "hoc-tap-039",
+      "tac_gia": "Aristotle",
+      "cau": "Mọi người tự bản chất đều khao khát hiểu biết.",
+      "nguyen_van": "Πάντες ἄνθρωποι τοῦ εἰδέναι ὀρέγονται φύσει.",
+      "nguon": "Siêu hình học (Metaphysics), quyển I, câu mở đầu",
+      "nam": "thế kỷ 4 TCN",
+      "giai_thich": "Muốn biết là bản năng tự nhiên của con người."
+    },
+    {
+      "id": "hoc-tap-040",
+      "tac_gia": "Platon",
+      "cau": "Đừng dạy trẻ bằng ép buộc và khắc nghiệt, mà hãy dẫn dắt chúng bằng những gì làm chúng thích thú.",
+      "nguon": "Cộng hòa (Politeia), quyển VII, 536e",
+      "nam": "khoảng 375 TCN",
+      "giai_thich": "Trẻ học tốt nhất khi việc học hấp dẫn, không phải khi bị ép."
+    },
+    {
+      "id": "hoc-tap-041",
+      "tac_gia": "Seneca",
+      "cau": "Ở khắp mọi nơi tức là chẳng ở đâu cả.",
+      "nguyen_van": "Nusquam est qui ubique est.",
+      "nguon": "Thư gửi Lucilius, thư 2, đoạn 2",
+      "nam": "khoảng năm 65",
+      "ghi_chu": "Seneca nói về việc đọc lan man quá nhiều sách mà không đọc kỹ cuốn nào.",
+      "giai_thich": "Đọc ít mà sâu tốt hơn đọc nhiều mà hời hợt."
+    },
+    {
+      "id": "hoc-tap-042",
+      "tac_gia": "Isaac Newton",
+      "cau": "Tôi chỉ như một đứa trẻ chơi đùa trên bờ biển, nhặt được viên sỏi nhẵn hơn, trong khi cả đại dương chân lý vẫn còn chưa được khám phá trước mặt.",
+      "nguon": "David Brewster ghi lại trong sách Memoirs of Sir Isaac Newton (1855), như lời Newton nói gần cuối đời",
+      "nam": "1855",
+      "giai_thich": "Người hiểu biết nhiều càng thấy rõ mình còn biết rất ít."
+    },
+    {
+      "id": "hoc-tap-043",
+      "tac_gia": "Albert Einstein",
+      "cau": "Giáo dục là thứ còn lại sau khi ta đã quên hết những gì học ở trường.",
+      "nguyen_van": "Education is that which remains, if one has forgotten everything he learned in school.",
+      "nguon": "Bài nói \"On Education\" tại Đại học bang New York, Albany, 15/10/1936",
+      "nam": "1936",
+      "ghi_chu": "Einstein nói ông dẫn lại lời của một người hóm hỉnh, không phải câu của chính ông.",
+      "giai_thich": "Điều quý nhất của giáo dục là cách nghĩ và thói quen, không phải những dữ kiện thuộc lòng."
+    },
+    {
+      "id": "hoc-tap-044",
+      "tac_gia": "Michel de Montaigne",
+      "cau": "Một cái đầu được rèn tốt hơn một cái đầu nhồi đầy.",
+      "nguyen_van": "Mieux une tête bien faite que bien pleine.",
+      "nguon": "Tiểu luận (Essais), quyển I, chương 26 \"Về việc dạy trẻ\"",
+      "nam": "1580",
+      "giai_thich": "Biết cách suy nghĩ quan trọng hơn thuộc nhiều kiến thức."
+    },
+    {
+      "id": "hoc-tap-045",
+      "tac_gia": "Francis Bacon",
+      "cau": "Có sách chỉ cần nếm, có sách cần nuốt, và vài cuốn phải nhai kỹ, tiêu hóa.",
+      "nguyen_van": "Some books are to be tasted, others to be swallowed, and some few to be chewed and digested.",
+      "nguon": "Tiểu luận \"Of Studies\" (Về việc học), trong tập Essays",
+      "nam": "1625",
+      "giai_thich": "Mỗi cuốn sách xứng với một cách đọc khác nhau; hãy dành thời gian sâu cho sách thật hay."
     }
   ]
 }
