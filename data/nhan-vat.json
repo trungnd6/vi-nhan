@@ -590,5 +590,45 @@
     "quoc_gia": "Pháp",
     "nam": "1596–1650",
     "mo_ta": "Triết gia, nhà toán học"
+  },
+  {
+    "ten": "J. K. Rowling",
+    "slug": "j-k-rowling",
+    "linh_vuc": "Văn chương, nghệ thuật",
+    "quoc_gia": "Anh",
+    "nam": "sinh 1965",
+    "mo_ta": "Nhà văn, tác giả bộ truyện Harry Potter"
+  },
+  {
+    "ten": "Samuel Beckett",
+    "slug": "samuel-beckett",
+    "linh_vuc": "Văn chương, nghệ thuật",
+    "quoc_gia": "Ireland",
+    "nam": "1906–1989",
+    "mo_ta": "Nhà viết kịch, giải Nobel Văn học 1969"
+  },
+  {
+    "ten": "Henry Ford",
+    "slug": "henry-ford",
+    "linh_vuc": "Kinh doanh, phát minh",
+    "quoc_gia": "Mỹ",
+    "nam": "1863–1947",
+    "mo_ta": "Nhà sáng lập hãng xe Ford"
+  },
+  {
+    "ten": "Rudyard Kipling",
+    "slug": "rudyard-kipling",
+    "linh_vuc": "Văn chương, nghệ thuật",
+    "quoc_gia": "Anh",
+    "nam": "1865–1936",
+    "mo_ta": "Nhà văn, nhà thơ, giải Nobel Văn học 1907"
+  },
+  {
+    "ten": "Franklin D. Roosevelt",
+    "slug": "franklin-d-roosevelt",
+    "linh_vuc": "Lãnh đạo, chính trị, quân sự",
+    "quoc_gia": "Mỹ",
+    "nam": "1882–1945",
+    "mo_ta": "Tổng thống thứ 32 của Mỹ"
   }
 ]
