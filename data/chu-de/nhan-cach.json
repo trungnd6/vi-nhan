@@ -138,6 +138,24 @@
     },
     {
       "id": "nhan-cach-016",
+      "tac_gia": "Warren Buffett",
+      "cau": "Làm công ty mất tiền, tôi sẽ thông cảm. Làm công ty mất dù chỉ một chút uy tín, tôi sẽ không khoan nhượng.",
+      "nguyen_van": "Lose money for the firm, and I will be understanding; lose a shred of reputation for the firm, and I will be ruthless.",
+      "nguon": "Lời khai trước Quốc hội Mỹ về vụ bê bối của ngân hàng Salomon Brothers, 4/9/1991",
+      "nam": "1991",
+      "giai_thich": "Tiền mất có thể kiếm lại, uy tín mất thì rất khó lấy lại."
+    },
+    {
+      "id": "nhan-cach-017",
+      "tac_gia": "Warren Buffett",
+      "cau": "Khi tuyển người, hãy tìm ba điều: chính trực, thông minh và năng nổ. Nếu thiếu điều đầu tiên, hai điều sau sẽ hại chính bạn.",
+      "nguyen_van": "You should look for three things: integrity, intelligence, and energy. And if they don't have the first, the other two will kill you.",
+      "nguon": "Bài nói chuyện với sinh viên Đại học Florida",
+      "nam": "1998",
+      "giai_thich": "Người giỏi mà không trung thực còn nguy hiểm hơn người kém."
+    },
+    {
+      "id": "nhan-cach-018",
       "tac_gia": "Khổng Tử",
       "cau": "Thấy người hiền thì nghĩ cách cho bằng người; thấy kẻ không hiền thì tự xét lại mình.",
       "nguyen_van": "見賢思齊焉，見不賢而內自省也。",
@@ -146,7 +164,7 @@
       "giai_thich": "Người tốt là tấm gương để học, người xấu là tấm gương để tự sửa."
     },
     {
-      "id": "nhan-cach-017",
+      "id": "nhan-cach-019",
       "tac_gia": "Khổng Tử",
       "cau": "Người quân tử đòi hỏi ở mình, kẻ tiểu nhân đòi hỏi ở người.",
       "nguyen_van": "君子求諸己，小人求諸人。",
@@ -155,7 +173,7 @@
       "giai_thich": "Khi có chuyện, người trưởng thành tìm lỗi ở mình trước."
     },
     {
-      "id": "nhan-cach-018",
+      "id": "nhan-cach-020",
       "tac_gia": "Lão Tử",
       "cau": "Lời thật thì không đẹp, lời đẹp thì không thật.",
       "nguyen_van": "信言不美，美言不信。",
@@ -164,7 +182,7 @@
       "giai_thich": "Hãy cẩn trọng với lời nói quá ngọt; sự thật thường mộc mạc."
     },
     {
-      "id": "nhan-cach-019",
+      "id": "nhan-cach-021",
       "tac_gia": "Mạnh Tử",
       "cau": "Giàu sang không làm mê hoặc, nghèo hèn không làm thay lòng, uy lực không khuất phục được, như thế mới là bậc đại trượng phu.",
       "nguyen_van": "富貴不能淫，貧賤不能移，威武不能屈，此之謂大丈夫。",
@@ -173,7 +191,7 @@
       "giai_thich": "Người có bản lĩnh giữ được mình trong mọi hoàn cảnh."
     },
     {
-      "id": "nhan-cach-020",
+      "id": "nhan-cach-022",
       "tac_gia": "Socrates",
       "cau": "Chịu bất công còn hơn làm điều bất công.",
       "nguon": "Platon, đối thoại Gorgias, 469c",
@@ -181,7 +199,7 @@
       "giai_thich": "Làm hại người khác làm hỏng chính mình, còn bị hại thì nhân cách vẫn nguyên vẹn."
     },
     {
-      "id": "nhan-cach-021",
+      "id": "nhan-cach-023",
       "tac_gia": "Khổng Tử",
       "cau": "Người quân tử hiểu về nghĩa, kẻ tiểu nhân hiểu về lợi.",
       "nguyen_van": "君子喻於義，小人喻於利。",
@@ -190,7 +208,7 @@
       "giai_thich": "Người tử tế cân nhắc điều đúng trước, không chỉ điều có lợi."
     },
     {
-      "id": "nhan-cach-022",
+      "id": "nhan-cach-024",
       "tac_gia": "Khổng Tử",
       "cau": "Người mà không có chữ tín thì không biết làm sao được.",
       "nguyen_van": "人而無信，不知其可也。",
@@ -199,7 +217,7 @@
       "giai_thich": "Mất uy tín thì khó làm được việc gì với ai."
     },
     {
-      "id": "nhan-cach-023",
+      "id": "nhan-cach-025",
       "tac_gia": "Lão Tử",
       "cau": "Người biết thì không nói, người nói thì không biết.",
       "nguyen_van": "知者不言，言者不知。",
@@ -208,7 +226,7 @@
       "giai_thich": "Người hiểu sâu thường khiêm tốn; người khoe khoang nhiều khi lại hiểu ít."
     },
     {
-      "id": "nhan-cach-024",
+      "id": "nhan-cach-026",
       "tac_gia": "Seneca",
       "cau": "Đức hạnh không gì khác hơn là lý trí ngay thẳng.",
       "nguyen_van": "Virtus non aliud quam recta ratio est.",
@@ -217,7 +235,7 @@
       "giai_thich": "Sống tốt là suy nghĩ đúng rồi làm theo điều đúng."
     },
     {
-      "id": "nhan-cach-025",
+      "id": "nhan-cach-027",
       "tac_gia": "Nguyễn Du",
       "cau": "Có tài mà cậy chi tài, chữ tài liền với chữ tai một vần.",
       "nguon": "Truyện Kiều (Đoạn trường tân thanh), những câu kết",
@@ -225,7 +243,7 @@
       "giai_thich": "Có tài thì đừng kiêu ngạo, vì cậy tài dễ chuốc họa."
     },
     {
-      "id": "nhan-cach-026",
+      "id": "nhan-cach-028",
       "tac_gia": "Nguyễn Đình Chiểu",
       "cau": "Chở bao nhiêu đạo thuyền không khẳm, đâm mấy thằng gian bút chẳng tà.",
       "nguon": "Truyện thơ Ngư Tiều y thuật vấn đáp",
@@ -233,7 +251,7 @@
       "giai_thich": "Ngòi bút của người chính trực phải dùng để bảo vệ lẽ phải."
     },
     {
-      "id": "nhan-cach-027",
+      "id": "nhan-cach-029",
       "tac_gia": "Nguyễn Đình Chiểu",
       "cau": "Nhớ câu kiến nghĩa bất vi, làm người thế ấy cũng phi anh hùng.",
       "nguon": "Truyện thơ Lục Vân Tiên",
@@ -242,7 +260,7 @@
       "giai_thich": "Thấy việc đúng mà không dám làm thì không xứng là người có khí phách."
     },
     {
-      "id": "nhan-cach-028",
+      "id": "nhan-cach-030",
       "tac_gia": "Hồ Chí Minh",
       "cau": "Mỗi đảng viên và cán bộ phải thật sự thấm nhuần đạo đức cách mạng, thật sự cần kiệm liêm chính, chí công vô tư.",
       "nguon": "Di chúc",

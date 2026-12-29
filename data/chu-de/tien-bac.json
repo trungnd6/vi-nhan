@@ -133,6 +133,90 @@
     },
     {
       "id": "tien-bac-015",
+      "tac_gia": "Warren Buffett",
+      "cau": "Mua một công ty tuyệt vời với giá hợp lý tốt hơn nhiều so với mua một công ty bình thường với giá tuyệt vời.",
+      "nguyen_van": "It's far better to buy a wonderful company at a fair price than a fair company at a wonderful price.",
+      "nguon": "Thư gửi cổ đông Berkshire Hathaway cho năm 1989",
+      "nam": "1990",
+      "giai_thich": "Chất lượng của thứ mình mua quan trọng hơn việc mua được rẻ."
+    },
+    {
+      "id": "tien-bac-016",
+      "tac_gia": "Warren Buffett",
+      "cau": "Thời gian là bạn của doanh nghiệp tuyệt vời, là kẻ thù của doanh nghiệp tầm thường.",
+      "nguyen_van": "Time is the friend of the wonderful business, the enemy of the mediocre.",
+      "nguon": "Thư gửi cổ đông Berkshire Hathaway cho năm 1989",
+      "nam": "1990",
+      "giai_thich": "Giữ lâu một thứ tốt thì giá trị tăng dần; giữ lâu một thứ kém thì càng thiệt."
+    },
+    {
+      "id": "tien-bac-017",
+      "tac_gia": "Warren Buffett",
+      "cau": "Nếu bạn không sẵn lòng sở hữu một cổ phiếu trong mười năm, đừng nghĩ đến việc sở hữu nó dù chỉ mười phút.",
+      "nguyen_van": "If you aren't willing to own a stock for ten years, don't even think about owning it for ten minutes.",
+      "nguon": "Thư gửi cổ đông Berkshire Hathaway cho năm 1996",
+      "nam": "1997",
+      "giai_thich": "Đầu tư là cam kết lâu dài, không phải lướt sóng ngắn hạn."
+    },
+    {
+      "id": "tien-bac-018",
+      "tac_gia": "Warren Buffett",
+      "cau": "Hãy nhớ rằng anh Thị Trường ở đó để phục vụ bạn, không phải để dẫn dắt bạn.",
+      "nguyen_van": "Mr. Market is there to serve you, not to guide you.",
+      "nguon": "Thư gửi cổ đông Berkshire Hathaway cho năm 1987",
+      "nam": "1988",
+      "ghi_chu": "\"Anh Thị Trường\" là hình ảnh Buffett mượn từ thầy mình, Benjamin Graham.",
+      "giai_thich": "Giá thị trường lên xuống thất thường; hãy tận dụng nó thay vì để nó điều khiển quyết định của mình."
+    },
+    {
+      "id": "tien-bac-019",
+      "tac_gia": "Warren Buffett",
+      "cau": "Tin xấu là người bạn tốt nhất của nhà đầu tư. Nó cho bạn cơ hội mua một phần tương lai nước Mỹ với giá hời.",
+      "nguyen_van": "Bad news is an investor's best friend. It lets you buy a slice of America's future at a marked-down price.",
+      "nguon": "Bài viết \"Buy American. I Am.\" trên báo The New York Times, 16/10/2008",
+      "nam": "2008",
+      "giai_thich": "Lúc mọi người hoảng sợ bán tháo thường là lúc có thể mua tài sản tốt với giá rẻ."
+    },
+    {
+      "id": "tien-bac-020",
+      "tac_gia": "Warren Buffett",
+      "cau": "Nếu bạn đợi chim cổ đỏ về, mùa xuân sẽ qua mất.",
+      "nguyen_van": "If you wait for the robins, spring will be over.",
+      "nguon": "Bài viết \"Buy American. I Am.\" trên báo The New York Times, 16/10/2008",
+      "nam": "2008",
+      "giai_thich": "Đợi mọi thứ chắc chắn tốt lên mới hành động thì thường đã muộn."
+    },
+    {
+      "id": "tien-bac-021",
+      "tac_gia": "Warren Buffett",
+      "cau": "Bạn không cần là chuyên gia mới đạt được lợi nhuận đầu tư hợp lý.",
+      "nguyen_van": "You don't need to be an expert in order to achieve satisfactory investment returns.",
+      "nguon": "Thư gửi cổ đông Berkshire Hathaway cho năm 2013",
+      "nam": "2014",
+      "ghi_chu": "Trong cùng lá thư, Buffett kể ông dặn người quản lý tài sản cho vợ mình: để 10% tiền mặt vào trái phiếu chính phủ ngắn hạn và 90% vào quỹ chỉ số S&P 500 chi phí thấp.",
+      "giai_thich": "Người bình thường vẫn đầu tư tốt nếu giữ cách làm đơn giản, chi phí thấp và kiên nhẫn."
+    },
+    {
+      "id": "tien-bac-022",
+      "tac_gia": "Warren Buffett",
+      "cau": "Khi hàng nghìn tỷ đô la được quản lý bởi những người thu phí cao, thường chính người quản lý mới hưởng lợi lớn, không phải khách hàng.",
+      "nguyen_van": "When trillions of dollars are managed by Wall Streeters charging high fees, it will usually be the managers who reap outsized profits, not the clients.",
+      "nguon": "Thư gửi cổ đông Berkshire Hathaway cho năm 2016",
+      "nam": "2017",
+      "giai_thich": "Phí cao âm thầm ăn mòn lợi nhuận của bạn; hãy để ý chi phí khi đầu tư."
+    },
+    {
+      "id": "tien-bac-023",
+      "tac_gia": "Warren Buffett",
+      "cau": "Nếu chúng tôi tiêu cho bản thân hơn 1% số tài sản của tôi, hạnh phúc và sự sung túc của chúng tôi cũng chẳng tăng thêm.",
+      "nguyen_van": "Were we to use more than 1% of my claim checks on ourselves, neither our happiness nor our well-being would be enhanced.",
+      "nguon": "Thư cam kết cho đi tài sản (The Giving Pledge), 6/2010",
+      "nam": "2010",
+      "ghi_chu": "Buffett cam kết cho đi hơn 99% tài sản của mình.",
+      "giai_thich": "Qua một mức đủ sống, nhiều tiền hơn không làm ta hạnh phúc hơn; nó có thể giúp được người khác."
+    },
+    {
+      "id": "tien-bac-024",
       "tac_gia": "Khổng Tử",
       "cau": "Ăn cơm rau, uống nước lã, co tay làm gối, niềm vui cũng ở trong đó. Giàu sang mà bất nghĩa, với ta như mây nổi.",
       "nguyen_van": "飯疏食飲水，曲肱而枕之，樂亦在其中矣。不義而富且貴，於我如浮雲。",
@@ -141,7 +225,7 @@
       "giai_thich": "Sống đạm bạc vẫn vui; của cải có được bằng cách sai trái thì chẳng đáng giá."
     },
     {
-      "id": "tien-bac-016",
+      "id": "tien-bac-025",
       "tac_gia": "Lão Tử",
       "cau": "Họa không gì lớn bằng không biết đủ.",
       "nguyen_van": "禍莫大於不知足。",
@@ -150,7 +234,7 @@
       "giai_thich": "Lòng tham không đáy là gốc của nhiều tai họa."
     },
     {
-      "id": "tien-bac-017",
+      "id": "tien-bac-026",
       "tac_gia": "Seneca",
       "cau": "Sống theo tự nhiên thì không bao giờ nghèo; sống theo thiên hạ thì không bao giờ giàu.",
       "nguyen_van": "Si ad naturam vives, numquam eris pauper; si ad opiniones, numquam eris dives.",
@@ -159,7 +243,7 @@
       "giai_thich": "Nhu cầu thật thì ít; chạy theo ánh mắt người khác thì bao nhiêu cũng không đủ."
     },
     {
-      "id": "tien-bac-018",
+      "id": "tien-bac-027",
       "tac_gia": "Marcus Aurelius",
       "cau": "Cần rất ít thứ để có một cuộc sống hạnh phúc.",
       "nguon": "Suy tưởng (Meditations), quyển 7, mục 67",
@@ -167,7 +251,7 @@
       "giai_thich": "Hạnh phúc phụ thuộc vào cách sống và suy nghĩ hơn là vào tài sản."
     },
     {
-      "id": "tien-bac-019",
+      "id": "tien-bac-028",
       "tac_gia": "Benjamin Franklin",
       "cau": "Một xu tiết kiệm bằng hai xu kiếm được.",
       "nguyen_van": "A penny sav'd is Twopence clear.",
@@ -176,7 +260,7 @@
       "giai_thich": "Tiết kiệm cũng có giá trị như làm ra thêm tiền."
     },
     {
-      "id": "tien-bac-020",
+      "id": "tien-bac-029",
       "tac_gia": "Benjamin Franklin",
       "cau": "Ai đi vay mượn là đi tìm nỗi buồn.",
       "nguyen_van": "He that goes a borrowing goes a sorrowing.",
@@ -185,7 +269,7 @@
       "giai_thich": "Nợ nần đem lại lo âu; hãy tránh vay khi không thật cần."
     },
     {
-      "id": "tien-bac-021",
+      "id": "tien-bac-030",
       "tac_gia": "Henry David Thoreau",
       "cau": "Người giàu nhất là người có những niềm vui rẻ nhất.",
       "nguyen_van": "That man is the richest whose pleasures are the cheapest.",
@@ -194,7 +278,7 @@
       "giai_thich": "Ai biết vui với những thứ đơn giản thì đã giàu có."
     },
     {
-      "id": "tien-bac-022",
+      "id": "tien-bac-031",
       "tac_gia": "Warren Buffett",
       "cau": "Chỉ khi thủy triều rút, bạn mới biết ai đang bơi mà không mặc đồ.",
       "nguyen_van": "You only find out who is swimming naked when the tide goes out.",
@@ -203,7 +287,7 @@
       "giai_thich": "Lúc thị trường đi xuống mới lộ ra ai đầu tư liều lĩnh."
     },
     {
-      "id": "tien-bac-023",
+      "id": "tien-bac-032",
       "tac_gia": "Warren Buffett",
       "cau": "Thời gian nắm giữ chúng tôi thích nhất là mãi mãi.",
       "nguyen_van": "Our favorite holding period is forever.",
@@ -213,7 +297,7 @@
       "hinh": "assets/hinh/lai-kep.svg"
     },
     {
-      "id": "tien-bac-024",
+      "id": "tien-bac-033",
       "tac_gia": "Khổng Tử",
       "cau": "Giàu sang là điều ai cũng muốn, nhưng nếu không có được bằng con đường chính đáng thì không nhận.",
       "nguyen_van": "富與貴，是人之所欲也；不以其道得之，不處也。",
@@ -222,7 +306,7 @@
       "giai_thich": "Muốn giàu không sai, nhưng phải giàu bằng cách đúng đắn."
     },
     {
-      "id": "tien-bac-025",
+      "id": "tien-bac-034",
       "tac_gia": "Lão Tử",
       "cau": "Vàng ngọc đầy nhà, không ai giữ được mãi.",
       "nguyen_van": "金玉滿堂，莫之能守。",
@@ -231,7 +315,7 @@
       "giai_thich": "Của cải nhiều đến đâu cũng không bền; đừng đặt hết giá trị đời mình vào đó."
     },
     {
-      "id": "tien-bac-026",
+      "id": "tien-bac-035",
       "tac_gia": "Epicurus",
       "cau": "Với người thấy đủ vẫn là quá ít, thì chẳng có gì là đủ.",
       "nguon": "Những câu nói Vatican (Gnomologium Vaticanum), câu 68",
@@ -239,7 +323,7 @@
       "giai_thich": "Nếu không biết đủ, có bao nhiêu cũng vẫn thấy thiếu."
     },
     {
-      "id": "tien-bac-027",
+      "id": "tien-bac-036",
       "tac_gia": "Benjamin Franklin",
       "cau": "Thà đi ngủ không ăn tối còn hơn thức dậy mang nợ.",
       "nguyen_van": "Rather go to bed supperless than rise in debt.",
@@ -248,7 +332,7 @@
       "giai_thich": "Chịu thiếu thốn một chút còn hơn vay nợ để tiêu xài."
     },
     {
-      "id": "tien-bac-028",
+      "id": "tien-bac-037",
       "tac_gia": "Mark Twain",
       "cau": "Kẻ ngốc nói: đừng bỏ hết trứng vào một giỏ. Người khôn nói: hãy bỏ hết trứng vào một giỏ, rồi canh cái giỏ ấy thật kỹ.",
       "nguyen_van": "Put all your eggs in the one basket and—WATCH THAT BASKET.",
