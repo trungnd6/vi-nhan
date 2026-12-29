@@ -158,6 +158,153 @@
       "nguyen_van": "The first principle is that you must not fool yourself, and you are the easiest person to fool.",
       "nguon": "Diễn văn tốt nghiệp Caltech, \"Cargo Cult Science\"",
       "nam": "1974"
+    },
+    {
+      "id": "hoc-tap-020",
+      "tac_gia": "Khổng Tử",
+      "cau": "Học rồi thường xuyên ôn luyện, chẳng phải là điều vui sao?",
+      "nguyen_van": "學而時習之，不亦說乎？",
+      "nguon": "Luận Ngữ, thiên Học Nhi (1.1)",
+      "nam": "thế kỷ 5 TCN",
+      "giai_thich": "Học xong phải luyện tập thường xuyên, và chính việc luyện tập đó đem lại niềm vui."
+    },
+    {
+      "id": "hoc-tap-021",
+      "tac_gia": "Khổng Tử",
+      "cau": "Ôn lại cái cũ mà biết thêm cái mới, thì có thể làm thầy được.",
+      "nguyen_van": "溫故而知新，可以為師矣。",
+      "nguon": "Luận Ngữ, thiên Vi Chính (2.11)",
+      "nam": "thế kỷ 5 TCN",
+      "giai_thich": "Kiến thức cũ là nền để hiểu cái mới; ai làm được việc đó thì đủ sức dạy người khác."
+    },
+    {
+      "id": "hoc-tap-022",
+      "tac_gia": "Tuân Tử",
+      "cau": "Màu xanh lấy từ cây chàm mà xanh hơn chàm.",
+      "nguyen_van": "青，取之於藍，而青於藍。",
+      "nguon": "Sách Tuân Tử, thiên Khuyến học",
+      "nam": "thế kỷ 3 TCN",
+      "ghi_chu": "Thành ngữ \"con hơn cha, trò hơn thầy\" thường dẫn câu này.",
+      "giai_thich": "Nhờ học hỏi, học trò có thể vượt cả thầy."
+    },
+    {
+      "id": "hoc-tap-023",
+      "tac_gia": "Tuân Tử",
+      "cau": "Việc học không thể dừng lại.",
+      "nguyen_van": "學不可以已。",
+      "nguon": "Sách Tuân Tử, thiên Khuyến học (câu mở đầu)",
+      "nam": "thế kỷ 3 TCN",
+      "giai_thich": "Học là việc cả đời, không có điểm kết thúc."
+    },
+    {
+      "id": "hoc-tap-024",
+      "tac_gia": "Tuân Tử",
+      "cau": "Không nghe không bằng nghe, nghe không bằng thấy, thấy không bằng hiểu, hiểu không bằng làm.",
+      "nguyen_van": "不聞不若聞之，聞之不若見之，見之不若知之，知之不若行之。",
+      "nguon": "Sách Tuân Tử, thiên Nho hiệu",
+      "nam": "thế kỷ 3 TCN",
+      "giai_thich": "Mỗi bậc sau sâu hơn bậc trước: tự tay làm là cách học chắc nhất."
+    },
+    {
+      "id": "hoc-tap-025",
+      "tac_gia": "Socrates",
+      "cau": "Ngạc nhiên là cảm xúc của triết gia; triết học không có khởi đầu nào khác.",
+      "nguyen_van": "μάλα γὰρ φιλοσόφου τοῦτο τὸ πάθος, τὸ θαυμάζειν",
+      "nguon": "Platon, đối thoại Theaetetus, 155d",
+      "nam": "khoảng 369 TCN",
+      "giai_thich": "Mọi hiểu biết bắt đầu từ việc thấy lạ và muốn hỏi \"tại sao\"."
+    },
+    {
+      "id": "hoc-tap-026",
+      "tac_gia": "Plutarch",
+      "cau": "Trí óc không phải cái bình cần đổ đầy, mà như củi cần được nhóm lửa.",
+      "nguon": "Tiểu luận Về việc lắng nghe (De auditu), 48C",
+      "nam": "khoảng năm 100",
+      "ghi_chu": "Câu quen thuộc \"giáo dục không phải là đổ đầy một cái thùng mà là thắp lên ngọn lửa\" là cách nói lại về sau.",
+      "giai_thich": "Dạy học tốt là khơi dậy ham muốn tự học, không phải nhồi kiến thức."
+    },
+    {
+      "id": "hoc-tap-027",
+      "tac_gia": "Seneca",
+      "cau": "Con người học trong khi dạy.",
+      "nguyen_van": "Homines dum docent discunt.",
+      "nguon": "Thư gửi Lucilius, thư 7, đoạn 8",
+      "nam": "khoảng năm 65",
+      "giai_thich": "Giảng lại cho người khác là cách tốt để chính mình hiểu sâu hơn."
+    },
+    {
+      "id": "hoc-tap-028",
+      "tac_gia": "Albert Einstein",
+      "cau": "Tôi không có tài năng gì đặc biệt. Tôi chỉ tò mò một cách say mê.",
+      "nguyen_van": "I have no special talent. I am only passionately curious.",
+      "nguon": "Thư gửi Carl Seelig, 11/3/1952",
+      "nam": "1952",
+      "giai_thich": "Sự tò mò bền bỉ có thể quan trọng hơn năng khiếu bẩm sinh."
+    },
+    {
+      "id": "hoc-tap-029",
+      "tac_gia": "Francis Bacon",
+      "cau": "Bản thân tri thức là sức mạnh.",
+      "nguyen_van": "Ipsa scientia potestas est.",
+      "nguon": "Meditationes Sacrae, mục \"Về dị giáo\"",
+      "nam": "1597",
+      "giai_thich": "Hiểu biết cho con người khả năng làm chủ và thay đổi hoàn cảnh."
+    },
+    {
+      "id": "hoc-tap-030",
+      "tac_gia": "Francis Bacon",
+      "cau": "Đọc làm nên người đầy đặn, trò chuyện làm nên người nhanh nhạy, viết làm nên người chính xác.",
+      "nguyen_van": "Reading maketh a full man; conference a ready man; and writing an exact man.",
+      "nguon": "Tiểu luận \"Of Studies\" (Về việc học), trong tập Essays",
+      "nam": "1625",
+      "giai_thich": "Mỗi cách học rèn một khả năng khác nhau: đọc để có kiến thức, nói để phản xạ, viết để suy nghĩ chặt chẽ."
+    },
+    {
+      "id": "hoc-tap-031",
+      "tac_gia": "Michel de Montaigne",
+      "cau": "Tôi biết gì?",
+      "nguyen_van": "Que sais-je ?",
+      "nguon": "Tiểu luận (Essais), quyển II, chương 12",
+      "nam": "1580",
+      "ghi_chu": "Montaigne lấy câu này làm phương châm của mình.",
+      "giai_thich": "Luôn tự hỏi lại điều mình tưởng là chắc chắn."
+    },
+    {
+      "id": "hoc-tap-032",
+      "tac_gia": "René Descartes",
+      "cau": "Tôi tư duy, vậy tôi tồn tại.",
+      "nguyen_van": "Je pense, donc je suis.",
+      "nguon": "Luận về phương pháp (Discours de la méthode), phần 4",
+      "nam": "1637",
+      "giai_thich": "Ngay cả khi nghi ngờ mọi thứ, việc mình đang suy nghĩ là điều không thể nghi ngờ."
+    },
+    {
+      "id": "hoc-tap-033",
+      "tac_gia": "René Descartes",
+      "cau": "Chia mỗi khó khăn cần xem xét thành càng nhiều phần nhỏ càng tốt, để giải quyết chúng dễ hơn.",
+      "nguyen_van": "Diviser chacune des difficultés que j'examinerais en autant de parcelles qu'il se pourrait.",
+      "nguon": "Luận về phương pháp (Discours de la méthode), phần 2, quy tắc thứ hai",
+      "nam": "1637",
+      "giai_thich": "Bài toán lớn sẽ dễ hơn khi chia thành nhiều bài toán nhỏ."
+    },
+    {
+      "id": "hoc-tap-034",
+      "tac_gia": "Richard Feynman",
+      "cau": "Tôi học được từ rất sớm sự khác biệt giữa biết tên một thứ và hiểu thứ đó.",
+      "nguyen_van": "I learned very early the difference between knowing the name of something and knowing something.",
+      "nguon": "Sách What Do You Care What Other People Think?",
+      "nam": "1988",
+      "giai_thich": "Thuộc tên gọi chưa phải là hiểu; phải biết nó hoạt động ra sao."
+    },
+    {
+      "id": "hoc-tap-035",
+      "tac_gia": "Steve Jobs",
+      "cau": "Hãy luôn khao khát. Hãy cứ dại khờ.",
+      "nguyen_van": "Stay Hungry. Stay Foolish.",
+      "nguon": "Diễn văn tốt nghiệp Đại học Stanford, 12/6/2005",
+      "nam": "2005",
+      "ghi_chu": "Jobs mượn câu này từ trang bìa cuối của tạp chí The Whole Earth Catalog (1974).",
+      "giai_thich": "Đừng bao giờ thấy đủ, và đừng sợ thử những điều người khác cho là ngốc nghếch."
     }
   ]
 }

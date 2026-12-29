@@ -550,5 +550,45 @@
     "quoc_gia": "Mỹ, Hồng Kông",
     "nam": "1940–1973",
     "mo_ta": "Võ sư, diễn viên"
+  },
+  {
+    "ten": "Tuân Tử",
+    "slug": "tuan-tu",
+    "linh_vuc": "Triết học, tư tưởng",
+    "quoc_gia": "Trung Quốc",
+    "nam": "khoảng 310–235 TCN",
+    "mo_ta": "Nhà Nho thời Chiến Quốc"
+  },
+  {
+    "ten": "Plutarch",
+    "slug": "plutarch",
+    "linh_vuc": "Triết học, tư tưởng",
+    "quoc_gia": "Hy Lạp",
+    "nam": "khoảng 46–120",
+    "mo_ta": "Nhà viết tiểu sử, triết gia"
+  },
+  {
+    "ten": "Francis Bacon",
+    "slug": "francis-bacon",
+    "linh_vuc": "Triết học, tư tưởng",
+    "quoc_gia": "Anh",
+    "nam": "1561–1626",
+    "mo_ta": "Triết gia, chính khách, người đặt nền cho phương pháp khoa học"
+  },
+  {
+    "ten": "Michel de Montaigne",
+    "slug": "michel-de-montaigne",
+    "linh_vuc": "Triết học, tư tưởng",
+    "quoc_gia": "Pháp",
+    "nam": "1533–1592",
+    "mo_ta": "Nhà tiểu luận"
+  },
+  {
+    "ten": "René Descartes",
+    "slug": "rene-descartes",
+    "linh_vuc": "Triết học, tư tưởng",
+    "quoc_gia": "Pháp",
+    "nam": "1596–1650",
+    "mo_ta": "Triết gia, nhà toán học"
   }
 ]
