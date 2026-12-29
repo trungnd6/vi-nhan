@@ -120,6 +120,50 @@
       "nguyen_van": "In the end, we are our choices.",
       "nguon": "Diễn văn tại lễ tốt nghiệp Đại học Princeton, 30/5/2010",
       "nam": "2010"
+    },
+    {
+      "id": "nhan-cach-016",
+      "tac_gia": "Khổng Tử",
+      "cau": "Thấy người hiền thì nghĩ cách cho bằng người; thấy kẻ không hiền thì tự xét lại mình.",
+      "nguyen_van": "見賢思齊焉，見不賢而內自省也。",
+      "nguon": "Luận Ngữ, thiên Lý Nhân (4.17)",
+      "nam": "thế kỷ 5 TCN",
+      "giai_thich": "Người tốt là tấm gương để học, người xấu là tấm gương để tự sửa."
+    },
+    {
+      "id": "nhan-cach-017",
+      "tac_gia": "Khổng Tử",
+      "cau": "Người quân tử đòi hỏi ở mình, kẻ tiểu nhân đòi hỏi ở người.",
+      "nguyen_van": "君子求諸己，小人求諸人。",
+      "nguon": "Luận Ngữ, thiên Vệ Linh Công (15.21)",
+      "nam": "thế kỷ 5 TCN",
+      "giai_thich": "Khi có chuyện, người trưởng thành tìm lỗi ở mình trước."
+    },
+    {
+      "id": "nhan-cach-018",
+      "tac_gia": "Lão Tử",
+      "cau": "Lời thật thì không đẹp, lời đẹp thì không thật.",
+      "nguyen_van": "信言不美，美言不信。",
+      "nguon": "Đạo Đức Kinh, chương 81",
+      "nam": "khoảng thế kỷ 4 TCN",
+      "giai_thich": "Hãy cẩn trọng với lời nói quá ngọt; sự thật thường mộc mạc."
+    },
+    {
+      "id": "nhan-cach-019",
+      "tac_gia": "Mạnh Tử",
+      "cau": "Giàu sang không làm mê hoặc, nghèo hèn không làm thay lòng, uy lực không khuất phục được, như thế mới là bậc đại trượng phu.",
+      "nguyen_van": "富貴不能淫，貧賤不能移，威武不能屈，此之謂大丈夫。",
+      "nguon": "Sách Mạnh Tử, thiên Đằng Văn Công hạ",
+      "nam": "thế kỷ 4 TCN",
+      "giai_thich": "Người có bản lĩnh giữ được mình trong mọi hoàn cảnh."
+    },
+    {
+      "id": "nhan-cach-020",
+      "tac_gia": "Socrates",
+      "cau": "Chịu bất công còn hơn làm điều bất công.",
+      "nguon": "Platon, đối thoại Gorgias, 469c",
+      "nam": "khoảng 380 TCN",
+      "giai_thich": "Làm hại người khác làm hỏng chính mình, còn bị hại thì nhân cách vẫn nguyên vẹn."
     }
   ]
 }
