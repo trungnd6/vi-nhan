@@ -140,6 +140,114 @@
       "nguyen_van": "Es ist nicht genug, zu wissen, man muß auch anwenden; es ist nicht genug, zu wollen, man muß auch tun.",
       "nguon": "Tiểu thuyết Những năm du hành của Wilhelm Meister (Wilhelm Meisters Wanderjahre), phần châm ngôn",
       "nam": "1829"
+    },
+    {
+      "id": "lam-viec-018",
+      "tac_gia": "Khổng Tử",
+      "cau": "Người thợ muốn làm tốt công việc, trước hết phải mài sắc dụng cụ.",
+      "nguyen_van": "工欲善其事，必先利其器。",
+      "nguon": "Luận Ngữ, thiên Vệ Linh Công (15.10)",
+      "nam": "thế kỷ 5 TCN",
+      "giai_thich": "Chuẩn bị kỹ công cụ và năng lực trước thì việc mới làm tốt."
+    },
+    {
+      "id": "lam-viec-019",
+      "tac_gia": "Khổng Tử",
+      "cau": "Muốn nhanh thì không tới được, ham lợi nhỏ thì việc lớn không thành.",
+      "nguyen_van": "欲速則不達，見小利則大事不成。",
+      "nguon": "Luận Ngữ, thiên Tử Lộ (13.17)",
+      "nam": "thế kỷ 5 TCN",
+      "giai_thich": "Vội vàng và tham cái lợi trước mắt thường làm hỏng mục tiêu lớn."
+    },
+    {
+      "id": "lam-viec-020",
+      "tac_gia": "Lão Tử",
+      "cau": "Việc khó trong thiên hạ ắt bắt đầu từ chỗ dễ; việc lớn trong thiên hạ ắt bắt đầu từ chỗ nhỏ.",
+      "nguyen_van": "天下難事，必作於易；天下大事，必作於細。",
+      "nguon": "Đạo Đức Kinh, chương 63",
+      "nam": "khoảng thế kỷ 4 TCN",
+      "giai_thich": "Muốn làm việc lớn, hãy bắt tay từ phần nhỏ và dễ nhất."
+    },
+    {
+      "id": "lam-viec-021",
+      "tac_gia": "Tuân Tử",
+      "cau": "Không gom từng bước nhỏ thì không đi được nghìn dặm; không gom những dòng suối nhỏ thì không thành sông biển.",
+      "nguyen_van": "不積跬步，無以至千里；不積小流，無以成江海。",
+      "nguon": "Sách Tuân Tử, thiên Khuyến học",
+      "nam": "thế kỷ 3 TCN",
+      "giai_thich": "Thành quả lớn là tổng của rất nhiều cố gắng nhỏ mỗi ngày."
+    },
+    {
+      "id": "lam-viec-022",
+      "tac_gia": "Tuân Tử",
+      "cau": "Khắc mà bỏ dở thì gỗ mục cũng không gãy; khắc mãi không thôi thì vàng đá cũng chạm được.",
+      "nguyen_van": "鍥而舍之，朽木不折；鍥而不舍，金石可鏤。",
+      "nguon": "Sách Tuân Tử, thiên Khuyến học",
+      "nam": "thế kỷ 3 TCN",
+      "giai_thich": "Bền bỉ quan trọng hơn sức mạnh: việc khó mấy cũng xong nếu không bỏ cuộc."
+    },
+    {
+      "id": "lam-viec-023",
+      "tac_gia": "Benjamin Franklin",
+      "cau": "Siêng năng là mẹ của may mắn.",
+      "nguyen_van": "Diligence is the mother of good luck.",
+      "nguon": "Niên lịch Poor Richard's Almanack, in lại trong The Way to Wealth (1758)",
+      "nam": "1736",
+      "giai_thich": "Người chăm chỉ thường được gọi là \"may mắn\", nhưng may mắn ấy do họ tự tạo ra."
+    },
+    {
+      "id": "lam-viec-024",
+      "tac_gia": "Benjamin Franklin",
+      "cau": "Đừng để đến mai việc mà hôm nay bạn có thể làm.",
+      "nguyen_van": "Never leave that till tomorrow which you can do today.",
+      "nguon": "Bài The Way to Wealth (Con đường đến giàu có)",
+      "nam": "1758",
+      "giai_thich": "Trì hoãn làm việc dồn lại và cơ hội trôi qua."
+    },
+    {
+      "id": "lam-viec-025",
+      "tac_gia": "Marie Curie",
+      "cau": "Cuộc sống không dễ dàng với bất kỳ ai. Nhưng thì sao chứ? Ta phải kiên trì và trên hết là tin vào chính mình.",
+      "nguyen_van": "Life is not easy for any of us. But what of that? We must have perseverance and above all confidence in ourselves.",
+      "nguon": "Ève Curie dẫn lại trong sách \"Madame Curie\"",
+      "nam": "1937",
+      "giai_thich": "Khó khăn là chuyện chung của mọi người; khác biệt nằm ở sự bền bỉ và niềm tin vào bản thân."
+    },
+    {
+      "id": "lam-viec-026",
+      "tac_gia": "Vincent van Gogh",
+      "cau": "Tôi luôn làm những việc mình chưa làm được, để học cách làm được nó.",
+      "nguyen_van": "I am always doing what I cannot do yet, in order to learn how to do it.",
+      "nguon": "Thư gửi họa sĩ Anthon van Rappard, tháng 8/1885",
+      "nam": "1885",
+      "giai_thich": "Muốn tiến bộ thì phải liên tục thử những việc vượt quá khả năng hiện tại."
+    },
+    {
+      "id": "lam-viec-027",
+      "tac_gia": "Steve Jobs",
+      "cau": "Người ta nghĩ tập trung là nói \"có\" với việc cần tập trung. Không phải vậy. Tập trung là nói \"không\" với hàng trăm ý tưởng hay khác.",
+      "nguyen_van": "People think focus means saying yes to the thing you've got to focus on. But that's not what it means at all. It means saying no to the hundred other good ideas.",
+      "nguon": "Hội nghị nhà phát triển Apple (WWDC)",
+      "nam": "1997",
+      "giai_thich": "Tập trung thật sự đòi hỏi dám bỏ qua nhiều thứ cũng hấp dẫn."
+    },
+    {
+      "id": "lam-viec-028",
+      "tac_gia": "Jeff Bezos",
+      "cau": "Ngày thứ Hai là trì trệ, rồi lạc hậu, rồi suy tàn đau đớn, rồi cái chết. Vì vậy, lúc nào cũng phải là Ngày thứ Nhất.",
+      "nguyen_van": "Day 2 is stasis. Followed by irrelevance. Followed by excruciating, painful decline. Followed by death. And that is why it is always Day 1.",
+      "nguon": "Thư gửi cổ đông Amazon cho năm 2016",
+      "nam": "2017",
+      "giai_thich": "Hãy làm việc với tinh thần của ngày đầu khởi nghiệp: nhanh, tò mò và không tự mãn."
+    },
+    {
+      "id": "lam-viec-029",
+      "tac_gia": "Michael Jordan",
+      "cau": "Tài năng giúp thắng trận, nhưng tinh thần đồng đội và trí tuệ mới giúp giành chức vô địch.",
+      "nguyen_van": "Talent wins games, but teamwork and intelligence win championships.",
+      "nguon": "Sách I Can't Accept Not Trying",
+      "nam": "1994",
+      "giai_thich": "Một người giỏi có thể thắng một trận; một đội biết phối hợp mới thắng cả mùa."
     }
   ]
 }
