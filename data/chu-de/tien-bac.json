@@ -9,7 +9,8 @@
       "cau": "Biết đủ là giàu.",
       "nguyen_van": "知足者富。",
       "nguon": "Đạo Đức Kinh, chương 33",
-      "nam": "khoảng thế kỷ 4 TCN"
+      "nam": "khoảng thế kỷ 4 TCN",
+      "giai_thich": "Hài lòng với những gì mình có là sự giàu có thật."
     },
     {
       "id": "tien-bac-002",
@@ -17,7 +18,8 @@
       "cau": "Biết đủ thì không nhục, biết dừng thì không nguy.",
       "nguyen_van": "知足不辱，知止不殆。",
       "nguon": "Đạo Đức Kinh, chương 44",
-      "nam": "khoảng thế kỷ 4 TCN"
+      "nam": "khoảng thế kỷ 4 TCN",
+      "giai_thich": "Biết điểm dừng giúp tránh tham lam và rắc rối."
     },
     {
       "id": "tien-bac-003",
@@ -25,7 +27,8 @@
       "cau": "Người nghèo không phải là người có ít, mà là người muốn nhiều hơn.",
       "nguyen_van": "Non qui parum habet, sed qui plus cupit, pauper est.",
       "nguon": "Thư gửi Lucilius, thư 2, đoạn 6",
-      "nam": "khoảng năm 65"
+      "nam": "khoảng năm 65",
+      "giai_thich": "Nghèo hay giàu nằm ở lòng ham muốn hơn là ở số tiền."
     },
     {
       "id": "tien-bac-004",
@@ -33,7 +36,8 @@
       "cau": "Muốn làm Pythocles giàu có, đừng thêm tiền cho anh ta, hãy bớt ham muốn của anh ta.",
       "nguyen_van": "Si vis Pythoclea divitem facere, non pecuniae adiciendum sed cupiditati detrahendum est.",
       "nguon": "Seneca dẫn lại trong Thư gửi Lucilius, thư 21, đoạn 7",
-      "nam": "thế kỷ 3 TCN"
+      "nam": "thế kỷ 3 TCN",
+      "giai_thich": "Bớt ham muốn cũng làm ta giàu như kiếm thêm tiền."
     },
     {
       "id": "tien-bac-005",
@@ -41,7 +45,8 @@
       "cau": "Hãy coi chừng những khoản chi nhỏ; một lỗ rò nhỏ có thể làm chìm cả con tàu lớn.",
       "nguyen_van": "Beware of little expenses; a small leak will sink a great ship.",
       "nguon": "Bài The Way to Wealth (Con đường đến giàu có)",
-      "nam": "1758"
+      "nam": "1758",
+      "giai_thich": "Những khoản chi nhỏ lặp lại có thể làm thủng cả ngân sách."
     },
     {
       "id": "tien-bac-006",
@@ -49,7 +54,8 @@
       "cau": "Đời ta bị vụn vặt hóa bởi những chi tiết. Hãy giản dị, giản dị.",
       "nguyen_van": "Our life is frittered away by detail... Simplify, simplify.",
       "nguon": "Sách Walden",
-      "nam": "1854"
+      "nam": "1854",
+      "giai_thich": "Bỏ bớt những thứ không cần thiết để tập trung vào điều quan trọng."
     },
     {
       "id": "tien-bac-007",
@@ -57,7 +63,8 @@
       "cau": "Một người giàu có tương xứng với số thứ mà anh ta có thể sống mà không cần đến.",
       "nguyen_van": "A man is rich in proportion to the number of things which he can afford to let alone.",
       "nguon": "Sách Walden",
-      "nam": "1854"
+      "nam": "1854",
+      "giai_thich": "Càng ít cần thứ gì, ta càng tự do và giàu có."
     },
     {
       "id": "tien-bac-008",
@@ -65,7 +72,8 @@
       "cau": "Giá là thứ bạn trả. Giá trị là thứ bạn nhận được.",
       "nguyen_van": "Price is what you pay; value is what you get.",
       "nguon": "Thư gửi cổ đông Berkshire Hathaway cho năm 2008",
-      "nam": "2009"
+      "nam": "2009",
+      "giai_thich": "Giá rẻ hay đắt không quan trọng bằng giá trị thật bạn nhận được."
     },
     {
       "id": "tien-bac-009",
@@ -73,7 +81,8 @@
       "cau": "Hãy sợ hãi khi người khác tham lam, và chỉ tham lam khi người khác sợ hãi.",
       "nguyen_van": "We simply attempt to be fearful when others are greedy and to be greedy only when others are fearful.",
       "nguon": "Thư gửi cổ đông Berkshire Hathaway cho năm 1986",
-      "nam": "1987"
+      "nam": "1987",
+      "giai_thich": "Đi ngược đám đông khi thị trường quá hưng phấn hay quá hoảng loạn."
     },
     {
       "id": "tien-bac-010",
@@ -82,7 +91,8 @@
       "nguyen_van": "The man who dies thus rich dies disgraced.",
       "nguon": "Tiểu luận \"Wealth\", sau được gọi là The Gospel of Wealth",
       "nam": "1889",
-      "ghi_chu": "Ông chủ trương người giàu nên dùng tài sản cho xã hội khi còn sống."
+      "ghi_chu": "Ông chủ trương người giàu nên dùng tài sản cho xã hội khi còn sống.",
+      "giai_thich": "Người giàu nên dùng tài sản làm điều tốt cho xã hội khi còn sống."
     },
     {
       "id": "tien-bac-011",
@@ -90,7 +100,8 @@
       "cau": "Trái Đất cung cấp đủ cho nhu cầu của mọi người, nhưng không đủ cho lòng tham của mọi người.",
       "nguyen_van": "Earth provides enough to satisfy every man's needs, but not every man's greed.",
       "nguon": "Pyarelal ghi lại trong sách Mahatma Gandhi: The Last Phase",
-      "nam": "1958"
+      "nam": "1958",
+      "giai_thich": "Tài nguyên đủ cho mọi người, chỉ không đủ cho lòng tham."
     },
     {
       "id": "tien-bac-012",
@@ -99,7 +110,8 @@
       "nguyen_van": "πόσων ἐγὼ χρείαν οὐκ ἔχω",
       "nguon": "Diogenes Laërtius, Cuộc đời các triết gia nổi tiếng, quyển II, mục 25",
       "nam": "thế kỷ 3",
-      "ghi_chu": "Theo lời kể, Socrates nói câu này khi nhìn hàng hóa bày bán ngoài chợ."
+      "ghi_chu": "Theo lời kể, Socrates nói câu này khi nhìn hàng hóa bày bán ngoài chợ.",
+      "giai_thich": "Hạnh phúc đến từ việc cần ít, không phải có nhiều."
     },
     {
       "id": "tien-bac-013",
@@ -107,7 +119,8 @@
       "cau": "Thu nhập hằng năm hai mươi bảng, chi tiêu mười chín bảng mười chín shilling sáu xu, kết quả là hạnh phúc. Thu nhập hai mươi bảng, chi tiêu hai mươi bảng sáu xu, kết quả là khổ sở.",
       "nguyen_van": "Annual income twenty pounds, annual expenditure nineteen nineteen and six, result happiness. Annual income twenty pounds, annual expenditure twenty pounds ought and six, result misery.",
       "nguon": "Tiểu thuyết David Copperfield (lời nhân vật ông Micawber)",
-      "nam": "1850"
+      "nam": "1850",
+      "giai_thich": "Chỉ cần chi tiêu ít hơn thu nhập một chút là đã yên ổn."
     },
     {
       "id": "tien-bac-014",
@@ -115,7 +128,8 @@
       "cau": "Trở thành người giàu nhất nghĩa trang chẳng có ý nghĩa gì với tôi.",
       "nguyen_van": "Being the richest man in the cemetery doesn't matter to me.",
       "nguon": "Phỏng vấn với báo The Wall Street Journal, 25/5/1993",
-      "nam": "1993"
+      "nam": "1993",
+      "giai_thich": "Tiền không phải thước đo quan trọng nhất của một đời người."
     },
     {
       "id": "tien-bac-015",

@@ -9,7 +9,8 @@
       "cau": "Điều gì mình không muốn thì đừng làm cho người khác.",
       "nguyen_van": "己所不欲，勿施於人。",
       "nguon": "Luận Ngữ, thiên Vệ Linh Công (15.24)",
-      "nam": "thế kỷ 5 TCN"
+      "nam": "thế kỷ 5 TCN",
+      "giai_thich": "Đặt mình vào vị trí người khác trước khi hành động."
     },
     {
       "id": "quan-he-002",
@@ -17,7 +18,8 @@
       "cau": "Hận thù không bao giờ chấm dứt bằng hận thù; chỉ có không hận thù mới chấm dứt được hận thù. Đó là định luật ngàn đời.",
       "nguyen_van": "Na hi verena verāni sammantīdha kudācanaṃ, averena ca sammanti, esa dhammo sanantano.",
       "nguon": "Kinh Pháp Cú (Dhammapada), câu 5",
-      "nam": "khoảng thế kỷ 3 TCN (thời điểm kết tập)"
+      "nam": "khoảng thế kỷ 3 TCN (thời điểm kết tập)",
+      "giai_thich": "Trả thù chỉ nuôi thêm thù hận; chỉ lòng bao dung mới chấm dứt được nó."
     },
     {
       "id": "quan-he-003",
@@ -25,7 +27,8 @@
       "cau": "Bóng tối không thể xua tan bóng tối; chỉ ánh sáng mới làm được. Hận thù không thể xua tan hận thù; chỉ tình thương mới làm được.",
       "nguyen_van": "Darkness cannot drive out darkness; only light can do that. Hate cannot drive out hate; only love can do that.",
       "nguon": "Sách Strength to Love (Sức mạnh để yêu thương)",
-      "nam": "1963"
+      "nam": "1963",
+      "giai_thich": "Muốn hóa giải thù ghét, phải đáp lại bằng tình thương."
     },
     {
       "id": "quan-he-004",
@@ -33,7 +36,8 @@
       "cau": "Người yếu đuối không bao giờ biết tha thứ. Tha thứ là phẩm chất của người mạnh mẽ.",
       "nguyen_van": "The weak can never forgive. Forgiveness is the attribute of the strong.",
       "nguon": "Báo Young India, 2/4/1931",
-      "nam": "1931"
+      "nam": "1931",
+      "giai_thich": "Tha thứ cần sức mạnh nội tâm, không phải sự yếu đuối."
     },
     {
       "id": "quan-he-005",
@@ -41,7 +45,8 @@
       "cau": "Người ta chỉ nhìn thấy rõ bằng trái tim. Điều cốt yếu thì mắt thường không thấy được.",
       "nguyen_van": "On ne voit bien qu'avec le cœur. L'essentiel est invisible pour les yeux.",
       "nguon": "Hoàng tử bé (Le Petit Prince), chương 21",
-      "nam": "1943"
+      "nam": "1943",
+      "giai_thich": "Những điều quý giá nhất như tình cảm, lòng tốt không nhìn thấy bằng mắt."
     },
     {
       "id": "quan-he-006",
@@ -49,7 +54,8 @@
       "cau": "Chính thời gian bạn bỏ ra cho bông hồng của mình đã làm cho bông hồng ấy trở nên quan trọng.",
       "nguyen_van": "C'est le temps que tu as perdu pour ta rose qui fait ta rose si importante.",
       "nguon": "Hoàng tử bé (Le Petit Prince), chương 21",
-      "nam": "1943"
+      "nam": "1943",
+      "giai_thich": "Thời gian và công sức ta dành cho ai đó làm nên giá trị của mối quan hệ."
     },
     {
       "id": "quan-he-007",
@@ -57,7 +63,8 @@
       "cau": "Tình bạn nảy sinh vào khoảnh khắc một người nói với người kia: \"Gì cơ! Bạn cũng vậy à? Tôi cứ tưởng chỉ có mình tôi.\"",
       "nguyen_van": "Friendship is born at the moment when one man says to another \"What! You too? I thought that no one but myself...\"",
       "nguon": "Sách Bốn thứ tình yêu (The Four Loves)",
-      "nam": "1960"
+      "nam": "1960",
+      "giai_thich": "Tình bạn bắt đầu khi hai người nhận ra mình có điểm chung."
     },
     {
       "id": "quan-he-008",
@@ -65,7 +72,8 @@
       "cau": "Bạn có thể kết được nhiều bạn trong hai tháng bằng cách quan tâm đến người khác, hơn là trong hai năm cố khiến người khác quan tâm đến mình.",
       "nguyen_van": "You can make more friends in two months by becoming interested in other people than you can in two years by trying to get other people interested in you.",
       "nguon": "Sách Đắc nhân tâm (How to Win Friends and Influence People)",
-      "nam": "1936"
+      "nam": "1936",
+      "giai_thich": "Quan tâm thật lòng đến người khác là cách kết bạn nhanh nhất."
     },
     {
       "id": "quan-he-009",
@@ -73,7 +81,8 @@
       "cau": "Kẻ ngốc nào cũng có thể chỉ trích, lên án và phàn nàn, và đa số kẻ ngốc đều làm vậy.",
       "nguyen_van": "Any fool can criticize, condemn and complain, and most fools do.",
       "nguon": "Sách Đắc nhân tâm (How to Win Friends and Influence People)",
-      "nam": "1936"
+      "nam": "1936",
+      "giai_thich": "Chê bai thì dễ; thấu hiểu và giúp đỡ mới cần bản lĩnh."
     },
     {
       "id": "quan-he-010",
@@ -81,7 +90,8 @@
       "cau": "Trái tim có những lý lẽ mà lý trí không biết đến.",
       "nguyen_van": "Le cœur a ses raisons que la raison ne connaît point.",
       "nguon": "Suy tưởng (Pensées), mục 277 theo bản Brunschvicg",
-      "nam": "1670"
+      "nam": "1670",
+      "giai_thich": "Tình cảm có lý lẽ riêng mà lý trí không giải thích hết được."
     },
     {
       "id": "quan-he-011",
@@ -90,7 +100,8 @@
       "nguyen_van": "Si vis amari, ama.",
       "nguon": "Thư gửi Lucilius, thư 9, đoạn 6",
       "nam": "khoảng năm 65",
-      "ghi_chu": "Seneca dẫn lời triết gia Hecato."
+      "ghi_chu": "Seneca dẫn lời triết gia Hecato.",
+      "giai_thich": "Muốn nhận yêu thương, hãy cho đi yêu thương trước."
     },
     {
       "id": "quan-he-012",
@@ -98,7 +109,8 @@
       "cau": "Hãy yêu mọi người, tin một số ít, và đừng làm hại ai.",
       "nguyen_van": "Love all, trust a few, do wrong to none.",
       "nguon": "Vở kịch All's Well That Ends Well, hồi 1, cảnh 1",
-      "nam": "khoảng 1605"
+      "nam": "khoảng 1605",
+      "giai_thich": "Hãy tử tế với mọi người, nhưng cẩn trọng khi đặt niềm tin."
     },
     {
       "id": "quan-he-013",
@@ -107,7 +119,8 @@
       "nguyen_van": "μία ψυχὴ δύο σώμασιν ἐνοικοῦσα",
       "nguon": "Diogenes Laërtius, Cuộc đời các triết gia nổi tiếng, quyển V, mục 20",
       "nam": "thế kỷ 3",
-      "ghi_chu": "Lời kể lại của Diogenes Laërtius."
+      "ghi_chu": "Lời kể lại của Diogenes Laërtius.",
+      "giai_thich": "Bạn thân là người hiểu và đồng điệu với ta như chính mình."
     },
     {
       "id": "quan-he-014",
@@ -115,7 +128,8 @@
       "cau": "Không oán hận ai, độ lượng với tất cả.",
       "nguyen_van": "With malice toward none, with charity for all.",
       "nguon": "Diễn văn nhậm chức nhiệm kỳ thứ hai, 4/3/1865",
-      "nam": "1865"
+      "nam": "1865",
+      "giai_thich": "Sau xung đột, hãy chọn hòa giải thay vì oán hận."
     },
     {
       "id": "quan-he-015",
