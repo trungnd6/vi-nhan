@@ -40,3 +40,4 @@ h2{font-family:Georgia,serif;margin:32px 0 6px}
 .foot a{color:var(--accent)}
 .empty{color:var(--muted);text-align:center;padding:40px 0}
 @media (max-width:600px){.top{position:static}h1{font-size:1.6rem}.quote{font-size:1.08rem}}
+.credit{font-size:.72rem;color:var(--muted)}.credit a{color:var(--muted);text-decoration:none}.credit a:hover{text-decoration:underline}

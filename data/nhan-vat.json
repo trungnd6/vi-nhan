@@ -5,7 +5,8 @@
     "linh_vuc": "Triết học, tư tưởng",
     "quoc_gia": "Trung Quốc",
     "nam": "551–479 TCN",
-    "mo_ta": "Nhà tư tưởng, người sáng lập Nho giáo"
+    "mo_ta": "Nhà tư tưởng, người sáng lập Nho giáo",
+    "wiki": "Confucius"
   },
   {
     "ten": "Lão Tử",
@@ -13,7 +14,8 @@
     "linh_vuc": "Triết học, tư tưởng",
     "quoc_gia": "Trung Quốc",
     "nam": "khoảng thế kỷ 6–4 TCN",
-    "mo_ta": "Nhà tư tưởng, người được coi là tác giả Đạo Đức Kinh"
+    "mo_ta": "Nhà tư tưởng, người được coi là tác giả Đạo Đức Kinh",
+    "wiki": "Laozi"
   },
   {
     "ten": "Mạnh Tử",
@@ -21,7 +23,8 @@
     "linh_vuc": "Triết học, tư tưởng",
     "quoc_gia": "Trung Quốc",
     "nam": "372–289 TCN",
-    "mo_ta": "Nhà Nho, học trò đời sau của Khổng Tử"
+    "mo_ta": "Nhà Nho, học trò đời sau của Khổng Tử",
+    "wiki": "Mencius"
   },
   {
     "ten": "Tôn Tử",
@@ -29,7 +32,8 @@
     "linh_vuc": "Lãnh đạo, chính trị, quân sự",
     "quoc_gia": "Trung Quốc",
     "nam": "khoảng 544–496 TCN",
-    "mo_ta": "Nhà quân sự, tác giả Binh pháp Tôn Tử"
+    "mo_ta": "Nhà quân sự, tác giả Binh pháp Tôn Tử",
+    "wiki": "Sun_Tzu"
   },
   {
     "ten": "Socrates",
@@ -37,7 +41,8 @@
     "linh_vuc": "Triết học, tư tưởng",
     "quoc_gia": "Hy Lạp",
     "nam": "470–399 TCN",
-    "mo_ta": "Triết gia Athens, thầy của Platon"
+    "mo_ta": "Triết gia Athens, thầy của Platon",
+    "wiki": "Socrates"
   },
   {
     "ten": "Heraclitus",
@@ -45,7 +50,8 @@
     "linh_vuc": "Triết học, tư tưởng",
     "quoc_gia": "Hy Lạp",
     "nam": "khoảng 535–475 TCN",
-    "mo_ta": "Triết gia thành Ephesus"
+    "mo_ta": "Triết gia thành Ephesus",
+    "wiki": "Heraclitus"
   },
   {
     "ten": "Aristotle",
@@ -53,7 +59,8 @@
     "linh_vuc": "Triết học, tư tưởng",
     "quoc_gia": "Hy Lạp",
     "nam": "384–322 TCN",
-    "mo_ta": "Triết gia, học trò của Platon"
+    "mo_ta": "Triết gia, học trò của Platon",
+    "wiki": "Aristotle"
   },
   {
     "ten": "Epicurus",
@@ -61,7 +68,8 @@
     "linh_vuc": "Triết học, tư tưởng",
     "quoc_gia": "Hy Lạp",
     "nam": "341–270 TCN",
-    "mo_ta": "Triết gia, người sáng lập trường phái Epicurus"
+    "mo_ta": "Triết gia, người sáng lập trường phái Epicurus",
+    "wiki": "Epicurus"
   },
   {
     "ten": "Epictetus",
@@ -69,7 +77,8 @@
     "linh_vuc": "Triết học, tư tưởng",
     "quoc_gia": "La Mã",
     "nam": "khoảng 50–135",
-    "mo_ta": "Triết gia Khắc kỷ, từng là nô lệ"
+    "mo_ta": "Triết gia Khắc kỷ, từng là nô lệ",
+    "wiki": "Epictetus"
   },
   {
     "ten": "Seneca",
@@ -77,7 +86,8 @@
     "linh_vuc": "Triết học, tư tưởng",
     "quoc_gia": "La Mã",
     "nam": "khoảng 4 TCN–65",
-    "mo_ta": "Triết gia Khắc kỷ, nhà văn, chính khách"
+    "mo_ta": "Triết gia Khắc kỷ, nhà văn, chính khách",
+    "wiki": "Seneca_the_Younger"
   },
   {
     "ten": "Marcus Aurelius",
@@ -85,7 +95,8 @@
     "linh_vuc": "Triết học, tư tưởng",
     "quoc_gia": "La Mã",
     "nam": "121–180",
-    "mo_ta": "Hoàng đế La Mã, triết gia Khắc kỷ"
+    "mo_ta": "Hoàng đế La Mã, triết gia Khắc kỷ",
+    "wiki": "Marcus_Aurelius"
   },
   {
     "ten": "Horace",
@@ -93,7 +104,8 @@
     "linh_vuc": "Văn chương, nghệ thuật",
     "quoc_gia": "La Mã",
     "nam": "65–8 TCN",
-    "mo_ta": "Nhà thơ La Mã"
+    "mo_ta": "Nhà thơ La Mã",
+    "wiki": "Horace"
   },
   {
     "ten": "Đức Phật",
@@ -101,7 +113,8 @@
     "linh_vuc": "Tôn giáo, tâm lý, xã hội",
     "quoc_gia": "Ấn Độ",
     "nam": "khoảng thế kỷ 6–5 TCN",
-    "mo_ta": "Người sáng lập đạo Phật"
+    "mo_ta": "Người sáng lập đạo Phật",
+    "wiki": "The_Buddha"
   },
   {
     "ten": "Blaise Pascal",
@@ -109,7 +122,8 @@
     "linh_vuc": "Triết học, tư tưởng",
     "quoc_gia": "Pháp",
     "nam": "1623–1662",
-    "mo_ta": "Nhà toán học, vật lý học, triết gia"
+    "mo_ta": "Nhà toán học, vật lý học, triết gia",
+    "wiki": "Blaise_Pascal"
   },
   {
     "ten": "Voltaire",
@@ -117,7 +131,8 @@
     "linh_vuc": "Triết học, tư tưởng",
     "quoc_gia": "Pháp",
     "nam": "1694–1778",
-    "mo_ta": "Nhà văn, triết gia thời Khai sáng"
+    "mo_ta": "Nhà văn, triết gia thời Khai sáng",
+    "wiki": "Voltaire"
   },
   {
     "ten": "Immanuel Kant",
@@ -125,7 +140,8 @@
     "linh_vuc": "Triết học, tư tưởng",
     "quoc_gia": "Đức",
     "nam": "1724–1804",
-    "mo_ta": "Triết gia thời Khai sáng"
+    "mo_ta": "Triết gia thời Khai sáng",
+    "wiki": "Immanuel_Kant"
   },
   {
     "ten": "Ralph Waldo Emerson",
@@ -133,7 +149,8 @@
     "linh_vuc": "Triết học, tư tưởng",
     "quoc_gia": "Mỹ",
     "nam": "1803–1882",
-    "mo_ta": "Nhà tiểu luận, nhà thơ"
+    "mo_ta": "Nhà tiểu luận, nhà thơ",
+    "wiki": "Ralph_Waldo_Emerson"
   },
   {
     "ten": "Henry David Thoreau",
@@ -141,7 +158,8 @@
     "linh_vuc": "Triết học, tư tưởng",
     "quoc_gia": "Mỹ",
     "nam": "1817–1862",
-    "mo_ta": "Nhà văn, triết gia, tác giả Walden"
+    "mo_ta": "Nhà văn, triết gia, tác giả Walden",
+    "wiki": "Henry_David_Thoreau"
   },
   {
     "ten": "Friedrich Nietzsche",
@@ -149,7 +167,8 @@
     "linh_vuc": "Triết học, tư tưởng",
     "quoc_gia": "Đức",
     "nam": "1844–1900",
-    "mo_ta": "Triết gia"
+    "mo_ta": "Triết gia",
+    "wiki": "Friedrich_Nietzsche"
   },
   {
     "ten": "Albert Camus",
@@ -157,7 +176,8 @@
     "linh_vuc": "Triết học, tư tưởng",
     "quoc_gia": "Pháp",
     "nam": "1913–1960",
-    "mo_ta": "Nhà văn, triết gia, giải Nobel Văn học 1957"
+    "mo_ta": "Nhà văn, triết gia, giải Nobel Văn học 1957",
+    "wiki": "Albert_Camus"
   },
   {
     "ten": "Isaac Newton",
@@ -165,7 +185,8 @@
     "linh_vuc": "Khoa học",
     "quoc_gia": "Anh",
     "nam": "1643–1727",
-    "mo_ta": "Nhà vật lý, toán học"
+    "mo_ta": "Nhà vật lý, toán học",
+    "wiki": "Isaac_Newton"
   },
   {
     "ten": "Charles Darwin",
@@ -173,7 +194,8 @@
     "linh_vuc": "Khoa học",
     "quoc_gia": "Anh",
     "nam": "1809–1882",
-    "mo_ta": "Nhà tự nhiên học, cha đẻ thuyết tiến hóa"
+    "mo_ta": "Nhà tự nhiên học, cha đẻ thuyết tiến hóa",
+    "wiki": "Charles_Darwin"
   },
   {
     "ten": "Louis Pasteur",
@@ -181,7 +203,8 @@
     "linh_vuc": "Khoa học",
     "quoc_gia": "Pháp",
     "nam": "1822–1895",
-    "mo_ta": "Nhà hóa học, vi sinh vật học"
+    "mo_ta": "Nhà hóa học, vi sinh vật học",
+    "wiki": "Louis_Pasteur"
   },
   {
     "ten": "Marie Curie",
@@ -189,7 +212,8 @@
     "linh_vuc": "Khoa học",
     "quoc_gia": "Ba Lan, Pháp",
     "nam": "1867–1934",
-    "mo_ta": "Nhà vật lý, hóa học, hai lần đoạt giải Nobel"
+    "mo_ta": "Nhà vật lý, hóa học, hai lần đoạt giải Nobel",
+    "wiki": "Marie_Curie"
   },
   {
     "ten": "Albert Einstein",
@@ -197,7 +221,8 @@
     "linh_vuc": "Khoa học",
     "quoc_gia": "Đức, Mỹ",
     "nam": "1879–1955",
-    "mo_ta": "Nhà vật lý, cha đẻ thuyết tương đối"
+    "mo_ta": "Nhà vật lý, cha đẻ thuyết tương đối",
+    "wiki": "Albert_Einstein"
   },
   {
     "ten": "Richard Feynman",
@@ -205,7 +230,8 @@
     "linh_vuc": "Khoa học",
     "quoc_gia": "Mỹ",
     "nam": "1918–1988",
-    "mo_ta": "Nhà vật lý, giải Nobel 1965"
+    "mo_ta": "Nhà vật lý, giải Nobel 1965",
+    "wiki": "Richard_Feynman"
   },
   {
     "ten": "Carl Sagan",
@@ -213,7 +239,8 @@
     "linh_vuc": "Khoa học",
     "quoc_gia": "Mỹ",
     "nam": "1934–1996",
-    "mo_ta": "Nhà thiên văn học, người phổ biến khoa học"
+    "mo_ta": "Nhà thiên văn học, người phổ biến khoa học",
+    "wiki": "Carl_Sagan"
   },
   {
     "ten": "Stephen Hawking",
@@ -221,7 +248,8 @@
     "linh_vuc": "Khoa học",
     "quoc_gia": "Anh",
     "nam": "1942–2018",
-    "mo_ta": "Nhà vật lý lý thuyết, vũ trụ học"
+    "mo_ta": "Nhà vật lý lý thuyết, vũ trụ học",
+    "wiki": "Stephen_Hawking"
   },
   {
     "ten": "Abraham Lincoln",
@@ -229,7 +257,8 @@
     "linh_vuc": "Lãnh đạo, chính trị, quân sự",
     "quoc_gia": "Mỹ",
     "nam": "1809–1865",
-    "mo_ta": "Tổng thống thứ 16 của Mỹ"
+    "mo_ta": "Tổng thống thứ 16 của Mỹ",
+    "wiki": "Abraham_Lincoln"
   },
   {
     "ten": "Theodore Roosevelt",
@@ -237,7 +266,8 @@
     "linh_vuc": "Lãnh đạo, chính trị, quân sự",
     "quoc_gia": "Mỹ",
     "nam": "1858–1919",
-    "mo_ta": "Tổng thống thứ 26 của Mỹ"
+    "mo_ta": "Tổng thống thứ 26 của Mỹ",
+    "wiki": "Theodore_Roosevelt"
   },
   {
     "ten": "Eleanor Roosevelt",
@@ -245,7 +275,8 @@
     "linh_vuc": "Lãnh đạo, chính trị, quân sự",
     "quoc_gia": "Mỹ",
     "nam": "1884–1962",
-    "mo_ta": "Nhà ngoại giao, nhà hoạt động nhân quyền"
+    "mo_ta": "Nhà ngoại giao, nhà hoạt động nhân quyền",
+    "wiki": "Eleanor_Roosevelt"
   },
   {
     "ten": "Winston Churchill",
@@ -253,7 +284,8 @@
     "linh_vuc": "Lãnh đạo, chính trị, quân sự",
     "quoc_gia": "Anh",
     "nam": "1874–1965",
-    "mo_ta": "Thủ tướng Anh thời Thế chiến II"
+    "mo_ta": "Thủ tướng Anh thời Thế chiến II",
+    "wiki": "Winston_Churchill"
   },
   {
     "ten": "Mahatma Gandhi",
@@ -261,7 +293,8 @@
     "linh_vuc": "Lãnh đạo, chính trị, quân sự",
     "quoc_gia": "Ấn Độ",
     "nam": "1869–1948",
-    "mo_ta": "Lãnh tụ phong trào độc lập Ấn Độ"
+    "mo_ta": "Lãnh tụ phong trào độc lập Ấn Độ",
+    "wiki": "Mahatma_Gandhi"
   },
   {
     "ten": "Dwight D. Eisenhower",
@@ -269,7 +302,8 @@
     "linh_vuc": "Lãnh đạo, chính trị, quân sự",
     "quoc_gia": "Mỹ",
     "nam": "1890–1969",
-    "mo_ta": "Tướng lĩnh, Tổng thống thứ 34 của Mỹ"
+    "mo_ta": "Tướng lĩnh, Tổng thống thứ 34 của Mỹ",
+    "wiki": "Dwight_D._Eisenhower"
   },
   {
     "ten": "Harry S. Truman",
@@ -277,7 +311,8 @@
     "linh_vuc": "Lãnh đạo, chính trị, quân sự",
     "quoc_gia": "Mỹ",
     "nam": "1884–1972",
-    "mo_ta": "Tổng thống thứ 33 của Mỹ"
+    "mo_ta": "Tổng thống thứ 33 của Mỹ",
+    "wiki": "Harry_S._Truman"
   },
   {
     "ten": "John F. Kennedy",
@@ -285,7 +320,8 @@
     "linh_vuc": "Lãnh đạo, chính trị, quân sự",
     "quoc_gia": "Mỹ",
     "nam": "1917–1963",
-    "mo_ta": "Tổng thống thứ 35 của Mỹ"
+    "mo_ta": "Tổng thống thứ 35 của Mỹ",
+    "wiki": "John_F._Kennedy"
   },
   {
     "ten": "Martin Luther King Jr.",
@@ -293,7 +329,8 @@
     "linh_vuc": "Lãnh đạo, chính trị, quân sự",
     "quoc_gia": "Mỹ",
     "nam": "1929–1968",
-    "mo_ta": "Mục sư, lãnh tụ phong trào dân quyền"
+    "mo_ta": "Mục sư, lãnh tụ phong trào dân quyền",
+    "wiki": "Martin_Luther_King_Jr."
   },
   {
     "ten": "Nelson Mandela",
@@ -301,7 +338,8 @@
     "linh_vuc": "Lãnh đạo, chính trị, quân sự",
     "quoc_gia": "Nam Phi",
     "nam": "1918–2013",
-    "mo_ta": "Tổng thống Nam Phi, biểu tượng chống phân biệt chủng tộc"
+    "mo_ta": "Tổng thống Nam Phi, biểu tượng chống phân biệt chủng tộc",
+    "wiki": "Nelson_Mandela"
   },
   {
     "ten": "Trần Hưng Đạo",
@@ -309,7 +347,8 @@
     "linh_vuc": "Lãnh đạo, chính trị, quân sự",
     "quoc_gia": "Việt Nam",
     "nam": "1228–1300",
-    "mo_ta": "Quốc công Tiết chế, ba lần lãnh đạo kháng chiến chống Nguyên Mông"
+    "mo_ta": "Quốc công Tiết chế, ba lần lãnh đạo kháng chiến chống Nguyên Mông",
+    "wiki": "Trần_Hưng_Đạo"
   },
   {
     "ten": "Nguyễn Trãi",
@@ -317,7 +356,8 @@
     "linh_vuc": "Lãnh đạo, chính trị, quân sự",
     "quoc_gia": "Việt Nam",
     "nam": "1380–1442",
-    "mo_ta": "Nhà chính trị, quân sự, nhà thơ thời Lê sơ"
+    "mo_ta": "Nhà chính trị, quân sự, nhà thơ thời Lê sơ",
+    "wiki": "Nguyễn_Trãi"
   },
   {
     "ten": "Nguyễn Du",
@@ -325,7 +365,8 @@
     "linh_vuc": "Văn chương, nghệ thuật",
     "quoc_gia": "Việt Nam",
     "nam": "1766–1820",
-    "mo_ta": "Đại thi hào, tác giả Truyện Kiều"
+    "mo_ta": "Đại thi hào, tác giả Truyện Kiều",
+    "wiki": "Nguyễn_Du"
   },
   {
     "ten": "Phan Châu Trinh",
@@ -333,7 +374,8 @@
     "linh_vuc": "Lãnh đạo, chính trị, quân sự",
     "quoc_gia": "Việt Nam",
     "nam": "1872–1926",
-    "mo_ta": "Nhà yêu nước, người khởi xướng phong trào Duy Tân"
+    "mo_ta": "Nhà yêu nước, người khởi xướng phong trào Duy Tân",
+    "wiki": "Phan_Châu_Trinh"
   },
   {
     "ten": "Hồ Chí Minh",
@@ -341,7 +383,8 @@
     "linh_vuc": "Lãnh đạo, chính trị, quân sự",
     "quoc_gia": "Việt Nam",
     "nam": "1890–1969",
-    "mo_ta": "Chủ tịch nước Việt Nam Dân chủ Cộng hòa"
+    "mo_ta": "Chủ tịch nước Việt Nam Dân chủ Cộng hòa",
+    "wiki": "Ho_Chi_Minh"
   },
   {
     "ten": "William Shakespeare",
@@ -349,7 +392,8 @@
     "linh_vuc": "Văn chương, nghệ thuật",
     "quoc_gia": "Anh",
     "nam": "1564–1616",
-    "mo_ta": "Nhà soạn kịch, nhà thơ"
+    "mo_ta": "Nhà soạn kịch, nhà thơ",
+    "wiki": "William_Shakespeare"
   },
   {
     "ten": "Johann Wolfgang von Goethe",
@@ -357,7 +401,8 @@
     "linh_vuc": "Văn chương, nghệ thuật",
     "quoc_gia": "Đức",
     "nam": "1749–1832",
-    "mo_ta": "Nhà thơ, nhà văn"
+    "mo_ta": "Nhà thơ, nhà văn",
+    "wiki": "Johann_Wolfgang_von_Goethe"
   },
   {
     "ten": "Charles Dickens",
@@ -365,7 +410,8 @@
     "linh_vuc": "Văn chương, nghệ thuật",
     "quoc_gia": "Anh",
     "nam": "1812–1870",
-    "mo_ta": "Nhà văn"
+    "mo_ta": "Nhà văn",
+    "wiki": "Charles_Dickens"
   },
   {
     "ten": "Mark Twain",
@@ -373,7 +419,8 @@
     "linh_vuc": "Văn chương, nghệ thuật",
     "quoc_gia": "Mỹ",
     "nam": "1835–1910",
-    "mo_ta": "Nhà văn, nhà hài hước"
+    "mo_ta": "Nhà văn, nhà hài hước",
+    "wiki": "Mark_Twain"
   },
   {
     "ten": "Vincent van Gogh",
@@ -381,7 +428,8 @@
     "linh_vuc": "Văn chương, nghệ thuật",
     "quoc_gia": "Hà Lan",
     "nam": "1853–1890",
-    "mo_ta": "Họa sĩ"
+    "mo_ta": "Họa sĩ",
+    "wiki": "Vincent_van_Gogh"
   },
   {
     "ten": "Antoine de Saint-Exupéry",
@@ -389,7 +437,8 @@
     "linh_vuc": "Văn chương, nghệ thuật",
     "quoc_gia": "Pháp",
     "nam": "1900–1944",
-    "mo_ta": "Nhà văn, phi công, tác giả Hoàng tử bé"
+    "mo_ta": "Nhà văn, phi công, tác giả Hoàng tử bé",
+    "wiki": "Antoine_de_Saint-Exupéry"
   },
   {
     "ten": "C. S. Lewis",
@@ -397,7 +446,8 @@
     "linh_vuc": "Văn chương, nghệ thuật",
     "quoc_gia": "Anh",
     "nam": "1898–1963",
-    "mo_ta": "Nhà văn, học giả"
+    "mo_ta": "Nhà văn, học giả",
+    "wiki": "C._S._Lewis"
   },
   {
     "ten": "Maya Angelou",
@@ -405,7 +455,8 @@
     "linh_vuc": "Văn chương, nghệ thuật",
     "quoc_gia": "Mỹ",
     "nam": "1928–2014",
-    "mo_ta": "Nhà thơ, nhà văn"
+    "mo_ta": "Nhà thơ, nhà văn",
+    "wiki": "Maya_Angelou"
   },
   {
     "ten": "Anne Frank",
@@ -413,7 +464,8 @@
     "linh_vuc": "Văn chương, nghệ thuật",
     "quoc_gia": "Đức, Hà Lan",
     "nam": "1929–1945",
-    "mo_ta": "Tác giả cuốn nhật ký nổi tiếng thời Thế chiến II"
+    "mo_ta": "Tác giả cuốn nhật ký nổi tiếng thời Thế chiến II",
+    "wiki": "Anne_Frank"
   },
   {
     "ten": "Helen Keller",
@@ -421,7 +473,8 @@
     "linh_vuc": "Tôn giáo, tâm lý, xã hội",
     "quoc_gia": "Mỹ",
     "nam": "1880–1968",
-    "mo_ta": "Nhà văn, nhà hoạt động xã hội, người mù và điếc"
+    "mo_ta": "Nhà văn, nhà hoạt động xã hội, người mù và điếc",
+    "wiki": "Helen_Keller"
   },
   {
     "ten": "Viktor Frankl",
@@ -429,7 +482,8 @@
     "linh_vuc": "Tôn giáo, tâm lý, xã hội",
     "quoc_gia": "Áo",
     "nam": "1905–1997",
-    "mo_ta": "Bác sĩ tâm thần, người sống sót sau trại tập trung"
+    "mo_ta": "Bác sĩ tâm thần, người sống sót sau trại tập trung",
+    "wiki": "Viktor_Frankl"
   },
   {
     "ten": "Dale Carnegie",
@@ -437,7 +491,8 @@
     "linh_vuc": "Tôn giáo, tâm lý, xã hội",
     "quoc_gia": "Mỹ",
     "nam": "1888–1955",
-    "mo_ta": "Nhà văn, giảng viên kỹ năng giao tiếp"
+    "mo_ta": "Nhà văn, giảng viên kỹ năng giao tiếp",
+    "wiki": "Dale_Carnegie"
   },
   {
     "ten": "Malala Yousafzai",
@@ -445,7 +500,8 @@
     "linh_vuc": "Tôn giáo, tâm lý, xã hội",
     "quoc_gia": "Pakistan",
     "nam": "sinh 1997",
-    "mo_ta": "Nhà hoạt động vì quyền đi học của trẻ em gái, giải Nobel Hòa bình 2014"
+    "mo_ta": "Nhà hoạt động vì quyền đi học của trẻ em gái, giải Nobel Hòa bình 2014",
+    "wiki": "Malala_Yousafzai"
   },
   {
     "ten": "Benjamin Franklin",
@@ -453,7 +509,8 @@
     "linh_vuc": "Kinh doanh, phát minh",
     "quoc_gia": "Mỹ",
     "nam": "1706–1790",
-    "mo_ta": "Nhà in, nhà phát minh, chính khách"
+    "mo_ta": "Nhà in, nhà phát minh, chính khách",
+    "wiki": "Benjamin_Franklin"
   },
   {
     "ten": "Andrew Carnegie",
@@ -461,7 +518,8 @@
     "linh_vuc": "Kinh doanh, phát minh",
     "quoc_gia": "Mỹ",
     "nam": "1835–1919",
-    "mo_ta": "Nhà công nghiệp thép, nhà từ thiện"
+    "mo_ta": "Nhà công nghiệp thép, nhà từ thiện",
+    "wiki": "Andrew_Carnegie"
   },
   {
     "ten": "Thomas Edison",
@@ -469,7 +527,8 @@
     "linh_vuc": "Kinh doanh, phát minh",
     "quoc_gia": "Mỹ",
     "nam": "1847–1931",
-    "mo_ta": "Nhà phát minh, doanh nhân"
+    "mo_ta": "Nhà phát minh, doanh nhân",
+    "wiki": "Thomas_Edison"
   },
   {
     "ten": "Peter Drucker",
@@ -477,7 +536,8 @@
     "linh_vuc": "Kinh doanh, phát minh",
     "quoc_gia": "Áo, Mỹ",
     "nam": "1909–2005",
-    "mo_ta": "Nhà tư tưởng quản trị"
+    "mo_ta": "Nhà tư tưởng quản trị",
+    "wiki": "Peter_Drucker"
   },
   {
     "ten": "Taiichi Ohno",
@@ -485,7 +545,8 @@
     "linh_vuc": "Kinh doanh, phát minh",
     "quoc_gia": "Nhật Bản",
     "nam": "1912–1990",
-    "mo_ta": "Kỹ sư, người xây dựng Hệ thống sản xuất Toyota"
+    "mo_ta": "Kỹ sư, người xây dựng Hệ thống sản xuất Toyota",
+    "wiki": "Taiichi_Ohno"
   },
   {
     "ten": "Warren Buffett",
@@ -493,7 +554,8 @@
     "linh_vuc": "Kinh doanh, phát minh",
     "quoc_gia": "Mỹ",
     "nam": "sinh 1930",
-    "mo_ta": "Nhà đầu tư, chủ tịch Berkshire Hathaway"
+    "mo_ta": "Nhà đầu tư, chủ tịch Berkshire Hathaway",
+    "wiki": "Warren_Buffett"
   },
   {
     "ten": "Charlie Munger",
@@ -501,7 +563,8 @@
     "linh_vuc": "Kinh doanh, phát minh",
     "quoc_gia": "Mỹ",
     "nam": "1924–2023",
-    "mo_ta": "Nhà đầu tư, phó chủ tịch Berkshire Hathaway"
+    "mo_ta": "Nhà đầu tư, phó chủ tịch Berkshire Hathaway",
+    "wiki": "Charlie_Munger"
   },
   {
     "ten": "Bill Gates",
@@ -509,7 +572,8 @@
     "linh_vuc": "Kinh doanh, phát minh",
     "quoc_gia": "Mỹ",
     "nam": "sinh 1955",
-    "mo_ta": "Nhà sáng lập Microsoft"
+    "mo_ta": "Nhà sáng lập Microsoft",
+    "wiki": "Bill_Gates"
   },
   {
     "ten": "Steve Jobs",
@@ -517,7 +581,8 @@
     "linh_vuc": "Kinh doanh, phát minh",
     "quoc_gia": "Mỹ",
     "nam": "1955–2011",
-    "mo_ta": "Nhà đồng sáng lập Apple"
+    "mo_ta": "Nhà đồng sáng lập Apple",
+    "wiki": "Steve_Jobs"
   },
   {
     "ten": "Jeff Bezos",
@@ -525,7 +590,8 @@
     "linh_vuc": "Kinh doanh, phát minh",
     "quoc_gia": "Mỹ",
     "nam": "sinh 1964",
-    "mo_ta": "Nhà sáng lập Amazon"
+    "mo_ta": "Nhà sáng lập Amazon",
+    "wiki": "Jeff_Bezos"
   },
   {
     "ten": "Michael Jordan",
@@ -533,7 +599,8 @@
     "linh_vuc": "Thể thao, võ thuật",
     "quoc_gia": "Mỹ",
     "nam": "sinh 1963",
-    "mo_ta": "Vận động viên bóng rổ"
+    "mo_ta": "Vận động viên bóng rổ",
+    "wiki": "Michael_Jordan"
   },
   {
     "ten": "Wayne Gretzky",
@@ -541,7 +608,8 @@
     "linh_vuc": "Thể thao, võ thuật",
     "quoc_gia": "Canada",
     "nam": "sinh 1961",
-    "mo_ta": "Vận động viên khúc côn cầu trên băng"
+    "mo_ta": "Vận động viên khúc côn cầu trên băng",
+    "wiki": "Wayne_Gretzky"
   },
   {
     "ten": "Bruce Lee",
@@ -549,7 +617,8 @@
     "linh_vuc": "Thể thao, võ thuật",
     "quoc_gia": "Mỹ, Hồng Kông",
     "nam": "1940–1973",
-    "mo_ta": "Võ sư, diễn viên"
+    "mo_ta": "Võ sư, diễn viên",
+    "wiki": "Bruce_Lee"
   },
   {
     "ten": "Tuân Tử",
@@ -557,7 +626,8 @@
     "linh_vuc": "Triết học, tư tưởng",
     "quoc_gia": "Trung Quốc",
     "nam": "khoảng 310–235 TCN",
-    "mo_ta": "Nhà Nho thời Chiến Quốc"
+    "mo_ta": "Nhà Nho thời Chiến Quốc",
+    "wiki": "Xunzi"
   },
   {
     "ten": "Plutarch",
@@ -565,7 +635,8 @@
     "linh_vuc": "Triết học, tư tưởng",
     "quoc_gia": "Hy Lạp",
     "nam": "khoảng 46–120",
-    "mo_ta": "Nhà viết tiểu sử, triết gia"
+    "mo_ta": "Nhà viết tiểu sử, triết gia",
+    "wiki": "Plutarch"
   },
   {
     "ten": "Francis Bacon",
@@ -573,7 +644,8 @@
     "linh_vuc": "Triết học, tư tưởng",
     "quoc_gia": "Anh",
     "nam": "1561–1626",
-    "mo_ta": "Triết gia, chính khách, người đặt nền cho phương pháp khoa học"
+    "mo_ta": "Triết gia, chính khách, người đặt nền cho phương pháp khoa học",
+    "wiki": "Francis_Bacon"
   },
   {
     "ten": "Michel de Montaigne",
@@ -581,7 +653,8 @@
     "linh_vuc": "Triết học, tư tưởng",
     "quoc_gia": "Pháp",
     "nam": "1533–1592",
-    "mo_ta": "Nhà tiểu luận"
+    "mo_ta": "Nhà tiểu luận",
+    "wiki": "Michel_de_Montaigne"
   },
   {
     "ten": "René Descartes",
@@ -589,7 +662,8 @@
     "linh_vuc": "Triết học, tư tưởng",
     "quoc_gia": "Pháp",
     "nam": "1596–1650",
-    "mo_ta": "Triết gia, nhà toán học"
+    "mo_ta": "Triết gia, nhà toán học",
+    "wiki": "René_Descartes"
   },
   {
     "ten": "J. K. Rowling",
@@ -597,7 +671,8 @@
     "linh_vuc": "Văn chương, nghệ thuật",
     "quoc_gia": "Anh",
     "nam": "sinh 1965",
-    "mo_ta": "Nhà văn, tác giả bộ truyện Harry Potter"
+    "mo_ta": "Nhà văn, tác giả bộ truyện Harry Potter",
+    "wiki": "J._K._Rowling"
   },
   {
     "ten": "Samuel Beckett",
@@ -605,7 +680,8 @@
     "linh_vuc": "Văn chương, nghệ thuật",
     "quoc_gia": "Ireland",
     "nam": "1906–1989",
-    "mo_ta": "Nhà viết kịch, giải Nobel Văn học 1969"
+    "mo_ta": "Nhà viết kịch, giải Nobel Văn học 1969",
+    "wiki": "Samuel_Beckett"
   },
   {
     "ten": "Henry Ford",
@@ -613,7 +689,8 @@
     "linh_vuc": "Kinh doanh, phát minh",
     "quoc_gia": "Mỹ",
     "nam": "1863–1947",
-    "mo_ta": "Nhà sáng lập hãng xe Ford"
+    "mo_ta": "Nhà sáng lập hãng xe Ford",
+    "wiki": "Henry_Ford"
   },
   {
     "ten": "Rudyard Kipling",
@@ -621,7 +698,8 @@
     "linh_vuc": "Văn chương, nghệ thuật",
     "quoc_gia": "Anh",
     "nam": "1865–1936",
-    "mo_ta": "Nhà văn, nhà thơ, giải Nobel Văn học 1907"
+    "mo_ta": "Nhà văn, nhà thơ, giải Nobel Văn học 1907",
+    "wiki": "Rudyard_Kipling"
   },
   {
     "ten": "Franklin D. Roosevelt",
@@ -629,7 +707,8 @@
     "linh_vuc": "Lãnh đạo, chính trị, quân sự",
     "quoc_gia": "Mỹ",
     "nam": "1882–1945",
-    "mo_ta": "Tổng thống thứ 32 của Mỹ"
+    "mo_ta": "Tổng thống thứ 32 của Mỹ",
+    "wiki": "Franklin_D._Roosevelt"
   },
   {
     "ten": "Cicero",
@@ -637,7 +716,8 @@
     "linh_vuc": "Triết học, tư tưởng",
     "quoc_gia": "La Mã",
     "nam": "106–43 TCN",
-    "mo_ta": "Chính khách, nhà hùng biện, triết gia"
+    "mo_ta": "Chính khách, nhà hùng biện, triết gia",
+    "wiki": "Cicero"
   },
   {
     "ten": "Platon",
@@ -645,7 +725,8 @@
     "linh_vuc": "Triết học, tư tưởng",
     "quoc_gia": "Hy Lạp",
     "nam": "khoảng 427–347 TCN",
-    "mo_ta": "Triết gia, học trò của Socrates"
+    "mo_ta": "Triết gia, học trò của Socrates",
+    "wiki": "Plato"
   },
   {
     "ten": "George Washington",
@@ -653,7 +734,8 @@
     "linh_vuc": "Lãnh đạo, chính trị, quân sự",
     "quoc_gia": "Mỹ",
     "nam": "1732–1799",
-    "mo_ta": "Tổng thống đầu tiên của Mỹ"
+    "mo_ta": "Tổng thống đầu tiên của Mỹ",
+    "wiki": "George_Washington"
   },
   {
     "ten": "Søren Kierkegaard",
@@ -661,6 +743,7 @@
     "linh_vuc": "Triết học, tư tưởng",
     "quoc_gia": "Đan Mạch",
     "nam": "1813–1855",
-    "mo_ta": "Triết gia, nhà thần học"
+    "mo_ta": "Triết gia, nhà thần học",
+    "wiki": "Søren_Kierkegaard"
   }
 ]

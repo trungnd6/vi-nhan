@@ -9,7 +9,8 @@
       "cau": "Cây lớn một người ôm mọc lên từ mầm nhỏ; đài cao chín tầng khởi từ một sọt đất; hành trình nghìn dặm bắt đầu từ dưới chân.",
       "nguyen_van": "合抱之木，生於毫末；九層之臺，起於累土；千里之行，始於足下。",
       "nguon": "Đạo Đức Kinh, chương 64",
-      "nam": "khoảng thế kỷ 4 TCN"
+      "nam": "khoảng thế kỷ 4 TCN",
+      "hinh": "assets/hinh/buoc-nho.svg"
     },
     {
       "id": "lam-viec-002",
@@ -175,7 +176,8 @@
       "nguyen_van": "不積跬步，無以至千里；不積小流，無以成江海。",
       "nguon": "Sách Tuân Tử, thiên Khuyến học",
       "nam": "thế kỷ 3 TCN",
-      "giai_thich": "Thành quả lớn là tổng của rất nhiều cố gắng nhỏ mỗi ngày."
+      "giai_thich": "Thành quả lớn là tổng của rất nhiều cố gắng nhỏ mỗi ngày.",
+      "hinh": "assets/hinh/buoc-nho.svg"
     },
     {
       "id": "lam-viec-022",

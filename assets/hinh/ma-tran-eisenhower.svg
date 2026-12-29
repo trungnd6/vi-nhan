@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Ma trận Eisenhower: chia việc theo gấp và quan trọng thành bốn ô">
+<rect width="640" height="360" rx="12" fill="#fffaf3"/>
+<text x="320" y="28" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Ma trận Eisenhower: gấp hay quan trọng?</text>
+<text x="235" y="56" text-anchor="middle" font-size="13" fill="#6b7078">Gấp</text>
+<text x="465" y="56" text-anchor="middle" font-size="13" fill="#6b7078">Không gấp</text>
+<text x="40" y="140" text-anchor="middle" font-size="13" fill="#6b7078" transform="rotate(-90 40 140)">Quan trọng</text>
+<text x="40" y="270" text-anchor="middle" font-size="13" fill="#6b7078" transform="rotate(-90 40 270)">Không quan trọng</text>
+<rect x="120" y="68" width="228" height="134" rx="10" fill="#fde2d0"/><text x="234" y="120" text-anchor="middle" font-size="16" font-weight="600" fill="#9a3412">Làm ngay</text><text x="234" y="146" text-anchor="middle" font-size="12" fill="#5b4636">sự cố, hạn chót hôm nay</text>
+<rect x="352" y="68" width="228" height="134" rx="10" fill="#dcfce7"/><text x="466" y="120" text-anchor="middle" font-size="16" font-weight="600" fill="#166534">Lên lịch làm</text><text x="466" y="146" text-anchor="middle" font-size="12" fill="#3f5a46">học tập, sức khỏe, kế hoạch dài</text><text x="466" y="166" text-anchor="middle" font-size="12" font-weight="600" fill="#166534">ô dễ bị bỏ quên nhất</text>
+<rect x="120" y="206" width="228" height="134" rx="10" fill="#e0e7ff"/><text x="234" y="258" text-anchor="middle" font-size="16" font-weight="600" fill="#3730a3">Giao cho người khác</text><text x="234" y="284" text-anchor="middle" font-size="12" fill="#45466b">nhiều cuộc gọi, việc vặt</text>
+<rect x="352" y="206" width="228" height="134" rx="10" fill="#f1f1f1"/><text x="466" y="258" text-anchor="middle" font-size="16" font-weight="600" fill="#4b5563">Bỏ bớt</text><text x="466" y="284" text-anchor="middle" font-size="12" fill="#6b7078">lướt mạng vô định</text>
+</svg>

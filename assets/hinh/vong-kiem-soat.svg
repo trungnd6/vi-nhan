@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-label="Hai vòng tròn: điều ta kiểm soát được ở giữa, điều không kiểm soát được ở ngoài">
+<rect width="640" height="320" rx="12" fill="#fffaf3"/>
+<text x="320" y="28" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Dồn sức vào vòng trong, bình thản với vòng ngoài</text>
+<circle cx="320" cy="180" r="125" fill="#f1ece3" stroke="#d6cfc2"/>
+<circle cx="320" cy="180" r="66" fill="#fde2d0" stroke="#c2410c"/>
+<text x="320" y="170" text-anchor="middle" font-size="14" font-weight="600" fill="#9a3412">Trong tay ta</text>
+<text x="320" y="190" text-anchor="middle" font-size="12" fill="#5b4636">suy nghĩ, thái độ,</text>
+<text x="320" y="206" text-anchor="middle" font-size="12" fill="#5b4636">nỗ lực, lựa chọn</text>
+<text x="320" y="78" text-anchor="middle" font-size="13" font-weight="600" fill="#4b5563">Ngoài tầm tay</text>
+<text x="200" y="250" text-anchor="middle" font-size="12" fill="#6b7078">thời tiết</text>
+<text x="440" y="250" text-anchor="middle" font-size="12" fill="#6b7078">ý kiến người khác</text>
+<text x="215" y="120" text-anchor="middle" font-size="12" fill="#6b7078">quá khứ</text>
+<text x="430" y="120" text-anchor="middle" font-size="12" fill="#6b7078">kết quả cuối cùng</text>
+</svg>

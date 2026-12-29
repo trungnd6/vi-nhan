@@ -6,9 +6,50 @@ var quotes=[],people={},themes=[],misattr=[];
 function norm(s){return (s||"").toLowerCase().replace(/đ/g,"d").normalize("NFD").replace(/[\u0300-\u036f]/g,"");}
 function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;}
 function initials(n){var p=n.replace(/[^\p{L}\s]/gu,"").trim().split(/\s+/);return (p.length>1?p[0][0]+p[p.length-1][0]:p[0].slice(0,2)).toUpperCase();}
+var portraits={};
 function avatar(p){
-  if(p&&p.anh&&p.anh.url){var i=el("img","avatar");i.src=p.anh.url;i.alt=p.ten;i.loading="lazy";i.title="Ảnh: "+(p.anh.tac_gia||"")+" · "+(p.anh.giay_phep||"");return i;}
+  var a=p&&portraits[p.ten];
+  if(a){var i=el("img","avatar");i.src=a.thumb;i.alt="Ảnh "+p.ten;i.loading="lazy";i.title="Ảnh: "+a.artist+" · "+a.license;return i;}
   return el("div","avatar",initials(p?p.ten:"?"));
+}
+function credit(p){
+  var a=p&&portraits[p.ten];if(!a)return null;
+  var d=el("div","credit");var l=el("a",null,"Ảnh: "+(a.artist||"không rõ tác giả")+" · "+a.license+" · Wikimedia Commons");
+  l.href="https://commons.wikimedia.org/wiki/"+encodeURIComponent(a.file.replace(/ /g,"_"));l.target="_blank";l.rel="noopener";d.appendChild(l);return d;
+}
+function chunks(a,n){var r=[];for(var i=0;i<a.length;i+=n)r.push(a.slice(i,i+n));return r;}
+function strip(h){var d=document.createElement("div");d.innerHTML=h||"";return (d.textContent||"").replace(/\s+/g," ").trim().slice(0,80);}
+function loadPortraits(){
+  var KEY="vinhan-anh-v1";
+  try{var c=JSON.parse(localStorage.getItem(KEY)||"null");if(c&&Date.now()-c.t<7*864e5){portraits=c.d;render();return;}}catch(e){}
+  var list=Object.keys(people).filter(function(n){return people[n].wiki;});
+  var byTitle={};list.forEach(function(n){byTitle[people[n].wiki.replace(/_/g," ")]=n;});
+  var found={};
+  Promise.all(chunks(list,40).map(function(g){
+    var u="https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&redirects=1&prop=pageimages&piprop=thumbnail|name&pithumbsize=160&titles="+encodeURIComponent(g.map(function(n){return people[n].wiki;}).join("|"));
+    return fetch(u).then(function(r){return r.json();}).then(function(j){
+      var map={};(j.query.normalized||[]).forEach(function(x){map[x.to]=x.from;});
+      var red={};(j.query.redirects||[]).forEach(function(x){red[x.to]=x.from;});
+      Object.keys(j.query.pages||{}).forEach(function(k){var pg=j.query.pages[k];if(!pg.pageimage||!pg.thumbnail)return;
+        var t=pg.title;var orig=red[t]||t;orig=map[orig]||orig;var n=byTitle[orig.replace(/_/g," ")];
+        if(n&&pg.thumbnail.source.indexOf("/wikipedia/commons/")>0)found[n]={file:"File:"+pg.pageimage,thumb:pg.thumbnail.source};});
+    });
+  })).then(function(){
+    var names=Object.keys(found);
+    return Promise.all(chunks(names,40).map(function(g){
+      var u="https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&prop=imageinfo&iiprop=extmetadata&iiextmetadatafilter=Artist|LicenseShortName&titles="+encodeURIComponent(g.map(function(n){return found[n].file;}).join("|"));
+      return fetch(u).then(function(r){return r.json();}).then(function(j){
+        var norm={};(j.query.normalized||[]).forEach(function(x){norm[x.to]=x.from;});
+        Object.keys(j.query.pages||{}).forEach(function(k){var pg=j.query.pages[k];if(pg.missing!==undefined||!pg.imageinfo)return;
+          var m=pg.imageinfo[0].extmetadata||{};var lic=(m.LicenseShortName&&m.LicenseShortName.value)||"";
+          if(!lic||/fair use|non-free|copyrighted/i.test(lic))return;
+          var f=norm[pg.title]||pg.title;
+          g.forEach(function(n){if(found[n].file.replace(/_/g," ")===f.replace(/_/g," ")||found[n].file.replace(/_/g," ")===pg.title){portraits[n]={file:pg.title,thumb:found[n].thumb,license:lic,artist:strip(m.Artist&&m.Artist.value)};}});
+        });
+      });
+    }));
+  }).then(function(){try{localStorage.setItem(KEY,JSON.stringify({t:Date.now(),d:portraits}));}catch(e){}render();})
+  .catch(function(e){console.warn("Không tải được ảnh",e);});
 }
 function load(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(u);return r.json();});}
 load("data/index.json").then(function(idx){
@@ -19,7 +60,7 @@ load("data/index.json").then(function(idx){
   themes=res.slice(2);
   themes.forEach(function(t){t.cau_noi.forEach(function(q){q.chu_de=t.slug;q.ten_chu_de=t.ten;var p=people[q.tac_gia]||{};q._s=norm([q.cau,q.nguyen_van,q.tac_gia,q.nguon,q.nam,q.ghi_chu,q.giai_thich,t.ten,p.linh_vuc,p.quoc_gia].join(" "));quotes.push(q);});});
   misattr.forEach(function(m){m._s=norm([m.cau,m.nguyen_van,m.thuong_gan_cho,m.su_that].join(" "));});
-  setup();readHash();render();
+  setup();readHash();render();loadPortraits();
 }).catch(function(e){document.getElementById("list").appendChild(el("p","empty","Không tải được dữ liệu. Nếu bạn mở file trực tiếp trên máy, hãy chạy một máy chủ web nhỏ (xem README)."));console.error(e);});
 
 function setup(){
@@ -56,6 +97,7 @@ function card(q){
   var p=people[q.tac_gia];var w=el("div","who");w.appendChild(avatar(p));
   var box=el("div");var a=el("a",null,q.tac_gia);a.href="#nguoi="+encodeURIComponent(q.tac_gia);box.appendChild(a);
   if(p)box.appendChild(el("div","meta",p.mo_ta+" · "+p.nam));
+  var cr=credit(p);if(cr)box.appendChild(cr);
   w.appendChild(box);c.appendChild(w);
   var s=el("div","src");s.appendChild(el("span","tag",q.ten_chu_de));s.appendChild(document.createTextNode("Nguồn: "+q.nguon+(q.nam&&q.nguon.indexOf(q.nam)<0?" ("+q.nam+")":"")));
   if(q.ghi_chu){s.appendChild(el("br"));s.appendChild(document.createTextNode("Ghi chú: "+q.ghi_chu));}
