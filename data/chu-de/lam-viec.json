@@ -10,6 +10,7 @@
       "nguyen_van": "合抱之木，生於毫末；九層之臺，起於累土；千里之行，始於足下。",
       "nguon": "Đạo Đức Kinh, chương 64",
       "nam": "khoảng thế kỷ 4 TCN",
+      "giai_thich": "Việc lớn nào cũng bắt đầu từ bước đầu tiên nhỏ bé.",
       "hinh": "assets/hinh/buoc-nho.svg"
     },
     {
@@ -18,7 +19,8 @@
       "cau": "Ví như đắp núi, chỉ còn thiếu một sọt đất mà dừng, ấy là ta tự dừng.",
       "nguyen_van": "譬如為山，未成一簣，止，吾止也。",
       "nguon": "Luận Ngữ, thiên Tử Hãn (9.19)",
-      "nam": "thế kỷ 5 TCN"
+      "nam": "thế kỷ 5 TCN",
+      "giai_thich": "Bỏ cuộc lúc gần xong là tự mình làm hỏng việc, không phải do ai khác."
     },
     {
       "id": "lam-viec-003",
@@ -26,7 +28,8 @@
       "cau": "Người quân tử muốn chậm trong lời nói mà nhanh nhẹn trong việc làm.",
       "nguyen_van": "君子欲訥於言而敏於行。",
       "nguon": "Luận Ngữ, thiên Lý Nhân (4.24)",
-      "nam": "thế kỷ 5 TCN"
+      "nam": "thế kỷ 5 TCN",
+      "giai_thich": "Nói ít, làm nhiều."
     },
     {
       "id": "lam-viec-004",
@@ -34,7 +37,8 @@
       "cau": "Không có con đường dễ dàng nào từ mặt đất lên các vì sao.",
       "nguyen_van": "Non est ad astra mollis e terris via.",
       "nguon": "Bi kịch Hercules Furens (Hercules điên loạn), câu 437",
-      "nam": "thế kỷ 1"
+      "nam": "thế kỷ 1",
+      "giai_thich": "Mục tiêu cao đẹp nào cũng đòi hỏi vượt qua khó khăn."
     },
     {
       "id": "lam-viec-005",
@@ -43,7 +47,8 @@
       "nguyen_van": "Genius is one per cent inspiration, ninety-nine per cent perspiration.",
       "nguon": "Được báo chí dẫn từ khoảng năm 1903; in lại trong bài của M. A. Rosanoff trên Harper's Monthly, 9/1932",
       "nam": "khoảng 1903",
-      "ghi_chu": "Edison nói câu này nhiều lần với cách diễn đạt hơi khác nhau."
+      "ghi_chu": "Edison nói câu này nhiều lần với cách diễn đạt hơi khác nhau.",
+      "giai_thich": "Ý tưởng hay chỉ là phần nhỏ; phần lớn thành công là lao động bền bỉ."
     },
     {
       "id": "lam-viec-006",
@@ -51,7 +56,8 @@
       "cau": "Việc lớn không làm nên nhờ bốc đồng, mà nhờ một chuỗi việc nhỏ gộp lại với nhau.",
       "nguyen_van": "Great things are not done by impulse, but by a series of small things brought together.",
       "nguon": "Thư gửi em trai Theo, 22/10/1882",
-      "nam": "1882"
+      "nam": "1882",
+      "giai_thich": "Thành quả lớn đến từ nhiều việc nhỏ làm đều đặn, không phải từ cơn hứng nhất thời."
     },
     {
       "id": "lam-viec-007",
@@ -59,7 +65,8 @@
       "cau": "Người ta không bao giờ để ý đến những gì đã làm được; người ta chỉ thấy những gì còn phải làm.",
       "nguyen_van": "One never notices what has been done; one can only see what remains to be done.",
       "nguon": "Thư gửi anh trai Józef, 18/3/1894, in trong sách \"Madame Curie\" của Ève Curie (1937)",
-      "nam": "1894"
+      "nam": "1894",
+      "giai_thich": "Người say mê công việc luôn nhìn về phía trước, không ngủ quên trên thành tích."
     },
     {
       "id": "lam-viec-008",
@@ -67,7 +74,8 @@
       "cau": "Đừng bao giờ bỏ cuộc, đừng bao giờ, không bao giờ, trong bất cứ việc gì, lớn hay nhỏ, trừ khi vì danh dự và lẽ phải.",
       "nguyen_van": "Never give in, never give in, never, never, never, never, in nothing, great or small, large or petty, never give in except to convictions of honour and good sense.",
       "nguon": "Bài nói tại trường Harrow, 29/10/1941",
-      "nam": "1941"
+      "nam": "1941",
+      "giai_thich": "Đừng bỏ cuộc, trừ khi việc tiếp tục đi ngược lại lương tâm và lẽ phải."
     },
     {
       "id": "lam-viec-009",
@@ -75,14 +83,16 @@
       "cau": "Làm tốt hơn là nói hay.",
       "nguyen_van": "Well done is better than well said.",
       "nguon": "Niên lịch Poor Richard's Almanack",
-      "nam": "1737"
+      "nam": "1737",
+      "giai_thich": "Hành động chứng minh giá trị tốt hơn lời nói."
     },
     {
       "id": "lam-viec-010",
       "tac_gia": "Hồ Chí Minh",
       "cau": "Không có việc gì khó, chỉ sợ lòng không bền; đào núi và lấp biển, quyết chí ắt làm nên.",
       "nguon": "Bài thơ tặng đơn vị thanh niên xung phong 312 làm đường ở Bắc Kạn",
-      "nam": "1951"
+      "nam": "1951",
+      "giai_thich": "Không có việc gì là không thể nếu ý chí đủ bền."
     },
     {
       "id": "lam-viec-011",
@@ -90,7 +100,8 @@
       "cau": "Sau khi leo lên một ngọn đồi lớn, người ta mới thấy còn rất nhiều ngọn đồi khác phải leo.",
       "nguyen_van": "After climbing a great hill, one only finds that there are many more hills to climb.",
       "nguon": "Tự truyện Con đường dài đến tự do (Long Walk to Freedom)",
-      "nam": "1994"
+      "nam": "1994",
+      "giai_thich": "Đạt được một mục tiêu là lúc thấy những thử thách tiếp theo."
     },
     {
       "id": "lam-viec-012",
@@ -99,7 +110,8 @@
       "nguyen_van": "I do the very best I know how, the very best I can; and I mean to keep on doing so until the end.",
       "nguon": "Lời kể của họa sĩ Francis B. Carpenter trong sách Six Months at the White House",
       "nam": "1866",
-      "ghi_chu": "Lincoln nói khoảng năm 1864."
+      "ghi_chu": "Lincoln nói khoảng năm 1864.",
+      "giai_thich": "Cứ làm hết sức mình rồi kiên trì, bất kể người khác đánh giá thế nào."
     },
     {
       "id": "lam-viec-013",
@@ -107,7 +119,8 @@
       "cau": "Chưa có điều vĩ đại nào được thực hiện mà không có nhiệt huyết.",
       "nguyen_van": "Nothing great was ever achieved without enthusiasm.",
       "nguon": "Tiểu luận \"Circles\" (Những vòng tròn)",
-      "nam": "1841"
+      "nam": "1841",
+      "giai_thich": "Nhiệt huyết là nguồn năng lượng giúp vượt qua khó khăn."
     },
     {
       "id": "lam-viec-014",
@@ -115,7 +128,8 @@
       "cau": "Cách duy nhất để làm nên việc lớn là yêu việc mình làm. Nếu chưa tìm thấy, hãy tiếp tục tìm. Đừng dừng lại.",
       "nguyen_van": "The only way to do great work is to love what you do. If you haven't found it yet, keep looking. Don't settle.",
       "nguon": "Diễn văn tốt nghiệp Đại học Stanford, 12/6/2005",
-      "nam": "2005"
+      "nam": "2005",
+      "giai_thich": "Yêu việc mình làm thì mới đủ sức theo nó lâu dài và làm thật giỏi."
     },
     {
       "id": "lam-viec-015",
@@ -124,7 +138,8 @@
       "nguyen_van": "Le mieux est l'ennemi du bien.",
       "nguon": "Bài thơ La Bégueule",
       "nam": "1772",
-      "ghi_chu": "Voltaire dẫn lại một câu ngạn ngữ Ý: đòi hoàn hảo có thể làm hỏng việc đã đủ tốt."
+      "ghi_chu": "Voltaire dẫn lại một câu ngạn ngữ Ý: đòi hoàn hảo có thể làm hỏng việc đã đủ tốt.",
+      "giai_thich": "Đòi hỏi hoàn hảo có thể làm hỏng một việc đã đủ tốt."
     },
     {
       "id": "lam-viec-016",
@@ -132,7 +147,8 @@
       "cau": "Tôi viết thư này dài hơn thường lệ chỉ vì không có thời gian để viết ngắn hơn.",
       "nguyen_van": "Je n'ai fait celle-ci plus longue que parce que je n'ai pas eu le loisir de la faire plus courte.",
       "nguon": "Những lá thư gửi người tỉnh lẻ (Lettres provinciales), thư thứ 16",
-      "nam": "1657"
+      "nam": "1657",
+      "giai_thich": "Viết ngắn gọn, súc tích thường tốn công hơn viết dài."
     },
     {
       "id": "lam-viec-017",
@@ -140,7 +156,8 @@
       "cau": "Biết thôi chưa đủ, phải áp dụng; muốn thôi chưa đủ, phải làm.",
       "nguyen_van": "Es ist nicht genug, zu wissen, man muß auch anwenden; es ist nicht genug, zu wollen, man muß auch tun.",
       "nguon": "Tiểu thuyết Những năm du hành của Wilhelm Meister (Wilhelm Meisters Wanderjahre), phần châm ngôn",
-      "nam": "1829"
+      "nam": "1829",
+      "giai_thich": "Hiểu biết chỉ có giá trị khi được đem ra áp dụng."
     },
     {
       "id": "lam-viec-018",

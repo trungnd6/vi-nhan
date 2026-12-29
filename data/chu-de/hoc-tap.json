@@ -9,7 +9,8 @@
       "cau": "Biết thì nói là biết, không biết thì nói là không biết, thế mới thật là biết.",
       "nguyen_van": "知之為知之，不知為不知，是知也。",
       "nguon": "Luận Ngữ, thiên Vi Chính (2.17)",
-      "nam": "thế kỷ 5 TCN"
+      "nam": "thế kỷ 5 TCN",
+      "giai_thich": "Thừa nhận điều mình chưa biết là bước đầu của hiểu biết thật."
     },
     {
       "id": "hoc-tap-002",
@@ -17,7 +18,8 @@
       "cau": "Học mà không suy nghĩ thì mờ mịt, suy nghĩ mà không học thì nguy hiểm.",
       "nguyen_van": "學而不思則罔，思而不學則殆。",
       "nguon": "Luận Ngữ, thiên Vi Chính (2.15)",
-      "nam": "thế kỷ 5 TCN"
+      "nam": "thế kỷ 5 TCN",
+      "giai_thich": "Học phải đi đôi với suy nghĩ; chỉ học thuộc hay chỉ nghĩ suông đều không đủ."
     },
     {
       "id": "hoc-tap-003",
@@ -25,7 +27,8 @@
       "cau": "Ba người cùng đi, ắt có người là thầy ta: chọn điều tốt của họ mà theo, thấy điều không tốt thì tự sửa mình.",
       "nguyen_van": "三人行，必有我師焉。擇其善者而從之，其不善者而改之。",
       "nguon": "Luận Ngữ, thiên Thuật Nhi (7.22)",
-      "nam": "thế kỷ 5 TCN"
+      "nam": "thế kỷ 5 TCN",
+      "giai_thich": "Ai cũng có điều đáng học, kể cả điều xấu của họ cũng nhắc ta tự sửa mình."
     },
     {
       "id": "hoc-tap-004",
@@ -34,7 +37,8 @@
       "nguyen_van": "ὥσπερ οὖν οὐκ οἶδα, οὐδὲ οἴομαι",
       "nguon": "Platon, Biện hộ của Socrates (Apology), 21d",
       "nam": "khoảng 399 TCN",
-      "ghi_chu": "Câu quen thuộc \"Tôi chỉ biết một điều là tôi không biết gì\" là cách nói rút gọn về sau của đoạn này."
+      "ghi_chu": "Câu quen thuộc \"Tôi chỉ biết một điều là tôi không biết gì\" là cách nói rút gọn về sau của đoạn này.",
+      "giai_thich": "Người khôn biết giới hạn hiểu biết của mình, không giả vờ biết."
     },
     {
       "id": "hoc-tap-005",
@@ -43,7 +47,8 @@
       "nguyen_van": "If I have seen further it is by standing on the shoulders of Giants.",
       "nguon": "Thư gửi Robert Hooke, ngày 5/2/1675 (theo lịch cũ, tức năm 1676 theo lịch hiện nay)",
       "nam": "1676",
-      "ghi_chu": "Hình ảnh đứng trên vai người khổng lồ đã có từ thế kỷ 12 (Bernard xứ Chartres)."
+      "ghi_chu": "Hình ảnh đứng trên vai người khổng lồ đã có từ thế kỷ 12 (Bernard xứ Chartres).",
+      "giai_thich": "Thành tựu nào cũng dựa trên công sức của những người đi trước."
     },
     {
       "id": "hoc-tap-006",
@@ -51,7 +56,8 @@
       "cau": "Điều quan trọng là đừng ngừng đặt câu hỏi. Sự tò mò có lý do tồn tại của riêng nó.",
       "nguyen_van": "The important thing is not to stop questioning. Curiosity has its own reason for existing.",
       "nguon": "Lời kể của William Miller trong bài \"Death of a Genius\", tạp chí LIFE, 2/5/1955",
-      "nam": "1955"
+      "nam": "1955",
+      "giai_thich": "Đừng ngừng hỏi \"tại sao\"; tò mò là động lực của mọi khám phá."
     },
     {
       "id": "hoc-tap-007",
@@ -59,7 +65,8 @@
       "cau": "Trí tưởng tượng quan trọng hơn kiến thức.",
       "nguyen_van": "Imagination is more important than knowledge.",
       "nguon": "Phỏng vấn của George Sylvester Viereck, \"What Life Means to Einstein\", The Saturday Evening Post, 26/10/1929",
-      "nam": "1929"
+      "nam": "1929",
+      "giai_thich": "Kiến thức cho biết cái đang có, còn trí tưởng tượng mở ra cái chưa có."
     },
     {
       "id": "hoc-tap-008",
@@ -67,7 +74,8 @@
       "cau": "Hãy dám dùng trí tuệ của chính mình!",
       "nguyen_van": "Sapere aude! Habe Mut, dich deines eigenen Verstandes zu bedienen!",
       "nguon": "Tiểu luận \"Trả lời câu hỏi: Khai sáng là gì?\"",
-      "nam": "1784"
+      "nam": "1784",
+      "giai_thich": "Hãy tự suy nghĩ thay vì chỉ làm theo lời người khác."
     },
     {
       "id": "hoc-tap-009",
@@ -75,7 +83,8 @@
       "cau": "Trong lĩnh vực quan sát, may mắn chỉ đến với những đầu óc đã được chuẩn bị.",
       "nguyen_van": "Dans les champs de l'observation le hasard ne favorise que les esprits préparés.",
       "nguon": "Bài giảng tại Đại học Lille, 7/12/1854",
-      "nam": "1854"
+      "nam": "1854",
+      "giai_thich": "Cơ hội chỉ có ích với người đã chuẩn bị sẵn kiến thức để nhận ra nó."
     },
     {
       "id": "hoc-tap-010",
@@ -84,7 +93,8 @@
       "nguyen_van": "Extraordinary claims require extraordinary evidence.",
       "nguon": "Phim tài liệu Cosmos, tập 12 \"Encyclopaedia Galactica\"",
       "nam": "1980",
-      "ghi_chu": "Ý tương tự từng được Laplace và nhà xã hội học Marcello Truzzi nêu trước đó."
+      "ghi_chu": "Ý tương tự từng được Laplace và nhà xã hội học Marcello Truzzi nêu trước đó.",
+      "giai_thich": "Điều càng khó tin thì càng cần bằng chứng chắc chắn."
     },
     {
       "id": "hoc-tap-011",
@@ -92,7 +102,8 @@
       "cau": "Tôi luôn thấy những người thăng tiến trong đời không phải là người thông minh nhất, có khi cũng chẳng chăm chỉ nhất, nhưng họ là những cỗ máy học tập. Tối nào đi ngủ họ cũng khôn ngoan hơn một chút so với lúc thức dậy.",
       "nguyen_van": "I constantly see people rise in life who are not the smartest, sometimes not even the most diligent, but they are learning machines. They go to bed every night a little wiser than they were when they got up.",
       "nguon": "Diễn văn tốt nghiệp Trường Luật, Đại học Nam California (USC)",
-      "nam": "2007"
+      "nam": "2007",
+      "giai_thich": "Thói quen học mỗi ngày quan trọng hơn trí thông minh bẩm sinh."
     },
     {
       "id": "hoc-tap-012",
@@ -100,7 +111,8 @@
       "cau": "Một đứa trẻ, một giáo viên, một cuốn sách và một cây bút có thể thay đổi thế giới.",
       "nguyen_van": "One child, one teacher, one book and one pen can change the world.",
       "nguon": "Bài phát biểu tại Liên Hợp Quốc, New York, 12/7/2013",
-      "nam": "2013"
+      "nam": "2013",
+      "giai_thich": "Giáo dục bắt đầu từ những thứ rất giản dị nhưng có sức thay đổi lớn."
     },
     {
       "id": "hoc-tap-013",
@@ -108,7 +120,8 @@
       "cau": "Giáo dục là vũ khí mạnh nhất mà bạn có thể dùng để thay đổi thế giới.",
       "nguyen_van": "Education is the most powerful weapon which you can use to change the world.",
       "nguon": "Bài phát biểu khai trương mạng lưới giáo dục Mindset Network, Johannesburg, 16/7/2003",
-      "nam": "2003"
+      "nam": "2003",
+      "giai_thich": "Học vấn giúp con người và xã hội thoát nghèo, thay đổi số phận."
     },
     {
       "id": "hoc-tap-014",
@@ -116,14 +129,16 @@
       "cau": "Vì lợi ích mười năm thì phải trồng cây, vì lợi ích trăm năm thì phải trồng người.",
       "nguon": "Bài nói tại lớp học chính trị giáo viên cấp II, cấp III toàn miền Bắc, 13/9/1958",
       "nam": "1958",
-      "ghi_chu": "Ý này có gốc từ sách Quản Tử (thế kỷ 7 TCN): 十年之計莫如樹木，終身之計莫如樹人."
+      "ghi_chu": "Ý này có gốc từ sách Quản Tử (thế kỷ 7 TCN): 十年之計莫如樹木，終身之計莫如樹人.",
+      "giai_thich": "Đào tạo con người là việc lâu dài nhất và cũng quan trọng nhất."
     },
     {
       "id": "hoc-tap-015",
       "tac_gia": "Hồ Chí Minh",
       "cau": "Non sông Việt Nam có trở nên tươi đẹp hay không, dân tộc Việt Nam có bước tới đài vinh quang để sánh vai với các cường quốc năm châu được hay không, chính là nhờ một phần lớn ở công học tập của các em.",
       "nguon": "Thư gửi các học sinh nhân ngày khai trường đầu tiên của nước Việt Nam Dân chủ Cộng hòa",
-      "nam": "1945"
+      "nam": "1945",
+      "giai_thich": "Tương lai của đất nước phụ thuộc vào việc học của thế hệ trẻ."
     },
     {
       "id": "hoc-tap-016",
@@ -131,7 +146,8 @@
       "cau": "Mở mang trí tuệ của dân, chấn hưng tinh thần của dân, nâng cao đời sống của dân.",
       "nguyen_van": "Khai dân trí, chấn dân khí, hậu dân sinh (開民智，振民氣，厚民生)",
       "nguon": "Tôn chỉ của phong trào Duy Tân do Phan Châu Trinh khởi xướng",
-      "nam": "khoảng 1906"
+      "nam": "khoảng 1906",
+      "giai_thich": "Muốn nước mạnh thì dân phải có hiểu biết, có tinh thần và có đời sống đủ đầy."
     },
     {
       "id": "hoc-tap-017",
@@ -140,7 +156,8 @@
       "nguyen_van": "τῆς παιδείας τὰς μὲν ῥίζας εἶναι πικράς, τὸν δὲ καρπὸν γλυκύν",
       "nguon": "Diogenes Laërtius, Cuộc đời các triết gia nổi tiếng, quyển V, mục 18",
       "nam": "thế kỷ 3",
-      "ghi_chu": "Lời kể lại của Diogenes Laërtius, không có trong tác phẩm của chính Aristotle."
+      "ghi_chu": "Lời kể lại của Diogenes Laërtius, không có trong tác phẩm của chính Aristotle.",
+      "giai_thich": "Học lúc đầu vất vả, nhưng thành quả về sau rất xứng đáng."
     },
     {
       "id": "hoc-tap-018",
@@ -149,7 +166,8 @@
       "nguyen_van": "By asking why five times and answering each time, the real cause of the problem can be discovered.",
       "nguon": "Sách Hệ thống sản xuất Toyota (Toyota Production System)",
       "nam": "1978",
-      "ghi_chu": "Bản tiếng Anh in năm 1988."
+      "ghi_chu": "Bản tiếng Anh in năm 1988.",
+      "giai_thich": "Đừng dừng ở nguyên nhân bề mặt; hỏi đến tận gốc mới sửa được lỗi."
     },
     {
       "id": "hoc-tap-019",
@@ -157,7 +175,8 @@
       "cau": "Nguyên tắc đầu tiên là bạn không được tự lừa mình, mà bạn lại là người dễ bị lừa nhất.",
       "nguyen_van": "The first principle is that you must not fool yourself, and you are the easiest person to fool.",
       "nguon": "Diễn văn tốt nghiệp Caltech, \"Cargo Cult Science\"",
-      "nam": "1974"
+      "nam": "1974",
+      "giai_thich": "Người dễ đánh lừa ta nhất là chính ta, nên phải trung thực khi kiểm tra điều mình tin."
     },
     {
       "id": "hoc-tap-020",
