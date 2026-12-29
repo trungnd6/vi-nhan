@@ -267,6 +267,76 @@
       "nguon": "Sách I Can't Accept Not Trying",
       "nam": "1994",
       "giai_thich": "Một người giỏi có thể thắng một trận; một đội biết phối hợp mới thắng cả mùa."
+    },
+    {
+      "id": "lam-viec-030",
+      "tac_gia": "Khổng Tử",
+      "cau": "Không lo không có địa vị, chỉ lo mình chưa có tài để đứng vào địa vị ấy.",
+      "nguyen_van": "不患無位，患所以立。",
+      "nguon": "Luận Ngữ, thiên Lý Nhân (4.14)",
+      "nam": "thế kỷ 5 TCN",
+      "giai_thich": "Hãy lo trau dồi năng lực, cơ hội sẽ đến sau."
+    },
+    {
+      "id": "lam-viec-031",
+      "tac_gia": "Lão Tử",
+      "cau": "Người ta làm việc thường hỏng khi sắp xong. Thận trọng lúc cuối như lúc đầu thì không hỏng việc.",
+      "nguyen_van": "民之從事，常於幾成而敗之。慎終如始，則無敗事。",
+      "nguon": "Đạo Đức Kinh, chương 64",
+      "nam": "khoảng thế kỷ 4 TCN",
+      "giai_thich": "Giai đoạn gần xong dễ chủ quan nhất; hãy giữ sự cẩn thận đến cùng."
+    },
+    {
+      "id": "lam-viec-032",
+      "tac_gia": "Aristotle",
+      "cau": "Những việc phải học rồi mới làm được, ta học chúng bằng cách làm.",
+      "nguon": "Đạo đức học Nicomachus, quyển II, 1103a",
+      "nam": "khoảng 340 TCN",
+      "giai_thich": "Kỹ năng đến từ thực hành, không chỉ từ sách vở."
+    },
+    {
+      "id": "lam-viec-033",
+      "tac_gia": "Marcus Aurelius",
+      "cau": "Lúc bình minh, khi thấy khó rời giường, hãy tự nhủ: ta thức dậy để làm công việc của một con người.",
+      "nguon": "Suy tưởng (Meditations), quyển 5, mục 1",
+      "nam": "khoảng 170–180",
+      "giai_thich": "Ngày mới bắt đầu bằng việc nhớ ra mình sống để làm điều có ích."
+    },
+    {
+      "id": "lam-viec-034",
+      "tac_gia": "Benjamin Franklin",
+      "cau": "Đi ngủ sớm, dậy sớm làm con người khỏe mạnh, giàu có và khôn ngoan.",
+      "nguyen_van": "Early to bed and early to rise, makes a man healthy, wealthy and wise.",
+      "nguon": "Niên lịch Poor Richard's Almanack",
+      "nam": "1735",
+      "giai_thich": "Nếp sinh hoạt điều độ là nền tảng cho sức khỏe và công việc."
+    },
+    {
+      "id": "lam-viec-035",
+      "tac_gia": "Benjamin Franklin",
+      "cau": "Những nhát rìu nhỏ đốn ngã cây sồi lớn.",
+      "nguyen_van": "Little strokes fell great oaks.",
+      "nguon": "Niên lịch Poor Richard's Almanack (1750), in lại trong The Way to Wealth (1758)",
+      "nam": "1750",
+      "giai_thich": "Kiên trì làm từng chút một thì việc lớn đến đâu cũng xong."
+    },
+    {
+      "id": "lam-viec-036",
+      "tac_gia": "Isaac Newton",
+      "cau": "Nếu tôi có giúp ích được gì cho mọi người, đó chỉ nhờ siêng năng và suy nghĩ kiên nhẫn.",
+      "nguyen_van": "If I have done the public any service this way, it is due to nothing but industry and a patient thought.",
+      "nguon": "Thư gửi Richard Bentley, 10/12/1692",
+      "nam": "1692",
+      "giai_thich": "Ngay cả thiên tài cũng dựa vào chăm chỉ và kiên nhẫn nhiều hơn là năng khiếu."
+    },
+    {
+      "id": "lam-viec-037",
+      "tac_gia": "Henry Ford",
+      "cau": "Không việc gì là quá khó nếu bạn chia nó thành những việc nhỏ.",
+      "nguyen_van": "Nothing is particularly hard if you divide it into small jobs.",
+      "nguon": "Tự truyện My Life and Work (Cuộc đời và sự nghiệp của tôi)",
+      "nam": "1922",
+      "giai_thich": "Chia nhỏ công việc lớn thành từng phần để dễ bắt tay làm."
     }
   ]
 }
