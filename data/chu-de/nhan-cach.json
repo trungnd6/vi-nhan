@@ -179,6 +179,61 @@
       "nguon": "Platon, đối thoại Gorgias, 469c",
       "nam": "khoảng 380 TCN",
       "giai_thich": "Làm hại người khác làm hỏng chính mình, còn bị hại thì nhân cách vẫn nguyên vẹn."
+    },
+    {
+      "id": "nhan-cach-021",
+      "tac_gia": "Khổng Tử",
+      "cau": "Người quân tử hiểu về nghĩa, kẻ tiểu nhân hiểu về lợi.",
+      "nguyen_van": "君子喻於義，小人喻於利。",
+      "nguon": "Luận Ngữ, thiên Lý Nhân (4.16)",
+      "nam": "thế kỷ 5 TCN",
+      "giai_thich": "Người tử tế cân nhắc điều đúng trước, không chỉ điều có lợi."
+    },
+    {
+      "id": "nhan-cach-022",
+      "tac_gia": "Khổng Tử",
+      "cau": "Người mà không có chữ tín thì không biết làm sao được.",
+      "nguyen_van": "人而無信，不知其可也。",
+      "nguon": "Luận Ngữ, thiên Vi Chính (2.22)",
+      "nam": "thế kỷ 5 TCN",
+      "giai_thich": "Mất uy tín thì khó làm được việc gì với ai."
+    },
+    {
+      "id": "nhan-cach-023",
+      "tac_gia": "Lão Tử",
+      "cau": "Người biết thì không nói, người nói thì không biết.",
+      "nguyen_van": "知者不言，言者不知。",
+      "nguon": "Đạo Đức Kinh, chương 56",
+      "nam": "khoảng thế kỷ 4 TCN",
+      "giai_thich": "Người hiểu sâu thường khiêm tốn; người khoe khoang nhiều khi lại hiểu ít."
+    },
+    {
+      "id": "nhan-cach-024",
+      "tac_gia": "Seneca",
+      "cau": "Đức hạnh không gì khác hơn là lý trí ngay thẳng.",
+      "nguyen_van": "Virtus non aliud quam recta ratio est.",
+      "nguon": "Thư gửi Lucilius, thư 66, đoạn 32",
+      "nam": "khoảng năm 65",
+      "giai_thich": "Sống tốt là suy nghĩ đúng rồi làm theo điều đúng."
+    },
+    {
+      "id": "nhan-cach-025",
+      "tac_gia": "Epictetus",
+      "cau": "Đừng giải thích triết lý của bạn. Hãy sống theo nó.",
+      "nguon": "Cẩm nang (Enchiridion), ý tóm từ mục 46",
+      "nam": "khoảng năm 125",
+      "ghi_chu": "Đây là cách tóm ý; nguyên văn khuyên đừng tự xưng triết gia và đừng thuyết giảng giữa đám đông, mà hãy làm theo điều mình tin.",
+      "giai_thich": "Hành động nói lên giá trị của ta rõ hơn lời giảng giải."
+    },
+    {
+      "id": "nhan-cach-026",
+      "tac_gia": "Benjamin Franklin",
+      "cau": "Thành thật là chính sách tốt nhất.",
+      "nguyen_van": "Honesty is the best policy.",
+      "nguon": "Thư gửi Edward Bridgen, 2/10/1779",
+      "nam": "1779",
+      "ghi_chu": "Câu này là một ngạn ngữ Anh có từ trước, Franklin dùng lại.",
+      "giai_thich": "Trung thực về lâu dài luôn có lợi hơn gian dối."
     }
   ]
 }
