@@ -211,6 +211,62 @@
       "ghi_chu": "Eisenhower nói ông dẫn lời một hiệu trưởng đại học. Ý này về sau thành \"ma trận Eisenhower\" để sắp xếp việc ưu tiên.",
       "giai_thich": "Đừng để việc gấp chiếm hết thời gian dành cho việc thật sự quan trọng.",
       "hinh": "assets/hinh/ma-tran-eisenhower.svg"
+    },
+    {
+      "id": "lanh-dao-024",
+      "tac_gia": "Khổng Tử",
+      "cau": "Làm chính trị bằng đức, ví như sao Bắc Đẩu ở yên chỗ của mình mà các sao khác đều hướng về.",
+      "nguyen_van": "為政以德，譬如北辰，居其所而眾星共之。",
+      "nguon": "Luận Ngữ, thiên Vi Chính (2.1)",
+      "nam": "thế kỷ 5 TCN",
+      "giai_thich": "Người lãnh đạo có đức thì tự khắc được mọi người tin theo."
+    },
+    {
+      "id": "lanh-dao-025",
+      "tac_gia": "Khổng Tử",
+      "cau": "Dẫn dắt dân bằng đức, giữ trật tự bằng lễ, thì dân biết hổ thẹn mà tự sửa mình.",
+      "nguyen_van": "道之以德，齊之以禮，有恥且格。",
+      "nguon": "Luận Ngữ, thiên Vi Chính (2.3)",
+      "nam": "thế kỷ 5 TCN",
+      "ghi_chu": "Câu đầy đủ đối lập với việc chỉ dùng hình phạt: dân sẽ tránh phạt mà không biết hổ thẹn.",
+      "giai_thich": "Gương mẫu và văn hóa tốt hiệu quả hơn chỉ dùng hình phạt."
+    },
+    {
+      "id": "lanh-dao-026",
+      "tac_gia": "Lão Tử",
+      "cau": "Người giỏi dùng người thì tự đặt mình thấp hơn họ.",
+      "nguyen_van": "善用人者為之下。",
+      "nguon": "Đạo Đức Kinh, chương 68",
+      "nam": "khoảng thế kỷ 4 TCN",
+      "giai_thich": "Khiêm tốn với cộng sự giúp họ phát huy hết khả năng."
+    },
+    {
+      "id": "lanh-dao-027",
+      "tac_gia": "Tôn Tử",
+      "cau": "Làm tướng phải có trí, tín, nhân, dũng, nghiêm.",
+      "nguyen_van": "將者，智、信、仁、勇、嚴也。",
+      "nguon": "Binh pháp Tôn Tử, thiên Thủy kế",
+      "nam": "khoảng thế kỷ 5 TCN",
+      "giai_thich": "Người dẫn dắt cần đủ năm phẩm chất: hiểu biết, giữ lời, thương người, can đảm và kỷ luật."
+    },
+    {
+      "id": "lanh-dao-028",
+      "tac_gia": "Theodore Roosevelt",
+      "cau": "Nói nhỏ nhẹ nhưng cầm theo cây gậy lớn, bạn sẽ đi xa.",
+      "nguyen_van": "Speak softly and carry a big stick; you will go far.",
+      "nguon": "Thư gửi Henry L. Sprague, 26/1/1900",
+      "nam": "1900",
+      "ghi_chu": "Roosevelt nói đây là một ngạn ngữ Tây Phi.",
+      "giai_thich": "Ôn hòa khi thương lượng nhưng luôn có sức mạnh đứng sau."
+    },
+    {
+      "id": "lanh-dao-029",
+      "tac_gia": "Winston Churchill",
+      "cau": "Cái giá của sự vĩ đại là trách nhiệm.",
+      "nguyen_van": "The price of greatness is responsibility.",
+      "nguon": "Bài phát biểu tại Đại học Harvard, 6/9/1943",
+      "nam": "1943",
+      "giai_thich": "Càng có vị thế cao, càng phải gánh trách nhiệm lớn."
     }
   ]
 }
