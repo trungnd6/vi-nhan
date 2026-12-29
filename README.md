@@ -70,3 +70,5 @@ Rồi mở http://localhost:8000
 ## Đưa lên mạng
 
 Trang chạy bằng GitHub Pages, lấy trực tiếp từ nhánh `main`, không cần bước build. Mỗi lần đẩy lên `main`, trang tự cập nhật sau khoảng một phút.
+
+Sau khi sửa `assets/app.js`, `assets/style.css` hoặc dữ liệu, tăng số `?v=` trong `index.html` để trình duyệt của người xem tải bản mới thay vì bản cũ đã lưu.

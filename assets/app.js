@@ -51,7 +51,8 @@ function loadPortraits(){
   }).then(function(){try{localStorage.setItem(KEY,JSON.stringify({t:Date.now(),d:portraits}));}catch(e){}render();})
   .catch(function(e){console.warn("Không tải được ảnh",e);});
 }
-function load(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(u);return r.json();});}
+var V=(document.currentScript&&document.currentScript.src.split("?v=")[1])||"";
+function load(u){return fetch(u+(V?"?v="+V:"")).then(function(r){if(!r.ok)throw new Error(u);return r.json();});}
 load("data/index.json").then(function(idx){
   return Promise.all([load("data/nhan-vat.json"),load("data/gan-nham.json")].concat(idx.chu_de.map(function(s){return load("data/chu-de/"+s+".json");})));
 }).then(function(res){
