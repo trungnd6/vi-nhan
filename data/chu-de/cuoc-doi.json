@@ -245,6 +245,41 @@
       "nguon": "Truyện Kiều (Đoạn trường tân thanh), hai câu mở đầu",
       "nam": "đầu thế kỷ 19",
       "giai_thich": "Người có tài thường gặp nhiều trắc trở trong đời."
+    },
+    {
+      "id": "cuoc-doi-028",
+      "tac_gia": "Khổng Tử",
+      "cau": "Chưa biết được việc sống, sao biết được việc chết?",
+      "nguyen_van": "未知生，焉知死？",
+      "nguon": "Luận Ngữ, thiên Tiên Tiến (11.12)",
+      "nam": "thế kỷ 5 TCN",
+      "giai_thich": "Hãy lo sống tốt ở đời này trước đã."
+    },
+    {
+      "id": "cuoc-doi-029",
+      "tac_gia": "Seneca",
+      "cau": "Không có cơn gió nào thuận cho người không biết mình đi về bến nào.",
+      "nguyen_van": "Ignoranti quem portum petat nullus suus ventus est.",
+      "nguon": "Thư gửi Lucilius, thư 71, đoạn 3",
+      "nam": "khoảng năm 65",
+      "giai_thich": "Phải có mục tiêu rõ thì mới biết cơ hội nào có ích cho mình."
+    },
+    {
+      "id": "cuoc-doi-030",
+      "tac_gia": "Socrates",
+      "cau": "Cuộc đời không phải để sống bằng mọi giá, mà là sống cho tốt.",
+      "nguon": "Platon, đối thoại Crito, 48b",
+      "nam": "khoảng 399 TCN",
+      "giai_thich": "Chất lượng của cuộc sống quan trọng hơn độ dài."
+    },
+    {
+      "id": "cuoc-doi-031",
+      "tac_gia": "Helen Keller",
+      "cau": "Điều tốt đẹp và đẹp đẽ nhất trên đời không thể nhìn thấy hay chạm vào, mà phải cảm nhận bằng trái tim.",
+      "nguyen_van": "The best and most beautiful things in the world cannot be seen or even touched. They must be felt with the heart.",
+      "nguon": "Thư gửi Mục sư Phillips Brooks, 8/6/1891, in trong The Story of My Life (1903)",
+      "nam": "1891",
+      "giai_thich": "Hạnh phúc thật nằm ở cảm xúc và tình cảm, không phải ở vật chất."
     }
   ]
 }

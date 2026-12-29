@@ -211,6 +211,51 @@
       "nam": "1989",
       "giai_thich": "Mua tài sản tốt rồi kiên nhẫn giữ lâu để lãi kép làm việc.",
       "hinh": "assets/hinh/lai-kep.svg"
+    },
+    {
+      "id": "tien-bac-024",
+      "tac_gia": "Khổng Tử",
+      "cau": "Giàu sang là điều ai cũng muốn, nhưng nếu không có được bằng con đường chính đáng thì không nhận.",
+      "nguyen_van": "富與貴，是人之所欲也；不以其道得之，不處也。",
+      "nguon": "Luận Ngữ, thiên Lý Nhân (4.5)",
+      "nam": "thế kỷ 5 TCN",
+      "giai_thich": "Muốn giàu không sai, nhưng phải giàu bằng cách đúng đắn."
+    },
+    {
+      "id": "tien-bac-025",
+      "tac_gia": "Lão Tử",
+      "cau": "Vàng ngọc đầy nhà, không ai giữ được mãi.",
+      "nguyen_van": "金玉滿堂，莫之能守。",
+      "nguon": "Đạo Đức Kinh, chương 9",
+      "nam": "khoảng thế kỷ 4 TCN",
+      "giai_thich": "Của cải nhiều đến đâu cũng không bền; đừng đặt hết giá trị đời mình vào đó."
+    },
+    {
+      "id": "tien-bac-026",
+      "tac_gia": "Epicurus",
+      "cau": "Với người thấy đủ vẫn là quá ít, thì chẳng có gì là đủ.",
+      "nguon": "Những câu nói Vatican (Gnomologium Vaticanum), câu 68",
+      "nam": "thế kỷ 3 TCN",
+      "giai_thich": "Nếu không biết đủ, có bao nhiêu cũng vẫn thấy thiếu."
+    },
+    {
+      "id": "tien-bac-027",
+      "tac_gia": "Benjamin Franklin",
+      "cau": "Thà đi ngủ không ăn tối còn hơn thức dậy mang nợ.",
+      "nguyen_van": "Rather go to bed supperless than rise in debt.",
+      "nguon": "Bài The Way to Wealth (Con đường đến giàu có)",
+      "nam": "1758",
+      "giai_thich": "Chịu thiếu thốn một chút còn hơn vay nợ để tiêu xài."
+    },
+    {
+      "id": "tien-bac-028",
+      "tac_gia": "Mark Twain",
+      "cau": "Kẻ ngốc nói: đừng bỏ hết trứng vào một giỏ. Người khôn nói: hãy bỏ hết trứng vào một giỏ, rồi canh cái giỏ ấy thật kỹ.",
+      "nguyen_van": "Put all your eggs in the one basket and—WATCH THAT BASKET.",
+      "nguon": "Tiểu thuyết Pudd'nhead Wilson, lời đề chương 15",
+      "nam": "1894",
+      "ghi_chu": "Câu được viết như một châm ngôn hài hước, ngược với lời khuyên quen thuộc là chia nhỏ rủi ro.",
+      "giai_thich": "Tập trung vào ít việc mình hiểu rõ và theo dõi sát, thay vì dàn trải."
     }
   ]
 }
