@@ -638,5 +638,21 @@
     "quoc_gia": "La Mã",
     "nam": "106–43 TCN",
     "mo_ta": "Chính khách, nhà hùng biện, triết gia"
+  },
+  {
+    "ten": "Platon",
+    "slug": "platon",
+    "linh_vuc": "Triết học, tư tưởng",
+    "quoc_gia": "Hy Lạp",
+    "nam": "khoảng 427–347 TCN",
+    "mo_ta": "Triết gia, học trò của Socrates"
+  },
+  {
+    "ten": "George Washington",
+    "slug": "george-washington",
+    "linh_vuc": "Lãnh đạo, chính trị, quân sự",
+    "quoc_gia": "Mỹ",
+    "nam": "1732–1799",
+    "mo_ta": "Tổng thống đầu tiên của Mỹ"
   }
 ]

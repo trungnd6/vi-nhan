@@ -108,6 +108,95 @@
       "nguon": "Tấm biển đặt trên bàn làm việc của Truman, được ông nhắc lại trong diễn văn chia tay năm 1953",
       "nam": "khoảng 1945–1953",
       "ghi_chu": "Ý là người đứng đầu không đẩy trách nhiệm cho ai khác."
+    },
+    {
+      "id": "lanh-dao-014",
+      "tac_gia": "Khổng Tử",
+      "cau": "Bản thân ngay thẳng thì không ra lệnh người ta cũng làm; bản thân không ngay thẳng thì có ra lệnh người ta cũng không theo.",
+      "nguyen_van": "其身正，不令而行；其身不正，雖令不從。",
+      "nguon": "Luận Ngữ, thiên Tử Lộ (13.6)",
+      "nam": "thế kỷ 5 TCN",
+      "giai_thich": "Người lãnh đạo dẫn dắt bằng tấm gương của mình, không phải bằng mệnh lệnh."
+    },
+    {
+      "id": "lanh-dao-015",
+      "tac_gia": "Lão Tử",
+      "cau": "Trị nước lớn như nấu cá nhỏ.",
+      "nguyen_van": "治大國若烹小鮮。",
+      "nguon": "Đạo Đức Kinh, chương 60",
+      "nam": "khoảng thế kỷ 4 TCN",
+      "giai_thich": "Nấu cá nhỏ mà lật nhiều thì nát; quản lý việc lớn cũng cần nhẹ tay, đừng can thiệp liên tục."
+    },
+    {
+      "id": "lanh-dao-016",
+      "tac_gia": "Tôn Tử",
+      "cau": "Không đánh mà khuất phục được quân địch mới là giỏi nhất trong cái giỏi.",
+      "nguyen_van": "不戰而屈人之兵，善之善者也。",
+      "nguon": "Binh pháp Tôn Tử, thiên Mưu công",
+      "nam": "khoảng thế kỷ 5 TCN",
+      "giai_thich": "Thắng mà không phải đổ máu, không tốn kém mới là chiến lược cao nhất."
+    },
+    {
+      "id": "lanh-dao-017",
+      "tac_gia": "Tôn Tử",
+      "cau": "Dùng binh quý ở thắng nhanh, không quý ở kéo dài.",
+      "nguyen_van": "兵貴勝，不貴久。",
+      "nguon": "Binh pháp Tôn Tử, thiên Tác chiến",
+      "nam": "khoảng thế kỷ 5 TCN",
+      "giai_thich": "Kéo dài làm hao người tốn của; việc nên làm dứt điểm."
+    },
+    {
+      "id": "lanh-dao-018",
+      "tac_gia": "Mạnh Tử",
+      "cau": "Được lòng dân thì được thiên hạ.",
+      "nguyen_van": "得其民，斯得天下矣。",
+      "nguon": "Sách Mạnh Tử, thiên Ly Lâu thượng",
+      "nam": "thế kỷ 4 TCN",
+      "giai_thich": "Sức mạnh của người lãnh đạo đến từ sự ủng hộ của người dân."
+    },
+    {
+      "id": "lanh-dao-019",
+      "tac_gia": "Platon",
+      "cau": "Cái giá của việc từ chối cầm quyền là bị cai trị bởi kẻ tồi tệ hơn mình.",
+      "nguon": "Cộng hòa (Politeia), quyển I, 347c",
+      "nam": "khoảng 375 TCN",
+      "giai_thich": "Người tử tế mà đứng ngoài việc chung thì sẽ để người kém hơn quyết định thay."
+    },
+    {
+      "id": "lanh-dao-020",
+      "tac_gia": "Abraham Lincoln",
+      "cau": "Chính quyền của dân, do dân, vì dân sẽ không biến mất khỏi mặt đất.",
+      "nguyen_van": "Government of the people, by the people, for the people, shall not perish from the earth.",
+      "nguon": "Diễn văn Gettysburg, 19/11/1863",
+      "nam": "1863",
+      "giai_thich": "Quyền lực chính đáng thuộc về người dân và phải phục vụ người dân."
+    },
+    {
+      "id": "lanh-dao-021",
+      "tac_gia": "Hồ Chí Minh",
+      "cau": "Việc gì có lợi cho dân, ta phải hết sức làm. Việc gì có hại cho dân, ta phải hết sức tránh.",
+      "nguon": "Thư gửi Ủy ban nhân dân các kỳ, tỉnh, huyện và làng",
+      "nam": "1945",
+      "giai_thich": "Lấy lợi ích của người dân làm thước đo cho mọi việc."
+    },
+    {
+      "id": "lanh-dao-022",
+      "tac_gia": "George Washington",
+      "cau": "Thà không đưa ra lời bào chữa nào còn hơn đưa ra một lời bào chữa tồi.",
+      "nguyen_van": "It is better to offer no excuse than a bad one.",
+      "nguon": "Thư gửi cháu gái Harriet Washington, 30/10/1791",
+      "nam": "1791",
+      "giai_thich": "Nhận lỗi thẳng thắn đáng tin hơn là viện cớ."
+    },
+    {
+      "id": "lanh-dao-023",
+      "tac_gia": "Dwight D. Eisenhower",
+      "cau": "Việc quan trọng hiếm khi gấp, và việc gấp hiếm khi quan trọng.",
+      "nguyen_van": "What is important is seldom urgent and what is urgent is seldom important.",
+      "nguon": "Bài phát biểu tại Đại hội Hội đồng các Giáo hội Thế giới, Evanston, 19/8/1954",
+      "nam": "1954",
+      "ghi_chu": "Eisenhower nói ông dẫn lời một hiệu trưởng đại học. Ý này về sau thành \"ma trận Eisenhower\" để sắp xếp việc ưu tiên.",
+      "giai_thich": "Đừng để việc gấp chiếm hết thời gian dành cho việc thật sự quan trọng."
     }
   ]
 }
