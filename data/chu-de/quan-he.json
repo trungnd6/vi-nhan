@@ -225,6 +225,68 @@
       "nguon": "Vở kịch Hamlet, hồi 1, cảnh 3 (lời nhân vật Polonius)",
       "nam": "khoảng 1600",
       "giai_thich": "Chuyện tiền nong dễ làm sứt mẻ tình bạn."
+    },
+    {
+      "id": "quan-he-026",
+      "tac_gia": "Khổng Tử",
+      "cau": "Người có lòng nhân, mình muốn đứng vững thì giúp người khác đứng vững, mình muốn thành đạt thì giúp người khác thành đạt.",
+      "nguyen_van": "己欲立而立人，己欲達而達人。",
+      "nguon": "Luận Ngữ, thiên Ung Dã (6.30)",
+      "nam": "thế kỷ 5 TCN",
+      "giai_thich": "Giúp người khác cùng tiến bộ cũng là cách mình tiến bộ."
+    },
+    {
+      "id": "quan-he-027",
+      "tac_gia": "Khổng Tử",
+      "cau": "Không lo người không biết mình, chỉ lo mình không biết người.",
+      "nguyen_van": "不患人之不己知，患不知人也。",
+      "nguon": "Luận Ngữ, thiên Học Nhi (1.16)",
+      "nam": "thế kỷ 5 TCN",
+      "giai_thich": "Thay vì mong được người khác hiểu, hãy cố hiểu người khác trước."
+    },
+    {
+      "id": "quan-he-028",
+      "tac_gia": "Khổng Tử",
+      "cau": "Lấy sự ngay thẳng đáp lại oán thù, lấy ân đức đáp lại ân đức.",
+      "nguyen_van": "以直報怨，以德報德。",
+      "nguon": "Luận Ngữ, thiên Hiến Vấn (14.34)",
+      "nam": "thế kỷ 5 TCN",
+      "giai_thich": "Đối xử công bằng với người làm hại mình, và biết ơn người tốt với mình."
+    },
+    {
+      "id": "quan-he-029",
+      "tac_gia": "Seneca",
+      "cau": "Ở đâu có con người, ở đó có cơ hội làm điều tốt.",
+      "nguyen_van": "Ubicumque homo est, ibi benefici locus est.",
+      "nguon": "Tiểu luận Về đời sống hạnh phúc (De Vita Beata), 24.3",
+      "nam": "khoảng năm 58",
+      "giai_thich": "Lúc nào và ở đâu ta cũng có thể giúp ai đó."
+    },
+    {
+      "id": "quan-he-030",
+      "tac_gia": "Marcus Aurelius",
+      "cau": "Con người sinh ra là vì nhau. Vậy hãy dạy họ, hoặc hãy chịu đựng họ.",
+      "nguon": "Suy tưởng (Meditations), quyển 8, mục 59",
+      "nam": "khoảng 170–180",
+      "giai_thich": "Khi ai đó làm sai, hoặc giúp họ hiểu ra, hoặc kiên nhẫn với họ."
+    },
+    {
+      "id": "quan-he-031",
+      "tac_gia": "Benjamin Franklin",
+      "cau": "Hãy yêu cả kẻ thù của bạn, vì họ chỉ ra lỗi lầm của bạn.",
+      "nguyen_van": "Love your Enemies, for they tell you your Faults.",
+      "nguon": "Niên lịch Poor Richard's Almanack",
+      "nam": "1756",
+      "giai_thich": "Lời chỉ trích, kể cả từ người không ưa mình, vẫn có thể giúp mình tiến bộ."
+    },
+    {
+      "id": "quan-he-032",
+      "tac_gia": "William Shakespeare",
+      "cau": "Tình yêu không nhìn bằng đôi mắt mà bằng tâm hồn.",
+      "nguyen_van": "Love looks not with the eyes, but with the mind.",
+      "nguon": "Vở kịch Giấc mộng đêm hè (A Midsummer Night's Dream), hồi 1, cảnh 1",
+      "nam": "khoảng 1595",
+      "giai_thich": "Yêu thương thật sự nhìn vào con người bên trong, không chỉ vẻ bề ngoài."
     }
   ]
 }
