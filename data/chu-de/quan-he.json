@@ -116,6 +116,101 @@
       "nguyen_van": "With malice toward none, with charity for all.",
       "nguon": "Diễn văn nhậm chức nhiệm kỳ thứ hai, 4/3/1865",
       "nam": "1865"
+    },
+    {
+      "id": "quan-he-015",
+      "tac_gia": "Khổng Tử",
+      "cau": "Có bạn từ phương xa đến, chẳng phải là điều vui sao?",
+      "nguyen_van": "有朋自遠方來，不亦樂乎？",
+      "nguon": "Luận Ngữ, thiên Học Nhi (1.1)",
+      "nam": "thế kỷ 5 TCN",
+      "giai_thich": "Gặp lại bạn bè là một trong những niềm vui giản dị nhất."
+    },
+    {
+      "id": "quan-he-016",
+      "tac_gia": "Khổng Tử",
+      "cau": "Người quân tử hòa hợp mà không a dua; kẻ tiểu nhân a dua mà không hòa hợp.",
+      "nguyen_van": "君子和而不同，小人同而不和。",
+      "nguon": "Luận Ngữ, thiên Tử Lộ (13.23)",
+      "nam": "thế kỷ 5 TCN",
+      "giai_thich": "Sống hòa thuận không có nghĩa là lúc nào cũng phải đồng ý với người khác."
+    },
+    {
+      "id": "quan-he-017",
+      "tac_gia": "Mạnh Tử",
+      "cau": "Yêu người thì người luôn yêu lại; kính người thì người luôn kính lại.",
+      "nguyen_van": "愛人者，人恆愛之；敬人者，人恆敬之。",
+      "nguon": "Sách Mạnh Tử, thiên Ly Lâu hạ",
+      "nam": "thế kỷ 4 TCN",
+      "giai_thich": "Cách ta đối xử với người khác thường quay về với chính ta."
+    },
+    {
+      "id": "quan-he-018",
+      "tac_gia": "Lão Tử",
+      "cau": "Lấy đức mà báo oán.",
+      "nguyen_van": "報怨以德。",
+      "nguon": "Đạo Đức Kinh, chương 63",
+      "nam": "khoảng thế kỷ 4 TCN",
+      "giai_thich": "Đáp lại điều xấu bằng điều tốt để chấm dứt vòng oán thù."
+    },
+    {
+      "id": "quan-he-019",
+      "tac_gia": "Aristotle",
+      "cau": "Không ai muốn sống mà không có bạn bè, dù có mọi thứ tốt đẹp khác.",
+      "nguon": "Đạo đức học Nicomachus, quyển VIII, 1155a",
+      "nam": "khoảng 340 TCN",
+      "giai_thich": "Của cải hay địa vị không thay được tình bạn."
+    },
+    {
+      "id": "quan-he-020",
+      "tac_gia": "Cicero",
+      "cau": "Tình bạn làm niềm vui rực rỡ hơn, và làm nỗi buồn nhẹ đi vì được chia sẻ.",
+      "nguyen_van": "Secundas res splendidiores facit amicitia et adversas partiens communicansque leviores.",
+      "nguon": "Tiểu luận Về tình bạn (De Amicitia), mục 22",
+      "nam": "44 TCN",
+      "giai_thich": "Có bạn thì vui được nhân đôi, buồn được chia nửa."
+    },
+    {
+      "id": "quan-he-021",
+      "tac_gia": "Epicurus",
+      "cau": "Trong mọi điều trí tuệ mang lại cho một đời hạnh phúc, lớn nhất là có được tình bạn.",
+      "nguon": "Những học thuyết chính (Kyriai Doxai), mục 27",
+      "nam": "thế kỷ 3 TCN",
+      "giai_thich": "Bạn bè là nền tảng quan trọng nhất của hạnh phúc."
+    },
+    {
+      "id": "quan-he-022",
+      "tac_gia": "Seneca",
+      "cau": "Hãy cân nhắc thật lâu trước khi nhận ai làm bạn; nhưng khi đã nhận, hãy đón họ bằng cả tấm lòng.",
+      "nguon": "Thư gửi Lucilius, thư 3, đoạn 2",
+      "nam": "khoảng năm 65",
+      "giai_thich": "Chọn bạn thì kỹ, nhưng đã là bạn thì tin trọn vẹn."
+    },
+    {
+      "id": "quan-he-023",
+      "tac_gia": "Đức Phật",
+      "cau": "Nếu gặp người trí chỉ ra lỗi lầm của mình, hãy theo người ấy như theo người chỉ chỗ có kho báu.",
+      "nguon": "Kinh Pháp Cú (Dhammapada), câu 76",
+      "nam": "khoảng thế kỷ 3 TCN (thời điểm kết tập)",
+      "giai_thich": "Người dám góp ý thẳng thắn với ta là người quý."
+    },
+    {
+      "id": "quan-he-024",
+      "tac_gia": "Benjamin Franklin",
+      "cau": "Cá và khách để ba ngày đều bốc mùi.",
+      "nguyen_van": "Fish and visitors stink in three days.",
+      "nguon": "Niên lịch Poor Richard's Almanack",
+      "nam": "1736",
+      "giai_thich": "Làm khách cũng cần biết chừng mực, đừng ở lâu làm phiền chủ nhà."
+    },
+    {
+      "id": "quan-he-025",
+      "tac_gia": "William Shakespeare",
+      "cau": "Đừng đi vay, cũng đừng cho vay; vì cho vay thường mất cả tiền lẫn bạn.",
+      "nguyen_van": "Neither a borrower nor a lender be; For loan oft loses both itself and friend.",
+      "nguon": "Vở kịch Hamlet, hồi 1, cảnh 3 (lời nhân vật Polonius)",
+      "nam": "khoảng 1600",
+      "giai_thich": "Chuyện tiền nong dễ làm sứt mẻ tình bạn."
     }
   ]
 }
