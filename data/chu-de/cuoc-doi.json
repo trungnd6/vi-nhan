@@ -123,6 +123,113 @@
       "nguyen_van": "How wonderful it is that nobody need wait a single moment before starting to improve the world.",
       "nguon": "Bài viết \"Give!\" (Hãy cho đi), 26/3/1944, in trong Tales from the Secret Annex",
       "nam": "1944"
+    },
+    {
+      "id": "cuoc-doi-016",
+      "tac_gia": "Khổng Tử",
+      "cau": "Ta mười lăm tuổi để chí vào việc học, ba mươi tuổi đứng vững, bốn mươi tuổi không còn nghi hoặc, năm mươi tuổi biết mệnh trời.",
+      "nguyen_van": "吾十有五而志于學，三十而立，四十而不惑，五十而知天命。",
+      "nguon": "Luận Ngữ, thiên Vi Chính (2.4)",
+      "nam": "thế kỷ 5 TCN",
+      "ghi_chu": "Các chữ \"nhi lập\", \"bất hoặc\", \"tri thiên mệnh\" về sau được dùng để chỉ tuổi 30, 40, 50.",
+      "giai_thich": "Mỗi chặng đời có một việc cần đạt; trưởng thành là một quá trình dài."
+    },
+    {
+      "id": "cuoc-doi-017",
+      "tac_gia": "Khổng Tử",
+      "cau": "Trôi đi mãi như dòng nước này, ngày đêm không ngừng.",
+      "nguyen_van": "逝者如斯夫，不舍晝夜。",
+      "nguon": "Luận Ngữ, thiên Tử Hãn (9.17), lời Khổng Tử khi đứng bên sông",
+      "nam": "thế kỷ 5 TCN",
+      "giai_thich": "Thời gian trôi như nước chảy, không bao giờ quay lại."
+    },
+    {
+      "id": "cuoc-doi-018",
+      "tac_gia": "Lão Tử",
+      "cau": "Bậc thiện cao nhất giống như nước. Nước làm lợi cho muôn vật mà không tranh giành.",
+      "nguyen_van": "上善若水。水善利萬物而不爭。",
+      "nguon": "Đạo Đức Kinh, chương 8",
+      "nam": "khoảng thế kỷ 4 TCN",
+      "giai_thich": "Sống mềm mại, có ích và không tranh giành là cách sống tốt nhất."
+    },
+    {
+      "id": "cuoc-doi-019",
+      "tac_gia": "Heraclitus",
+      "cau": "Không ai tắm hai lần trên cùng một dòng sông.",
+      "nguon": "Platon dẫn lại trong đối thoại Cratylus, 402a",
+      "nam": "khoảng 500 TCN",
+      "ghi_chu": "Đây là cách Platon tóm tắt tư tưởng của Heraclitus rằng vạn vật luôn biến đổi.",
+      "giai_thich": "Mọi thứ luôn thay đổi, cả dòng sông lẫn chính ta."
+    },
+    {
+      "id": "cuoc-doi-020",
+      "tac_gia": "Seneca",
+      "cau": "Trong khi ta còn trì hoãn, cuộc đời đã vụt qua.",
+      "nguyen_van": "Dum differtur, vita transcurrit.",
+      "nguon": "Thư gửi Lucilius, thư 1, đoạn 3",
+      "nam": "khoảng năm 65",
+      "giai_thich": "Đừng chờ \"khi nào rảnh\" mới sống điều mình muốn."
+    },
+    {
+      "id": "cuoc-doi-021",
+      "tac_gia": "Seneca",
+      "cau": "Trở ngại lớn nhất của cuộc sống là sự chờ đợi: nó trông vào ngày mai và đánh mất ngày hôm nay.",
+      "nguyen_van": "Maximum vivendi impedimentum est exspectatio, quae pendet ex crastino, perdit hodiernum.",
+      "nguon": "Về sự ngắn ngủi của đời người (De Brevitate Vitae), 9.1",
+      "nam": "khoảng năm 49",
+      "giai_thich": "Mải mê kế hoạch cho tương lai có thể làm ta bỏ lỡ hiện tại."
+    },
+    {
+      "id": "cuoc-doi-022",
+      "tac_gia": "Marcus Aurelius",
+      "cau": "Mỗi người chỉ sống trong hiện tại, khoảnh khắc ngắn ngủi này; phần còn lại hoặc đã qua, hoặc chưa chắc sẽ đến.",
+      "nguon": "Suy tưởng (Meditations), quyển 3, mục 10",
+      "nam": "khoảng 170–180",
+      "giai_thich": "Hiện tại là thứ duy nhất ta thật sự có."
+    },
+    {
+      "id": "cuoc-doi-023",
+      "tac_gia": "William Shakespeare",
+      "cau": "Cả thế giới là một sân khấu, và mọi người chỉ là diễn viên.",
+      "nguyen_van": "All the world's a stage, And all the men and women merely players.",
+      "nguon": "Vở kịch As You Like It (Như ý), hồi 2, cảnh 7",
+      "nam": "khoảng 1599",
+      "giai_thich": "Mỗi người đóng nhiều vai trong đời, rồi lần lượt rời sân khấu."
+    },
+    {
+      "id": "cuoc-doi-024",
+      "tac_gia": "Henry David Thoreau",
+      "cau": "Tôi vào rừng vì muốn sống một cách có chủ ý, chỉ đối diện với những điều cốt lõi của cuộc sống.",
+      "nguyen_van": "I went to the woods because I wished to live deliberately, to front only the essential facts of life.",
+      "nguon": "Sách Walden",
+      "nam": "1854",
+      "giai_thich": "Hãy sống tỉnh táo, tự chọn điều quan trọng thay vì sống theo quán tính."
+    },
+    {
+      "id": "cuoc-doi-025",
+      "tac_gia": "Søren Kierkegaard",
+      "cau": "Cuộc đời chỉ có thể hiểu được khi nhìn lại, nhưng phải được sống khi nhìn về phía trước.",
+      "nguyen_van": "Livet forstaaes baglænds, men maa leves forlænds.",
+      "nguon": "Nhật ký",
+      "nam": "1843",
+      "giai_thich": "Ta chỉ hiểu ý nghĩa của các lựa chọn sau này, nhưng vẫn phải dám chọn ngay bây giờ."
+    },
+    {
+      "id": "cuoc-doi-026",
+      "tac_gia": "Blaise Pascal",
+      "cau": "Mọi bất hạnh của con người đều đến từ một điều: không biết ngồi yên một mình trong phòng.",
+      "nguyen_van": "Tout le malheur des hommes vient d'une seule chose, qui est de ne savoir pas demeurer en repos, dans une chambre.",
+      "nguon": "Suy tưởng (Pensées), mục 139 theo bản Brunschvicg",
+      "nam": "1670",
+      "giai_thich": "Biết ở yên với chính mình giúp tránh nhiều rắc rối do bồn chồn gây ra."
+    },
+    {
+      "id": "cuoc-doi-027",
+      "tac_gia": "Nguyễn Du",
+      "cau": "Trăm năm trong cõi người ta, chữ tài chữ mệnh khéo là ghét nhau.",
+      "nguon": "Truyện Kiều (Đoạn trường tân thanh), hai câu mở đầu",
+      "nam": "đầu thế kỷ 19",
+      "giai_thich": "Người có tài thường gặp nhiều trắc trở trong đời."
     }
   ]
 }
