@@ -270,6 +270,15 @@
     },
     {
       "id": "lanh-dao-030",
+      "tac_gia": "Charlie Munger",
+      "cau": "Đừng bao giờ, không bao giờ nghĩ về chuyện khác khi lẽ ra bạn phải nghĩ về sức mạnh của động lực khuyến khích.",
+      "nguyen_van": "Never, ever, think about something else when you should be thinking about the power of incentives.",
+      "nguon": "Bài nói \"The Psychology of Human Misjudgment\" (Tâm lý học về sự phán đoán sai của con người), Đại học Harvard",
+      "nam": "1995",
+      "giai_thich": "Con người làm theo cách họ được thưởng; muốn thay đổi hành vi, hãy xem lại cách khen thưởng."
+    },
+    {
+      "id": "lanh-dao-031",
       "tac_gia": "Trần Hưng Đạo",
       "cau": "Dẫu cho trăm thân này phơi ngoài nội cỏ, nghìn xác này gói trong da ngựa, ta cũng vui lòng.",
       "nguon": "Hịch tướng sĩ",
@@ -278,7 +287,7 @@
       "giai_thich": "Người dẫn dắt sẵn sàng hy sinh tất cả vì đất nước, và lấy đó để khích lệ mọi người."
     },
     {
-      "id": "lanh-dao-031",
+      "id": "lanh-dao-032",
       "tac_gia": "Nguyễn Trãi",
       "cau": "Tuy mạnh yếu từng lúc khác nhau, song hào kiệt đời nào cũng có.",
       "nguyen_van": "雖強弱時有不同，而豪傑世未嘗乏。",
@@ -287,7 +296,7 @@
       "giai_thich": "Thời thế có lúc thịnh lúc suy, nhưng người tài thì thời nào cũng có."
     },
     {
-      "id": "lanh-dao-032",
+      "id": "lanh-dao-033",
       "tac_gia": "Hồ Chí Minh",
       "cau": "Dân vận kém thì việc gì cũng kém. Dân vận khéo thì việc gì cũng thành công.",
       "nguon": "Bài báo \"Dân vận\", đăng trên báo Sự thật, 15/10/1949",
@@ -295,7 +304,7 @@
       "giai_thich": "Muốn làm việc lớn thì phải được lòng dân và biết vận động mọi người cùng làm."
     },
     {
-      "id": "lanh-dao-033",
+      "id": "lanh-dao-034",
       "tac_gia": "Hồ Chí Minh",
       "cau": "Không có gì quý hơn độc lập, tự do.",
       "nguon": "Lời kêu gọi đồng bào và chiến sĩ cả nước, 17/7/1966",

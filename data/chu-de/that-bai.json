@@ -196,6 +196,25 @@
     },
     {
       "id": "that-bai-022",
+      "tac_gia": "Charlie Munger",
+      "cau": "Ước gì tôi biết mình sẽ chết ở đâu, để tôi không bao giờ đến chỗ đó.",
+      "nguyen_van": "I wish I knew where I was going to die, and then I'd never go there.",
+      "nguon": "Diễn văn tốt nghiệp trường Harvard School, Los Angeles, 13/6/1986",
+      "nam": "1986",
+      "ghi_chu": "Munger kể đây là câu nói đùa của một người nông dân và dùng nó để giải thích cách nghĩ ngược.",
+      "giai_thich": "Biết rõ những chỗ dẫn đến thất bại thì tránh được chúng."
+    },
+    {
+      "id": "that-bai-023",
+      "tac_gia": "Charlie Munger",
+      "cau": "Đố kỵ, oán giận, trả thù và tự thương hại là những lối nghĩ tai hại.",
+      "nguyen_van": "Generally speaking, envy, resentment, revenge and self-pity are disastrous modes of thought.",
+      "nguon": "Diễn văn tốt nghiệp Trường Luật, Đại học Nam California (USC), 2007",
+      "nam": "2007",
+      "giai_thich": "Những cảm xúc tiêu cực này làm hại chính mình nhiều hơn người khác."
+    },
+    {
+      "id": "that-bai-024",
       "tac_gia": "Seneca",
       "cau": "Ta thường khổ vì tưởng tượng nhiều hơn là vì thực tế.",
       "nguyen_van": "Saepius opinione quam re laboramus.",
@@ -204,7 +223,7 @@
       "giai_thich": "Phần lớn nỗi lo đến từ những điều ta tưởng tượng, không phải từ điều đang thật sự xảy ra."
     },
     {
-      "id": "that-bai-023",
+      "id": "that-bai-025",
       "tac_gia": "Marcus Aurelius",
       "cau": "Chướng ngại cho hành động lại thúc đẩy hành động. Cái chắn đường trở thành con đường.",
       "nguyen_van": "Τὸ ἐμποδίζον τῷ ἔργῳ πρὸς ἔργον γίνεται, καὶ τὸ τῆς ὁδοῦ ἐνστατικὸν ὁδεύει.",
@@ -213,7 +232,7 @@
       "giai_thich": "Khó khăn chính là bài tập giúp ta mạnh lên; vượt qua nó là con đường tiến lên."
     },
     {
-      "id": "that-bai-024",
+      "id": "that-bai-026",
       "tac_gia": "Marcus Aurelius",
       "cau": "Nếu bạn khổ vì điều gì bên ngoài, nỗi đau không đến từ chính nó mà từ cách bạn đánh giá nó; và bạn có quyền thay đổi cách đánh giá ấy.",
       "nguon": "Suy tưởng (Meditations), quyển 8, mục 47",
@@ -221,7 +240,7 @@
       "giai_thich": "Ta không luôn chọn được hoàn cảnh, nhưng chọn được cách nhìn hoàn cảnh."
     },
     {
-      "id": "that-bai-025",
+      "id": "that-bai-027",
       "tac_gia": "Epictetus",
       "cau": "Có những thứ thuộc quyền của ta, và có những thứ không thuộc quyền của ta.",
       "nguyen_van": "Τῶν ὄντων τὰ μέν ἐστιν ἐφ᾽ ἡμῖν, τὰ δὲ οὐκ ἐφ᾽ ἡμῖν.",
@@ -231,7 +250,7 @@
       "hinh": "assets/hinh/vong-kiem-soat.svg"
     },
     {
-      "id": "that-bai-026",
+      "id": "that-bai-028",
       "tac_gia": "Mạnh Tử",
       "cau": "Khi trời sắp trao trọng trách cho người nào, ắt trước hết làm khổ tâm chí, nhọc gân cốt người ấy.",
       "nguyen_van": "天將降大任於是人也，必先苦其心志，勞其筋骨。",
@@ -240,7 +259,7 @@
       "giai_thich": "Gian khổ là quá trình rèn luyện để làm được việc lớn."
     },
     {
-      "id": "that-bai-027",
+      "id": "that-bai-029",
       "tac_gia": "Khổng Tử",
       "cau": "Đến mùa rét mới biết cây tùng cây bách là rụng lá sau cùng.",
       "nguyen_van": "歲寒，然後知松柏之後彫也。",
@@ -249,7 +268,7 @@
       "giai_thich": "Lúc khó khăn mới thấy rõ ai thật sự vững vàng."
     },
     {
-      "id": "that-bai-028",
+      "id": "that-bai-030",
       "tac_gia": "Hồ Chí Minh",
       "cau": "Gạo đem vào giã bao đau đớn, gạo giã xong rồi trắng tựa bông; sống ở trên đời người cũng vậy, gian nan rèn luyện mới thành công.",
       "nguyen_van": "米被舂時很痛苦，既舂之後白如棉；人生在世也這樣，困難是你的玉成。",
@@ -259,7 +278,7 @@
       "giai_thich": "Như hạt gạo phải qua cối giã mới trắng, con người phải qua gian khó mới trưởng thành."
     },
     {
-      "id": "that-bai-029",
+      "id": "that-bai-031",
       "tac_gia": "J. K. Rowling",
       "cau": "Không thể sống mà không thất bại ở một điều gì đó, trừ khi bạn sống thận trọng đến mức coi như chưa từng sống.",
       "nguyen_van": "It is impossible to live without failing at something, unless you live so cautiously that you might as well not have lived at all.",
@@ -268,7 +287,7 @@
       "giai_thich": "Sợ thất bại đến mức không dám làm gì thì bản thân đó đã là thất bại lớn nhất."
     },
     {
-      "id": "that-bai-030",
+      "id": "that-bai-032",
       "tac_gia": "J. K. Rowling",
       "cau": "Đáy vực trở thành nền móng vững chắc để tôi xây lại cuộc đời mình.",
       "nguyen_van": "Rock bottom became the solid foundation on which I rebuilt my life.",
@@ -277,7 +296,7 @@
       "giai_thich": "Khi đã chạm đáy, ta biết rõ điều gì quan trọng nhất và bắt đầu lại từ đó."
     },
     {
-      "id": "that-bai-031",
+      "id": "that-bai-033",
       "tac_gia": "Samuel Beckett",
       "cau": "Đã thử. Đã thất bại. Không sao. Thử lại. Thất bại lần nữa. Thất bại tốt hơn.",
       "nguyen_van": "Ever tried. Ever failed. No matter. Try again. Fail again. Fail better.",
@@ -286,7 +305,7 @@
       "giai_thich": "Mỗi lần thất bại, hãy thất bại ở mức cao hơn lần trước."
     },
     {
-      "id": "that-bai-032",
+      "id": "that-bai-034",
       "tac_gia": "Henry Ford",
       "cau": "Thất bại chỉ là cơ hội để bắt đầu lại, lần này khôn ngoan hơn.",
       "nguyen_van": "Failure is only the opportunity more intelligently to begin again.",
@@ -295,7 +314,7 @@
       "giai_thich": "Thất bại cho ta bài học để lần sau làm tốt hơn."
     },
     {
-      "id": "that-bai-033",
+      "id": "that-bai-035",
       "tac_gia": "Rudyard Kipling",
       "cau": "Nếu bạn gặp Chiến thắng và Thảm họa, và đối xử với hai kẻ mạo danh ấy như nhau...",
       "nguyen_van": "If you can meet with Triumph and Disaster / And treat those two impostors just the same",
@@ -304,7 +323,7 @@
       "giai_thich": "Đừng để thành công làm mình kiêu, cũng đừng để thất bại làm mình gục."
     },
     {
-      "id": "that-bai-034",
+      "id": "that-bai-036",
       "tac_gia": "Franklin D. Roosevelt",
       "cau": "Điều duy nhất chúng ta phải sợ là chính nỗi sợ.",
       "nguyen_van": "The only thing we have to fear is fear itself.",
@@ -313,7 +332,7 @@
       "giai_thich": "Nỗi sợ làm tê liệt hành động, và chính điều đó mới nguy hiểm hơn khó khăn thật."
     },
     {
-      "id": "that-bai-035",
+      "id": "that-bai-037",
       "tac_gia": "Helen Keller",
       "cau": "Tính cách không thể được rèn luyện trong sự dễ dàng và yên ổn. Chỉ qua thử thách và khổ đau, tâm hồn mới được tôi luyện.",
       "nguyen_van": "Character cannot be developed in ease and quiet. Only through experience of trial and suffering can the soul be strengthened.",
@@ -322,7 +341,7 @@
       "giai_thich": "Những thử thách khó khăn là thứ làm nên con người mạnh mẽ."
     },
     {
-      "id": "that-bai-036",
+      "id": "that-bai-038",
       "tac_gia": "Khổng Tử",
       "cau": "Có lỗi thì đừng ngại sửa.",
       "nguyen_van": "過則勿憚改。",
@@ -331,7 +350,7 @@
       "giai_thich": "Sửa sai sớm bao giờ cũng tốt hơn che giấu."
     },
     {
-      "id": "that-bai-037",
+      "id": "that-bai-039",
       "tac_gia": "Lão Tử",
       "cau": "Họa là chỗ dựa của phúc, phúc là chỗ ẩn của họa.",
       "nguyen_van": "禍兮福之所倚，福兮禍之所伏。",
@@ -340,7 +359,7 @@
       "giai_thich": "Trong cái rủi có cái may và ngược lại; đừng vội tuyệt vọng hay vội mừng."
     },
     {
-      "id": "that-bai-038",
+      "id": "that-bai-040",
       "tac_gia": "Mạnh Tử",
       "cau": "Sống nhờ lo âu hoạn nạn, chết vì yên vui hưởng lạc.",
       "nguyen_van": "生於憂患，死於安樂。",
@@ -349,7 +368,7 @@
       "giai_thich": "Khó khăn giữ ta tỉnh táo và mạnh lên; an nhàn quá dễ làm ta suy yếu."
     },
     {
-      "id": "that-bai-039",
+      "id": "that-bai-041",
       "tac_gia": "Seneca",
       "cau": "Lửa thử vàng, gian nan thử người mạnh mẽ.",
       "nguyen_van": "Ignis aurum probat, miseria fortes viros.",
@@ -358,7 +377,7 @@
       "giai_thich": "Khó khăn cho thấy ai thật sự vững vàng."
     },
     {
-      "id": "that-bai-040",
+      "id": "that-bai-042",
       "tac_gia": "Seneca",
       "cau": "Tai họa là cơ hội để đức tính được thể hiện.",
       "nguyen_van": "Calamitas virtutis occasio est.",
@@ -367,7 +386,7 @@
       "giai_thich": "Lúc gặp chuyện xấu là lúc phẩm chất tốt có dịp tỏa sáng."
     },
     {
-      "id": "that-bai-041",
+      "id": "that-bai-043",
       "tac_gia": "Marcus Aurelius",
       "cau": "Hãy như mỏm đá trước sóng biển, sóng cứ vỗ mà đá vẫn đứng vững. Gặp chuyện chẳng lành không phải là bất hạnh; chịu đựng nó một cách cao thượng mới là may mắn.",
       "nguon": "Suy tưởng (Meditations), quyển 4, mục 49",
@@ -375,7 +394,7 @@
       "giai_thich": "Điều quyết định không phải là chuyện gì xảy ra, mà là ta đứng vững trước nó ra sao."
     },
     {
-      "id": "that-bai-042",
+      "id": "that-bai-044",
       "tac_gia": "Epictetus",
       "cau": "Chính khó khăn cho thấy con người là ai.",
       "nguon": "Những bài giảng (Discourses), quyển I, chương 24, do Arrian ghi lại",
@@ -383,7 +402,7 @@
       "giai_thich": "Hoàn cảnh khó là tấm gương phản chiếu bản lĩnh thật."
     },
     {
-      "id": "that-bai-043",
+      "id": "that-bai-045",
       "tac_gia": "Helen Keller",
       "cau": "Khi một cánh cửa hạnh phúc khép lại, một cánh cửa khác mở ra; nhưng ta thường nhìn mãi vào cánh cửa đã đóng mà không thấy cánh cửa đã mở cho mình.",
       "nguyen_van": "When one door of happiness closes, another opens; but often we look so long at the closed door that we do not see the one which has been opened for us.",
