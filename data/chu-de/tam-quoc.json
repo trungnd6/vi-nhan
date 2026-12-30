@@ -1,0 +1,73 @@
+{
+  "slug": "tam-quoc",
+  "ten": "Tam Quốc",
+  "mo_ta": "Câu nói gắn với nhân vật thời Tam Quốc, ghi rõ câu nào có trong sử sách, câu nào chỉ lan truyền hay từ phim.",
+  "cau_noi": [
+    {
+      "id": "tam-quoc-001",
+      "tac_gia": "Tư Mã Huy (Thủy Kính tiên sinh)",
+      "cau": "Thời chưa đến thì vận sẽ không tới; thời đến rồi thì vạn sự sẽ thuận lợi.",
+      "nguon": "Lan truyền trên mạng xã hội, thường được cho là lời thoại phim truyền hình về Tam Quốc; chưa tìm được phim hay tập cụ thể",
+      "ghi_chu": "Không thấy trong Tam Quốc Chí hay tiểu thuyết Tam Quốc Diễn Nghĩa, nên đây có thể không phải lời của Tư Mã Huy thật.",
+      "giai_thich": "Có việc phải đợi đúng thời điểm; lúc chưa tới hãy kiên nhẫn chuẩn bị, lúc tới thì mọi thứ sẽ thuận hơn."
+    },
+    {
+      "id": "tam-quoc-002",
+      "tac_gia": "Tư Mã Huy (Thủy Kính tiên sinh)",
+      "cau": "Cài nút áo đầu tiên đã sai rồi, nhưng đến lúc cuối cùng mới phát hiện. Vì vậy không thể không cởi hết các nút ra.",
+      "nguon": "Lan truyền trên mạng xã hội, thường được cho là lời thoại phim truyền hình về Tam Quốc; chưa tìm được phim hay tập cụ thể",
+      "ghi_chu": "Không thấy trong Tam Quốc Chí hay Tam Quốc Diễn Nghĩa. Hình ảnh \"cài sai cúc áo đầu tiên\" là cách ví von phổ biến trong tiếng Trung hiện đại. Bản lan truyền còn kèm ý: tiếc nuối lớn nhất của đời người là dễ dàng từ bỏ điều không nên từ bỏ, lại cố chấp với điều không nên kiên trì.",
+      "giai_thich": "Sai từ bước đầu thì phải dám làm lại từ đầu, đừng cố bám vào hướng đã sai."
+    },
+    {
+      "id": "tam-quoc-003",
+      "tac_gia": "Viên Liễu Phàm",
+      "cau": "Những việc trước đây, coi như đã chết từ hôm qua; những việc từ nay về sau, coi như mới sinh ra hôm nay.",
+      "nguyen_van": "從前種種，譬如昨日死；從後種種，譬如今日生。",
+      "nguon": "Sách Liễu Phàm Tứ Huấn (Bốn bài học của Liễu Phàm)",
+      "nam": "khoảng 1601",
+      "ghi_chu": "Câu này hay được lan truyền như lời của Thủy Kính tiên sinh, nhưng thật ra là của Viên Liễu Phàm đời Minh, hơn 1.300 năm sau thời Tam Quốc.",
+      "giai_thich": "Đừng ôm mãi hối hận về quá khứ; hãy bắt đầu lại từ hôm nay và sửa mình."
+    },
+    {
+      "id": "tam-quoc-004",
+      "tac_gia": "Tư Mã Ý",
+      "cau": "Người không được hèn, nhưng cũng không thể không biết kính sợ; phải biết kính sợ đối thủ của mình.",
+      "nguon": "Lan truyền trên mạng xã hội, thường được cho là lời thoại phim truyền hình Đại quân sư Tư Mã Ý (2017–2018); chưa tìm được tập phim cụ thể",
+      "ghi_chu": "Không thấy trong Tấn thư, Tam Quốc Chí hay Tam Quốc Diễn Nghĩa.",
+      "giai_thich": "Tự tin nhưng đừng coi thường đối thủ."
+    },
+    {
+      "id": "tam-quoc-005",
+      "tac_gia": "Tư Mã Ý",
+      "cau": "Chớ đem đá chọi đá, phải biết cách cúi đầu trước kẻ ngu.",
+      "nguon": "Lan truyền trên mạng xã hội, thường được cho là lời thoại phim truyền hình Đại quân sư Tư Mã Ý (2017–2018); chưa tìm được tập phim cụ thể",
+      "ghi_chu": "Không thấy trong Tấn thư, Tam Quốc Chí hay Tam Quốc Diễn Nghĩa.",
+      "giai_thich": "Đừng đôi co vô ích với người không biết lý lẽ; nhún nhường đúng lúc để giữ sức cho việc lớn."
+    },
+    {
+      "id": "tam-quoc-006",
+      "tac_gia": "Tư Mã Ý",
+      "cau": "Cả đời này ta chỉ muốn tai mình nằm trong tay phu nhân.",
+      "nguon": "Lan truyền trên mạng xã hội, thường được cho là lời thoại phim truyền hình Đại quân sư Tư Mã Ý (2017–2018); chưa tìm được nguyên văn",
+      "ghi_chu": "Câu trong ảnh lan truyền có vẻ bị chép sai chữ. Trong phim, vợ ông là Trương Xuân Hoa hay véo tai chồng, nên câu này là lời trêu yêu vợ; mình chưa tìm được nguyên văn để đối chiếu.",
+      "giai_thich": "Một người đàn ông mạnh mẽ ngoài đời vẫn có thể nhường nhịn và yêu thương vợ."
+    },
+    {
+      "id": "tam-quoc-007",
+      "tac_gia": "Tư Mã Ý",
+      "cau": "Thần trước giờ không có kẻ địch, chỉ thấy bạn bè và những người thầy.",
+      "nguon": "Lan truyền trên mạng xã hội, thường được cho là lời thoại phim truyền hình Đại quân sư Tư Mã Ý (2017–2018); chưa tìm được tập phim cụ thể",
+      "ghi_chu": "Không thấy trong Tấn thư, Tam Quốc Chí hay Tam Quốc Diễn Nghĩa.",
+      "giai_thich": "Coi đối thủ là người dạy mình thì học được nhiều hơn là chỉ căm ghét họ."
+    },
+    {
+      "id": "tam-quoc-008",
+      "tac_gia": "Tư Mã Ý",
+      "cau": "Đánh trận, điều đầu tiên phải học là biết thua: thua mà không nhục, thua mà không đau, mới là người cười sau cùng.",
+      "nguon": "Lan truyền trên mạng xã hội, thường được cho là lời thoại phim truyền hình Đại quân sư Tư Mã Ý (2017–2018); chưa tìm được tập phim cụ thể",
+      "ghi_chu": "Không thấy trong Tấn thư, Tam Quốc Chí hay Tam Quốc Diễn Nghĩa.",
+      "giai_thich": "Biết chấp nhận thất bại một cách bình tĩnh để giữ sức cho trận sau."
+    }
+  ]
+}

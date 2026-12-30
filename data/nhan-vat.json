@@ -808,5 +808,32 @@
     "nam": "khoảng thế kỷ 1–2",
     "mo_ta": "Nhà thơ trào phúng La Mã",
     "wiki": "Juvenal"
+  },
+  {
+    "ten": "Tư Mã Huy (Thủy Kính tiên sinh)",
+    "slug": "tu-ma-huy-thuy-kinh-tien-sinh",
+    "linh_vuc": "Triết học, tư tưởng",
+    "quoc_gia": "Trung Quốc",
+    "nam": "khoảng 173–208",
+    "mo_ta": "Ẩn sĩ thời Tam Quốc, người tiến cử Gia Cát Lượng và Bàng Thống",
+    "wiki": "Sima_Hui"
+  },
+  {
+    "ten": "Tư Mã Ý",
+    "slug": "tu-ma-y",
+    "linh_vuc": "Lãnh đạo, chính trị, quân sự",
+    "quoc_gia": "Trung Quốc",
+    "nam": "179–251",
+    "mo_ta": "Đại thần, tướng nhà Ngụy thời Tam Quốc",
+    "wiki": "Sima_Yi"
+  },
+  {
+    "ten": "Viên Liễu Phàm",
+    "slug": "vien-lieu-pham",
+    "linh_vuc": "Triết học, tư tưởng",
+    "quoc_gia": "Trung Quốc",
+    "nam": "1533–1606",
+    "mo_ta": "Học giả đời Minh, tác giả Liễu Phàm Tứ Huấn",
+    "wiki": "Yuan_Huang"
   }
 ]
