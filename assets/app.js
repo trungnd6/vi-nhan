@@ -20,7 +20,7 @@ function credit(p){
 function chunks(a,n){var r=[];for(var i=0;i<a.length;i+=n)r.push(a.slice(i,i+n));return r;}
 function strip(h){var d=document.createElement("div");d.innerHTML=h||"";return (d.textContent||"").replace(/\s+/g," ").trim().slice(0,80);}
 function loadPortraits(){
-  var KEY="vinhan-anh-v1";
+  var KEY="vinhan-anh-v2-"+Object.keys(people).length;
   try{var c=JSON.parse(localStorage.getItem(KEY)||"null");if(c&&Date.now()-c.t<7*864e5){portraits=c.d;render();return;}}catch(e){}
   var list=Object.keys(people).filter(function(n){return people[n].wiki;});
   var byTitle={};list.forEach(function(n){byTitle[people[n].wiki.replace(/_/g," ")]=n;});
